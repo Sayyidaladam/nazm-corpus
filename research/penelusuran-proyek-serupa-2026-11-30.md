@@ -1,0 +1,116 @@
+# Penelusuran Proyek Serupa — Lab Korpus Al-Qur'an
+
+**Tanggal penelusuran:** 2026-11-30 (pencarian web, bukan penelusuran basis data ilmiah penuh seperti Google Scholar/Sinta — itu masih perlu dilakukan sebelum klaim apa pun dipakai di publikasi/proposal resmi).
+**Diminta pengguna:** 2026-11-30 03:43 UTC, setelah asisten menyampaikan bahwa penelusuran sistematis belum pernah dilakukan.
+**Kesimpulan singkat:** Ada banyak proyek korpus/tafsir digital, tetapi **tidak ditemukan satu pun proyek yang menggabungkan kelima pilar lab ini** (korpus multilapis berbahasa Indonesia + perbandingan tafsir Hamka–Quraish Shihab–Kemenag per ayat + knowledge graph + korpus qiraat/mushaf + asisten sitasi dengan standar TERVALIDASI/DRAF). Klaim "pertama" tetap **tidak boleh dipakai** sampai ada penelusuran literatur formal.
+
+## 1. Korpus morfologi/sintaksis (fondasi, bukan pesaing)
+
+- **Quranic Arabic Corpus (Leeds, Kais Dukes, rilis Nov 2009)** — 77.430 kata, anotasi morfologi + treebank sintaksis dalam kerangka i'rab, pencarian morfologi, leksikon Inggris. Bahasa Inggris/Arab, bukan Indonesia. Sumber: https://corpus.quran.com/ dan http://en.wikipedia.org/wiki/Quranic_Arabic_Corpus
+- Ontologi konsepnya: 300 konsep, 350 relasi — sudah ada sebagai peta konsep, tetapi berbahasa Inggris dan berbasis Ibn Kathir. Sumber: http://corpus.quran.com/ontology.jsp
+
+## 2. Teks, terjemahan, dan tafsir sejajar (dataset, bukan lab perbandingan)
+
+- **Tanzil Project** — teks Utsmani v1.1 (CC BY 3.0); dipakai lab ini sebagai sumber teks. https://tanzil.net
+- **Quran.com** — penyajian teks + terjemahan; bukan lab riset perbandingan tafsir.
+- **QuranLab (Hugging Face, quranlab/quran)** — korpus multibahasa sejajar per ayat: 82 bahasa, 191 terjemahan, 111 konfigurasi tafsir (mayoritas Arab klasik + Kur'an Yolu Turki), 2 resensi Arab, 1 morfologi. Dataset Parquet untuk pelatihan AI — **tidak ada perbandingan tafsir Indonesia sistematis (Hamka/Quraish Shihab/Kemenag) dan tidak ada analisis pola perbedaan per ayat**. Sumber: https://huggingface.co/datasets/quranlab/quran dan https://huggingface.co/datasets/quranlab/quran-tafsir
+- **Jami' al-Tafasir (alquranweb.com)** — 100+ kitab tafsir Arab klasik + 50+ terjemahan, bisa membandingkan beberapa tafsir per ayat dan memfilter per abad. Bahasa Arab; bukan tafsir Indonesia, bukan analisis perbandingan. Sumber: https://play.google.com/store/apps/details?id=online.smartech.jametafaseer&hl=en_US
+
+## 3. Yang paling dekat di Indonesia
+
+- **Tesis UGM — "Pengembangan Model Pembangunan Korpus Terjemahan Al-Quran Berbahasa Indonesia yang Memiliki Informasi Linguistik Teks Bahasa Arab"** (etd.repository.ugm.ac.id). Membangun korpus *terjemahan* Indonesia dengan anotasi POS berbasis aturan memakai informasi linguistik Arab; akurasi prediksi POS 97,54%; anotasi semantik independen. Ini karya akademik (model pembangunan korpus), **bukan platform korpus multilapis + perbandingan tafsir yang berjalan**. Paling dekat dengan pilar 1, tetapi cakupannya terjemahan + POS, tanpa tafsir, tema, Makki-Madani, asbab nuzul, atau qiraat. Sumber: https://etd.repository.ugm.ac.id/penelitian/detail/170378
+- **Skripsi Telkom 2020 (Fatria Muthiasari)** — struktur file Al-Qur'an berdasarkan anotasi leksikal (referensi kata antar-ayat dan makna pada tafsir yang berbeda). Skala tugas akhir; belum terakomodasi perbandingan tafsir sistematis. Sumber: https://repository.telkomuniversity.ac.id/home/catalog/id/159019/slug/pembangunan-struktur-file-al-qur-an-berdasarkan-anotasi-leksikal.html
+- **Makalah ICONQUHAS 2018** — "Al-Quran Translation Parallel Corpus" (korpus paralel Arab–Indonesia/bahasa daerah, diuji lewat Sketch Engine) dan mesin pencari ayat berbahasa Indonesia berbasis indeks tematik. Prototipe riset, bukan korpus anotasi multilapis yang berjalan. Sumber: https://eudl.eu/pdf/10.4108/eai.2-10-2018.2295579
+- **TafsirWeb (tafsirweb.com)** — digitalisasi tafsir Indonesia; dikaji dalam Jurnal At-Tibyan 5(2) 2020 (Achmad Rifai) sebagai demokratisasi sumber tafsir. Menyajikan tafsir, bukan membandingkannya secara sistematis per ayat. Sumber: https://www.researchgate.net/publication/348784138_TAFSIRWEB_DIGITALIZATION_OF_QUR'ANIC_INTERPRETATION_AND_DEMOCRATIZATION_OF_RELIGIOUS_SOURCES_IN_INDONESIA
+- **QuranWeb (quranweb.id, open source)** dan **My E-Quran (equran.isparmo.com)** — aplikasi baca + tafsir Indonesia + analisis nahwu-sharaf per kata (My E-Quran). Aplikasi konsumen, bukan korpus riset beranotasi dengan standar validasi. Sumber: https://quranweb.id/tentang/
+
+## 4. Knowledge graph / ontologi Qur'an
+
+- Ontologi Leeds (lihat §1): 300 konsep/350 relasi, Inggris.
+- "Building Quranic stories ontology" (IJECE 12(1) 2022, Al-Salhi & Abdullah) dan "Ontological approach for semantic modeling and querying the Qur'an" (IJIASAT 4(1) 2016) — ontologi cerita/konsep Qur'an berbasis OWL/SPARQL, skala makalah, bahasa Inggris.
+- "Towards a Joint Ontology of Quran and Hadith" (Altammami, Atwell & Alsalka, 2021) — mengevaluasi ontologi Qur'an yang ada; tidak ada yang dievaluasi secara baku. Sumber: https://eprints.whiterose.ac.uk/id/eprint/171763/1/Altammami_IJASAT_AuthorAcceptedVersion.pdf
+- **Celah:** tidak ditemukan knowledge graph Qur'an berbahasa Indonesia yang memetakan nabi–kaum–tempat–hukum–konsep–akhlak dan perubahannya Makki vs Madani.
+
+## 5. Qiraat, mushaf, dan kolasi manuskrip
+
+- **QuranRecords (quranrecords.com, beta publik)** — atlas varian terbuka: 7 mazhab penghitungan ayat, lapisan rasm, riwayat Hafs/Warsh/Qalun dst. disandingkan, manuskrip awal (Birmingham, Codex Parisino-petropolitanus, Blue Qur'an). Ini pesaing/pendahulu terdekat untuk pilar 4 — tetapi berbahasa Inggris, fokus atlas varian, **bukan korpus qiraat Indonesia dan bukan kolasi manuskrip digital yang dibangun dari dossier per ayat**. Sumber: https://quranrecords.com/
+- Aplikasi **Bاحث القراءات** dan **Al-Jami' li al-Qira'at al-'Ashr** — perbandingan 10 qiraat/20 riwayat per ayat (audio + perbedaan teks). Aplikasi, bukan korpus riset terbuka.
+- **Celah:** tidak ditemukan korpus qiraat sejajar Hafs–Warsh–dst. berbahasa Indonesia dengan standar DRAF/TERVALIDASI.
+
+## 6. Asisten tafsir berbasis sitasi
+
+- Tidak ditemukan asisten tafsir yang mewajibkan sitasi ayat + kitab tafsir, menampilkan tingkat kepastian, dan menolak menjawab tanpa sumber. LLM umum justru sering mengarang tafsir — inilah celah yang dicatat di blueprint.
+
+## Implikasi untuk lab
+
+1. Fondasi (Leeds/QAC, Tanzil, QuranLab) sebaiknya **dipakai, bukan dibuat ulang** — QuranLab bahkan bisa jadi sumber tafsir Arab klasik tambahan bila diperlukan.
+2. Pembeda yang masih bertahan: lapisan Indonesia + perbandingan Hamka–Quraish Shihab–Kemenag per ayat + standar validasi auditabel + knowledge graph Indonesia + korpus qiraat Indonesia.
+3. Yang paling perlu diwaspadai: **QuranRecords** (pilar 4) dan **tesis UGM** (pilar 1, sisi terjemahan) — keduanya harus dirujuk dengan benar bila lab dipublikasikan, bukan diabaikan.
+4. Langkah berikut yang disarankan: penelusuran Sinta/Google Scholar + Garuda untuk tesis/disertasi Indonesia tentang korpus Qur'an, dan pengecekan lisensi atas teks Hamka/Al-Mishbah/Kemenag sebelum perbandingan tafsir dipublikasikan.
+
+## 7. Penelusuran Sinta/Google Scholar/Garuda (2026-11-30)
+
+**Metode:** pencarian web terarah berbahasa Indonesia dan Inggris yang mengindeks Garuda (garuda.kemdikbud.go.id), jurnal terindeks Sinta, dan Google Scholar. Kueri: korpus Al-Qur'an, korpus terjemahan Al-Qur'an, anotasi linguistik/morfologi Al-Qur'an, ontologi/knowledge graph Qur'an, perbandingan tafsir digital Hamka–Quraish Shihab, korpus qiraat, dan korpus audio ASR Al-Qur'an. **Batasan:** ini bukan kueri langsung di portal sinta.kemdikbud.go.id atau scholar.google.com (tidak ada browser live pada penelusuran ini), dan bukan sensus lengkap — tesis/skripsi di repositori kampus yang tidak terindeks mesin pencari bisa luput. Temuan yang judul/penulis/tahunnya tidak terbaca dari sumber yang diakses dicatat sebagai **belum terverifikasi**, bukan ditebak.
+
+### 7.1 Korpus terjemahan dan anotasi linguistik (pilar 1 — paling dekat)
+
+- **Tesis UGM — "Pengembangan Model Pembangunan Korpus Terjemahan Al-Quran Berbahasa Indonesia yang Memiliki Informasi Linguistik Teks Bahasa Arab"** (penulis dan tahun tidak tercantum pada halaman repositori yang terbaca — belum terverifikasi; Universitas Gadjah Mada). Model pembangunan korpus terjemahan Indonesia pada tahap pemrosesan: anotasi Part of Speech (POS) berbasis aturan memakai informasi linguistik Arab dari korpus Qur'an yang sudah ada, akurasi prediksi lokasi POS 97,54%; anotasi semantik independen disimpan di RDBMS. Karya akademik tentang *model pembangunan*, bukan platform korpus multilapis yang berjalan. Tautan: https://etd.repository.ugm.ac.id/penelitian/detail/170378 — Relevansi: pilar 1, paling dekat.
+- **Ayuningtyias, Agustin, Gusmita, Purwatiningtyas (2021), "Anotasi Semantik Untuk Pembangunan Korpus Sistem Tanya Jawab Non-Factoid", *Jurnal Linguistik Komputasional* Vol. 4 No. 1 (INACL, terindeks Sinta).** Korpus dari terjemahan Surah Al-Baqarah (286 ayat, hanya 14 ayat terpakai karena pola kalimat), dipecah menjadi 286 berkas .txt, anotasi semantik untuk sistem tanya jawab. DOI: 10.26418/jlk.v4i1.44 — Relevansi: pilar 1 (anotasi semantik terjemahan Indonesia) dan pilar 5 (tanya jawab).
+- **Setiarini, Gusmita, Agustin (2020), "Sistem Tanya Jawab Menggunakan Kata Tanya Non-Factoid pada Terjemah Bahasa Indonesia Surat Al Baqarah", *Jurnal Linguistik Komputasional* Vol. 3 No. 1.** Analisis pola kalimat terjemahan Al-Baqarah untuk tanya jawab non-factoid; 73,33% jawaban benar (vs 51,11% tanpa pola kalimat). DOI: 10.26418/jlk.v3i1.31 — Relevansi: pilar 1 dan pilar 5.
+- **Hizbullah & Muchlis (2017), "Projected Characteristics and Content of Arabic Corpus in Indonesia", *ICCLAS 2017* (Atlantis Press).** Proyeksi karakteristik dan isi korpus Arab di Indonesia (korpus regional dan diakronis, tujuh klasifikasi isi) — rencana/proyeksi, bukan korpus Qur'an yang sudah jadi. Tautan: https://www.atlantis-press.com/article/25891004.pdf — Relevansi: pilar 1, konteks perencanaan korpus di Indonesia.
+- **Asma' & Ghozali (2025), "Analisis Bahasa Al-Qur'an Berbasis Big Data: Kajian Korpus dan Semiotika", *FICOSIS* Vol. 4, UIN Ponorogo.** Memakai proyek Tanzil dan Quranic Arabic Corpus (QAC) untuk analisis semantik leksem *nashara* dan turunannya; mencatat keterbatasan QAC (tidak memuat konteks historis, sosial, intertekstual 'ulum al-Qur'an). Tautan: https://prosiding.uinponorogo.ac.id/index.php/ficosis/article/download/1564/847/3331 — Relevansi: pilar 1 (pemakaian korpus yang ada, bukan pembangunan korpus baru).
+- **Siti Sofiyah (2021), tesis UIN Sunan Kalijaga, "Upaya Meningkatkan Keterampilan Terjemah dengan E-Modul Berbasis Quranic Arabic Corpus (QAC) di Prodi PBA UMY".** Pengembangan e-modul terjemah berbasis QAC (model ADDIE); produk dinilai valid oleh ahli materi/media dan meningkatkan hasil belajar. Pemakaian QAC untuk pengajaran, bukan pembangunan korpus. Tautan: https://digilib.uin-suka.ac.id/id/eprint/48779/1/19204020018_BAB-I_IV-atau-V_DAFTAR-PUSTAKA.pdf — Relevansi: pilar 1, pemakaian.
+- **Gusniar Yulianti (2022), skripsi UIN Sunan Gunung Djati Bandung, "Part of Speech Tagging Al-Qur'an menggunakan kombinasi dengan Metode K-Nearest Neighbor dan Naive Bayes".** POS tagging Arab Qur'an pada Surah Al-Baqarah (6.115 kata); akurasi maksimal Naive Bayes 54,50%. Tautan: https://digilib.uinsgd.ac.id/68305/ — Relevansi: pilar 1 (anotasi POS teks Arab, bukan terjemahan Indonesia).
+- **Ardiyani (2020), "Anaphora Resolution on Al-Quran with Indonesian Translation", *Indonesian Journal on Computing* Vol. 5 Issue 2, hlm. 99–106 (Telkom University).** Coreference/anaphora resolution pada terjemahan Indonesia dengan SVM (fitur i dan j); akurasi terbaik 88,08%. DOI: 10.21108/indojc.2020.5.2.496 — Relevansi: pilar 1 (anotasi rujukan kata ganti pada terjemahan Indonesia).
+- **Kurniawan (2020), "Building Related Words in Indonesian and English Translation of Al-Qur'an Vocabulary Based on Distributional Similarity", *Jurnal Teknologi Informasi dan Terapan* Vol. 7 No. 1.** Word embedding FastText + cosine similarity atas kosakata terjemahan Inggris dan Indonesia; korelasi Pearson 0,3398 (korpus Indonesia) dan 0,2326 (korpus Inggris). DOI: 10.25047/jtit.v7i1.135 — Relevansi: pilar 1 dan pilar 3 (relasi antarkata).
+- **Amalia & Bijaksana (2020), "Semantic Model Evaluation Dataset For Indonesian In Al-Qur'an Vocabulary: Similarity and Relatedness", *Jurnal Teknologi Informasi dan Terapan* Vol. 7 No. 1.** Dataset evaluasi 500 pasangan kata (nomina dan verba) dari 6.236 ayat; korelasi Spearman 0,909. DOI: 10.25047/jtit.v7i1.137 — Relevansi: pilar 1 dan pilar 3.
+- **Artikel Garuda — tool anotasi *coreference resolution* dengan Naive Bayes (akurasi 80%).** Abstrak terbaca lewat Garuda, tetapi judul dan penulis **belum terverifikasi** (hanya halaman penulis Garuda yang tampil). Relevansi: pilar 1 — dicatat sebagai temuan belum terverifikasi, jangan dikutip tanpa cek.
+- **Artikel Garuda — model berkas korpus digital Al-Qur'an (word list dan konkordansi, aplikasi WordSmith dinilai paling memadai untuk teks Arab).** Judul dan penulis **belum terverifikasi** (hanya abstrak Garuda yang tampil). Relevansi: pilar 1 — temuan belum terverifikasi.
+- **Aminudin dkk. (2024), "Pengolahan Korpus Dataset Audio Bacaan Al-Qur'an Menggunakan Metode Wav2Vec 2.0", *JEPIN* Vol. 10 No. 1, hlm. 104–109 (Universitas Muhammadiyah Malang; diterbitkan Program Studi Informatika UNTAN).** Korpus *audio* bacaan Al-Qur'an: ±24 ribu dataset rekaman dari 170 santri (usia 4–16 tahun) dengan transkripsi tekstual; akurasi 65,52%, precision 0,83, recall 0,66, F1-score 0,73, WER 0,5. DOI: 10.26418/jp.v10i1.71576 — Relevansi: korpus bacaan, bukan korpus teks/qiraat; relevansi tidak langsung ke pilar 4 (lapisan bacaan), bukan korpus varian qiraat.
+
+### 7.2 Knowledge graph / ontologi Qur'an (pilar 3 — paling dekat di Indonesia)
+
+- **Hakim, Monika, Nasution & Nasution (2020), "Visualisasi Tematik Al-Qur'an Berbasis Knowledge Graph", *Jurnal Linguistik Komputasional* Vol. 3 No. 1 (Universitas Islam Riau / Universitas Riau).** Model manajemen publikasi tematik dan visualisasi hubungan ayat–tema dalam graph database Neo4j; data tematik dari Al-Qur'an Amazing (Cordoba), teks dari qurandatabase.org; rata-rata precision 1 dan F-score 0,56 (pencarian surat–ayat) dan precision 1 / F-score 1 (pencarian tema). Penulis menyatakan tidak membuat ontologi baru. Tautan: https://repository.uir.ac.id/21147/1/J5.pdf — Relevansi: pilar 3, **paling dekat di Indonesia** (visualisasi tematik berbasis knowledge graph, tetapi cakupan tema, bukan jaringan nabi–kaum–tempat–hukum–konsep–akhlak Makki vs Madani).
+- **Safira dkk. (2022), "Aplikasi Pencarian Informasi Al-Quran dengan Ontologi Web Semantik", *Jurnal Elektronik Ilmu Komputer Udayana* Vol. 11 No. 1 (Universitas Udayana).** Model ontologi domain Al-Qur'an (Methontology) untuk pencarian isi Al-Qur'an; hirarki juz–surah–ayat. Tautan: https://www.academia.edu/121272967/Aplikasi_Pencarian_Informasi_Al_Quran_dengan_Ontologi_Web_Semantik — Relevansi: pilar 3.
+- **Telkom University — "Sistem Tanya Jawab Berbasis Ontologi untuk Terjemahan Al-Qur'an dalam Bahasa Indonesia" (buku karya ilmiah; penulis dan tahun tidak terverifikasi dari abstrak yang terbaca).** Ontologi RDF/OWL + kueri SPARQL untuk tanya jawab atas terjemahan Indonesia; diuji dengan 20 competency queries (entitas, relasi, multi-hop); precision, recall, dan F1-score 1,00; waktu respons 0,04–0,17 detik. Tautan: https://openlibrary.telkomuniversity.ac.id/pustaka/files/246506/abstract/sistem-tanya-jawab-berbasis-ontologi-untuk-terjemahan-al-qur-an-dalam-bahasa-indonesia-dalam-bentuk-buku-karya-ilmiah.pdf — Relevansi: pilar 3 dan pilar 5.
+- **Tugas akhir ITB — "Pembangunan Ontologi Semi-Otomatis dari Korpus Teks Alquran Terjemah Bahasa Indonesia" (Kevin Muharyman Alhaafizh; tahun tidak terverifikasi).** Ontologi dari korpus teks terjemahan Indonesia secara semi-otomatis (NLP), direpresentasikan sebagai pohon graf konsep–relasi; evaluasi ahli 80,06% (aspek konsep dan relasi). Tautan: https://digilib.itb.ac.id/gdl/view_data/pembangunan-ontologi-semi-otomatis-dari-korpus-teks-alquran-terjemah-bahasa-indonesia/ — Relevansi: pilar 3.
+- **Artikel Garuda (*JOIV: International Journal on Informatics Visualization*) — tanya jawab semantik Qur'an berbahasa Indonesia dengan graph-based summarization dan KNN.** Cakupan dataset terbatas pada tema rukun Islam; ROUGE F1 72%; persetujuan ahli 62,11% / 66,15% / 19,61% per topik. Judul dan penulis **belum terverifikasi** (hanya abstrak Garuda yang tampil). Relevansi: pilar 3 dan pilar 5 — temuan belum terverifikasi.
+- **Artikel *IJACSA* Vol. 16 No. 1 (2025), "An Ensemble Semantic Text Representation with Ontology and Query Expansion for Enhanced Indonesian Quranic Information Retrieval" (Universitas Abdurrab, Universitas Riau, Universiti Tun Hussein Onn Malaysia).** Ensemble Word2Vec + FastText + GloVe dengan ontologi dan query expansion untuk pencarian ayat tematik berbahasa Indonesia; rata-rata relevansi 88% (vs Word2Vec 75%, FastText 80%, GloVe 82%). Tautan: https://thesai.org/Downloads/Volume16No1/Paper_48-An_Ensemble_Semantic_Text_Representation_with_Ontology.pdf — Relevansi: pilar 3 (pencarian semantik, bukan knowledge graph penuh).
+
+### 7.3 Perbandingan tafsir (pilar 2 — celah bertahan)
+
+Tidak ditemukan platform, aplikasi, atau korpus digital yang membandingkan tafsir secara sistematis per ayat. Yang ditemukan adalah studi komparatif kualitatif (*library research*) per tema atau per surah — semuanya membandingkan dua mufasir pada topik tertentu, tanpa mesin perbandingan dan tanpa Kemenag sebagai pembanding sistematis:
+
+- Reinterpretasi konsep *ta'āruf* (Quraish Shihab vs Hamka), *Jurnal Inovasi Global* Vol. 4 No. 1, Januari 2026.
+- Kisah Nabi Musa (Tafsir Al-Azhar vs Tafsir Al-Mishbah), artikel Garuda, 15 Agustus 2024.
+- Tafsir Surat Al-Ma'un (Al-Mishbah vs Al-Azhar), Wiranata (2024), skripsi UIN Fatmawati Sukarno Bengkulu.
+- *Ghaḍḍul baṣar* QS An-Nūr 30–31 (Hamka vs Quraish Shihab), skripsi UIN Bukittinggi (repository.uinib.ac.id).
+- Dakwah media sosial QS An-Nahl 125–127 (Al-Azhar vs Al-Mishbah), Rahmadani (2025), skripsi UIN Satu Tulungagung.
+
+Kesimpulan pilar 2: perbandingan Hamka–Quraish Shihab sudah lazim sebagai kajian kualitatif per tema, tetapi **tidak ada** yang melakukannya secara sistematis per ayat untuk seluruh Qur'an, apalagi dengan Kemenag sebagai pembanding ketiga dan analisis pola kesepakatan/perbedaan.
+
+### 7.4 Korpus qiraat (pilar 4 — tidak ditemukan dari jalur ilmiah Indonesia)
+
+Tidak ditemukan korpus qiraat (Hafs–Warsh dan seterusnya, sejajar per ayat, berbahasa Indonesia) dari Sinta/Garuda/Google Scholar dalam penelusuran ini. Yang terdekat hanyalah korpus audio ASR (Aminudin dkk. 2024, §7.1) — korpus *bacaan*, bukan korpus *varian qiraat*. Pendahulu terdekat pilar 4 tetap QuranRecords dari penelusuran web (§5).
+
+### 7.5 Asisten tafsir berbasis sitasi (pilar 5 — tidak ditemukan)
+
+Tidak ditemukan asisten tafsir yang mewajibkan sitasi ayat + kitab tafsir, menampilkan tingkat kepastian, dan menolak menjawab tanpa sumber. Yang ada adalah sistem tanya jawab Qur'an (JLK 2020/2021, ontologi QA Telkom, JOIV) — menjawab dari korpus/ontologi tanpa standar sitasi tafsir dan tanpa penolakan eksplisit bila sumber tidak ada.
+
+### 7.6 Klarifikasi: "QuranLab" dan "Mishkat"
+
+**"QuranLab" bukan satu dataset.** Yang terverifikasi: proyek relawan yang sama menerbitkan (setidaknya) dua dataset Hugging Face yang berbeda — `quranlab/quran` (300 config: 185 terjemahan, 111 tafsir, 2 resensi Arab, 1 morfologi, 1 paralel; 79 bahasa) dan `quranlab/quran-tafsir` (109 config, 33 bahasa, 679.724 baris). Selain itu terdapat salinan/cermin dengan README identik di namespace `nassimjp/quran` dan `nassimjp/quran-tafsir`. Jadi "QuranLab" di §2 adalah nama proyek payung, bukan satu dataset. Angka "82 bahasa, 191 terjemahan, 111 tafsir" di §2 merujuk pada `quranlab/quran` pada tanggal penelusuran sebelumnya; kartu dataset kini menampilkan 79 bahasa / 185 terjemahan — perbedaan ini kemungkinan pembaruan dataset, dicatat bukan diputuskan. Klaim "empat entitas berbeda" **tidak terverifikasi** sebagai empat proyek independen — yang terverifikasi adalah dua dataset ditambah dua cermin di bawah nama berbeda.
+
+**"Mishkat" adalah (setidaknya) empat entitas berbeda dengan nama yang sama — wajib menyebut yang mana:**
+
+1. **Mishkāt, UTS Qatar (https://www.uts.qa/en/software/mishkat)** — "The Qur'an as a computed knowledge graph — read, traced, connected and searched by meaning", disertai Nibrās (AI researcher yang mengutip ayat hanya dari output tool dan mengatribusikan setiap fakta ke sumbernya). Setiap klaim diberi grade: *computed* (diturunkan hanya dari teks, morfologi, dan dua leksikon klasik — bukan dari tafsir), *quoted* (dikutip verbatim dengan atribusi kitab), *generated* (inferensi terkendali, diberi label). **Inilah "Mishkat dari Qatar" yang paling dekat dengan lab secara keseluruhan** (pilar 3 + pilar 5). Perbedaannya dengan lab: berbasis teks Arab + leksikon klasik, tanpa anotasi Indonesia, tanpa perbandingan Hamka–Quraish Shihab–Kemenag, tanpa korpus qiraat Indonesia; produk perangkat lunak komersial UTS (Doha), bukan proyek terbuka — status akses/ketersediaan publiknya **belum terverifikasi**.
+2. **Mishkat, Qanatir Doha Services (http://qanatir.qa/mishkat/)** — platform pendidikan Qur'an untuk sekolah dan pusat tahfiz di Qatar (pelacakan hafalan, revisi, laporan orang tua). Bukan korpus riset.
+3. **Mishkat (https://mishkat-coran.vercel.app/)** — platform digital Islam berbahasa Prancis (Qur'an, hadis, sira, alat ibadah). Bukan korpus riset.
+4. **Mishkat (https://mishkat.mssid.org)** — korpus ceramah Islam berbahasa Arab klasik dari YouTube (terutama kanal Syekh Ahmad Al-Sayyed), ditranskripsi dan dilengkapi server MCP. Bukan korpus Qur'an.
+
+### 7.7 Kesimpulan penelusuran ilmiah (2026-11-30)
+
+- **Tidak ditemukan proyek Indonesia yang mengerjakan kombinasi kelima pilar lab.** Temuan ini konsisten dengan penelusuran web §1–§6.
+- **Paling dekat per pilar:** pilar 1 — tesis UGM (model pembangunan korpus terjemahan + anotasi POS) dan artikel JLK atas terjemahan Al-Baqarah; pilar 2 — tidak ada platform, hanya studi komparatif kualitatif per tema; pilar 3 — makalah knowledge graph tematik UIR 2020 (Neo4j) serta ontologi QA Telkom/ITB; pilar 4 — tidak ada dari jalur ilmiah Indonesia; pilar 5 — tidak ada asisten sitasi.
+- **Yang belum terverifikasi dan jangan dikutip tanpa cek:** judul/penulis artikel Garuda tentang tool anotasi coreference (Naive Bayes), model berkas korpus WordSmith, dan QA semantik JOIV; penulis/tahun tesis UGM dan karya ilmiah ontologi Telkom; tahun tugas akhir ontologi ITB; status akses publik Mishkāt UTS Qatar.
+- **Klaim "pertama" tetap tidak boleh dipakai.** Penelusuran ini memakai pencarian web terarah atas indeks Garuda/Sinta/Google Scholar, bukan kueri langsung di portal Sinta/Scholar dan bukan sensus lengkap repositori kampus. Sebelum klaim apa pun dipakai di publikasi/proposal resmi, perlu penelusuran literatur formal dan pengecekan lisensi teks Hamka/Al-Mishbah/Kemenag.
