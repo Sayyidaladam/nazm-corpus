@@ -1,0 +1,892 @@
+                                                               JIQSA 2 (2017): 149–168
+
+
+
+
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)
+
+                          JAWAD ANWAR QURESHI
+
+
+
+                                       Abstract
+
+   This paper focuses on the structure of Sūrat Yūsuf (Q 12), arguing that
+   the sūrah demonstrates the most prominent features of ring composition
+   more intricately than scholarship has thus far acknowledged. This paper
+   first considers guidelines for arguing for ring composition, following critical
+   scholarship on ring composition and Mary Douglas’ Thinking in Circles. It
+   then demonstrates that Q 12 displays an intricate structure of mirroring,
+   concentric composition, and parallelism, and draws attention to the literary
+   markers and correspondences between mirrored elements throughout the
+   narrative. The final section goes beyond the form of the sūrah to address its
+   broader argument by placing it in the context of the third Meccan phase
+   of the Prophet Muḥammad’s mission. The themes of betrayal, treachery,
+   exile, reconciliation, forbearance, and reunion are central to this narrative
+   and reflect the anxiety and despair of Muḥammad in this period. This
+   paper demonstrates the utility of analyzing passages of the Qurʾān for ring
+   composition, while adhering to stricter criteria for this type of analysis.
+
+                                      Keywords
+
+   Joseph, ring composition, Mary Douglas
+
+Recent decades have witnessed a growing body of Western scholarship on the
+thematic coherence and structural unity of qurʾānic sūrahs.1 Michel Cuypers,
+for example, has demonstrated the value of applying methods of rhetorical
+criticism derived from Biblical Studies to examine sūrahs for symmetry,
+parallelism, and ring and mirror compositions.2 More recently, Raymond
+
+    1. An earlier version of this paper was delivered at the Annual Meeting of the
+International Qur’anic Studies Association held in San Antonio, Texas, USA, in
+November 2016, and was subsequently awarded the 2017 Andrew Rippin Best Paper
+Prize, open to papers delivered at IQSA Annual Meetings by junior scholars. The
+prize is given in honor of Prof. Andrew Rippin (1950–2016), a leading scholar of the
+Qurʾān and inaugural president of the International Qur’anic Studies Association
+(2014). The present paper is a revised and expanded version of that paper.
+    2. See Michel Cuypers, The Banquet: A Reading of the Fifth Sura of the Qurʾan (Miami,
+
+
+
+doi: http://dx.doi.org/10.31441/jiqsa.2.2017.a007
+150                                                     JAWAD ANWAR QURESHI
+
+Farrin has argued that the Arabic poetic tradition employed concentric
+symmetry and that such symmetry is evident in the Qurʾān.3 On the other
+hand, such studies have been criticized for overlooking objective textual
+criteria in their efforts to discover ring composition. In a review essay on
+the works of Cuypers and Farrin, Nicolai Sinai laments how arguments for
+ring composition are “often counterintuitive and even arbitrary,” often based
+on interpretations of evidence that are “frequently weak or self-servingly
+selective,” and at the same time literary signals that would commonsensically
+indicate a composition’s structure are ignored in the attempt to “discover”
+rings.4 Sinai’s advice is not to abandon the search for ring composition but
+to move away from what appear to be highly subjective readings and to
+insist that claims for intratextual correspondences in a sūrah be “compelling,
+specific, and ideally also exclusive, meaning that they should not also apply
+to further sections of the sura.”5 He provides two suggestions that should be
+starting points for such investigations. The first is to remain true to the literary
+markers within the text (topical shifts, rhyme, use of vocatives, etc.) and to
+thoroughly lay out their structural significance. After this “thick description”
+of the passages’ literary markers, one would then catalogue the intertextual
+overlaps within the sūrah.6 Sinai’s recommendations thus are intent on not
+sacrificing the literary features of the text to structure as well as making the
+argument for a given structure from the text itself.
+    Building on Sinai’s suggestions and concerns about the highly subjective
+way in which proponents of qurʾānic ring composition have made their
+case, I suggest that if one wants to make a case for ring compositions, one
+would do well to adhere to Mary Douglas’ description of conventions in ring
+composition. Most proponents of ring composition cite Douglas’ Thinking in
+Circles, but generally do not adhere to her recommendations for discovering
+ring compositions, other than noting that “the meaning is in the middle.”7
+Douglas describes ring composition as “a construction of parallelisms that
+must open a theme, develop it, and round it off by bringing the conclusion
+
+FL: Convivium, 2009); idem, The Composition of the Qurʾān: Rhetorical Analysis, trans.
+Jerry Ryan (London: Bloomsbury, 2015); and idem, “Structures rhétoriques dans le
+Coran: Une analyse structurelle de la sourate ‘Joseph’ et de quelques sourates brèves,”
+MIDEO 22 (1995): 107–195.
+    3. See Raymond Farrin, Structure and Quranic Interpretation: A Study of Symmetry and
+Coherence in Islam’s Holy Text (Ashland, OR: White Cloud Press, 2014).
+    4. See Nicolai Sinai, “Review Essay: Going Round in Circles,” JQS 19 (2017):
+106–122, 108.
+    5. Ibid., 114.
+    6. Ibid., 119–120.
+    7. See Mary Douglas, Thinking in Circles: An Essay on Ring Composition (New Haven,
+CT: Yale University Press, 2010), 10.
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                                 151
+
+back to the beginning,”8 and abstracts seven conventions that one can expect
+to see in long ring compositions. These conventions, she warns, are not rules
+in the sense that ring compositions strictly adhere to them; rather, they are
+so commonly observed that they function like rules of some sort.9 The first
+of these conventions is that the composition contains an exposition or prologue,
+which sets up the theme, characters, and narrative. It usually tells of a dilemma
+that has to be faced and ultimately resolved. The second convention is that
+the narrative is split into two halves, the first setting up a narrative tension and
+the second resolving it. These halves are structured in parallel sections in which
+carefully balanced correspondences are placed, to which the listener can latch
+on. To mark the beginning and resolution of these parallel sections, indicators
+are used, such as the repetition of certain words, a phrase, or a refrain. One
+of the most important features of a ring composition is that the center is loaded;
+the center is the most important part of ring composition, as it contains the
+central theme, moral lesson, or pivotal/climactic moment in a text. Douglas
+also notes that there can be rings within rings, where a large ring might have
+smaller rings within it. Finally, the two ends of the story must have closure,
+signaling the completion of the ring.
+    Many of the scholars that argue for the thematic unity and unified structure
+of sūrahs have been drawn to Q 12. This is naturally so, as Q 12 demonstrates
+the greatest narrative unity, telling the story of the biblical patriarch Joseph
+over 111 verses. Mustansir Mir has written two articles on the literary aspects
+of Q 12, alluding to the story’s ring structure.10 Angelika Neuwirth has
+provided a detailed colometric analysis of Q 12.11 Jaakko Hämeen-Anttila
+presents a “thick description” of the lexicon of the sūrah and draws attention
+to the symmetrical structure of the narrative, but does not make a case for
+ring composition.12 Neal Robinson describes the structure of Q 12 as “loosely
+chiastic” and provides a useful outline of the sūrah but does not investigate this
+
+
+
+
+    8. Ibid., x.
+    9. Ibid., 35–38.
+    10. See Mustansir Mir, “Irony in the Qurʾān: A Study of the Story of Joseph,”
+in Issa J. Boullata (ed.), Literary Structures of Religious Meaning in the Qurʾān (Richmond:
+Curzon, 2000), 173–187; idem, “The Qurʾānic Study of Joseph: Plot, Themes, and
+Characters,” MW 76 (1986): 1–15.
+    11. See Angelika Neuwirth, “Zur Struktur der Yūsuf-Sure,” in Werner Diem and
+Stefan Wild (eds.), Studien aus Arabistik und Semitistik (Wiesbaden: Harrassowitz, 1980),
+125–152.
+    12. See Jaakko Hämeen-Anttila, “‘We Will Tell You the Best of Stories,” StOr 67
+(1991): 7–32.
+152                                                       JAWAD ANWAR QURESHI
+
+further.13 Only Cuypers has dedicated an article to the ring structure of Q
+12, presenting a ring structure that resembles Robinson’s chiastic structure.14
+    This article builds on the rich literature on Q 12 and couples Sinai’s
+recommendations about literary markers with Douglas’ description of the
+conventions of ring composition to argue that Sūrat Yūsuf (Q 12) bears all
+of the markings of ring composition. In cataloguing the literary markers in
+Q 12 and their correspondences, and considering them in light of Douglas’
+conventions, I argue that this sūrah has an overarching concentric ring
+composition (ABC/x/C′B′A′), and that sections within this arrangement
+reflect parallelism (ABC/A′B′C′) as well as mirroring (ABC/C′B′A′). In
+the process, I attempt to demonstrate the practicability of applying stricter
+literary-structural criteria to determine ring composition throughout the
+Qurʾān.
+    Having laid out the structure of Q 12, I then present its overall argument
+by situating it in the third Meccan phase before the hijrah, reflecting the
+futility of the Prophet Muḥammad’s preaching and his growing despair of
+the impending punishment. Joseph’s relationship with his brothers serves
+as a model for Muḥammad and his followers in their relationship with the
+Meccans, and the sūrah contains an implicit promise of victory for Muḥammad
+and his nascent community.
+
+
+                             Ring Structure of Q 12
+Q 12 is arranged concentrically following a pattern of ABC/D/C′B′A′. This
+can be broadly outlined as follows:
+
+A. 1–3. Preface
+     B. 4–6. Joseph’s dream
+          C. 7–18. Jacob’s family drama; Joseph separated from Jacob
+               D. 19–57. Joseph in Egypt
+          C′. 58–98. Jacob’s family drama; Joseph reunited with Jacob
+     B′. 99–101. Fulfillment of Joseph’s dream
+A′. 102–111. Conclusion
+
+[A] We have the opening three verses, which include the ḥurūf al-muqaṭṭaʿah
+(disconnected letters), the letters alif lām rā, followed by an address to
+Muḥammad telling him that he is taught “the best of stories” (aḥsan al-qaṣaṣ)
+of which he had no previous knowledge. [B] Verses 4–6 present the first act
+
+   13. See Neal Robinson, Discovering the Qurʾan: A Contemporary Approach to a Veiled Text
+(2nd ed.; Washington, DC: Georgetown University Press, 2003): 148–149, 157–158.
+   14. Cuypers, “Structures rhétoriques.”
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                             153
+
+of the narrative, with Joseph recounting his dream to his father Jacob: Joseph
+saw eleven stars, the sun, and the moon all bowing down to him. From there,
+the major movements of the narrative can be schematized as follows: [C] in
+verses 7–18 we are introduced to the family drama with Joseph’s brothers’
+plot to kill him, though they agree instead to cast him into a well, fake his
+death, and deceive their father. [D] This is followed by the center ring, verses
+19–57, the longest part of the narrative, telling Joseph’s story in Egypt. [C′]
+The next scene, verses 58–98, brings us back to the family drama between
+Joseph and his brothers; this time, however, he deceives them and devises a
+scheme to be reunited with his brother Benjamin and father Jacob.15 [B′] The
+last scene of the narrative, verses 99–102, provides closure to the story, ending
+as it began, with Joseph’s dream now fulfilled as his father, mother, and eleven
+brothers bow down to him. [A′] The sūrah then concludes with an address to
+Muḥammad that affirms his revelation and restates the warning against those
+who would deny his preaching. This is the general ring structure of Q 12,
+which begins and ends with an address to Muḥammad that frames the family
+drama between Jacob and his children, Joseph and his brothers, with the
+center of the dramatic narrative being Joseph’s activities in Egypt.
+    As Douglas noted, one of the key features of ring composition is that
+the focus of the composition is on the middle. When we look at the middle
+of Q 12 as just outlined, [D] Joseph in Egypt, we find that this part of the
+narrative too is organized concentrically. This section can be outlined as
+follows:
+
+D.1. 19–21. Joseph is a slave in Egypt
+     D.2. 22–35. Joseph is tempted and imprisoned
+          D.3. 36–49. Joseph interprets dreams
+     D.2′. 50–51. Joseph is exonerated and freed
+D.1′. 54–57. Joseph is made overseer of the storehouses
+
+Broadly speaking, Joseph’s story in Egypt has three main acts. [D.1] After
+being cast into a well by his brothers, Joseph is found by a passing caravan
+which takes him to Egypt and sells him as a slave. [D.2] There Joseph is
+bought by an Egyptian—the biblical Potiphar, and the qurʾānic al-ʿAzīz. The
+latter’s wife, Zulaykhā, attempts to seduce Joseph, but he resists her come-ons.
+Joseph is cast into prison, and it is here that we reach the center of this ring,
+[D.3] as Joseph interprets the dreams of two of his fellow prisoners and the
+
+    15. For the sake of readability, I will use the proper nouns from extra-qurʾānic
+sources for characters in the narrative who are not named in the sūrah. Thus, I will use
+“Potiphar” instead of al-ʿAzīz, “Zulaykhā” instead of imraʾat al-ʿAzīz, and “Benjamin”
+for Joseph’s brother.
+154                                                  JAWAD ANWAR QURESHI
+
+king. After this, [D.2′] he is exonerated of any wrongdoing and set free. As a
+reward for his knowledge and honesty, [D.1′] he is made the overseer of the
+storehouses.
+    When we look at the series of events in this section closer, we find that
+the parallels are in fact more detailed than what we noticed at first glance.
+[D.1–D.7] The concentric structure appears much stronger, with the center
+of this ring being the king’s dream.
+
+D.1. 19–21. Joseph is a slave in Egypt
+    D.2. 23–24. Joseph resists Zulaykhā out of loyalty to Potiphar
+        D.3. 24–29. Zulaykhā assaults him
+             D.4. 30–32. Zulaykhā displays Joseph, women cut hands
+                 D.5. 33–35. Joseph is imprisoned
+                       D.6. 36-41. Joseph interprets dreams of prisoners
+                            D.7. 42. Freed prisoner forgets Joseph
+                                 D.8. 43–44. King has a dream
+
+From the beginning of the sūrah until this point, Joseph is afflicted with one
+trial after another. His brothers conspire to kill him, he is cast into a well, and
+he is taken to Egypt, separated from his beloved father and brother. [D.1] In
+Egypt, he is sold as a slave and [D.2] resists Zulaykhā’s attempts to seduce him
+out of loyalty to Potiphar. [D.3] Zulaykhā then sexually assaults Joseph and
+the two are caught in a compromising position by Potiphar. Zulaykhā’s peers
+are scandalized by her behavior, and [D.4] she puts Joseph on display to these
+women. They become so enraptured by his beauty that while cutting fruit
+they unknowingly cut their own hands. [D.5] Joseph is then imprisoned, and
+[D.6] is asked to interpret the dreams of two of his fellow inmates. As one of
+them is set free, Joseph implores him to mention him to his master, but [D.7]
+the prisoner is made to forget by Satan.
+    At this point, Joseph’s fate begins to change and we find each of his
+misfortunes undone one by one. [D.8] The king mentions to his court a
+dream that he had the previous night that he would like interpreted, and
+[D.7′] Joseph’s former cellmate suddenly remembers him and seeks him
+out to interpret the king’s dream. [D.6′] After interpreting the dream to the
+king’s satisfaction, [D.5′] the king asks that Joseph be brought to him. [D.4′]
+However Joseph sends the messenger back to the king, asking him to inquire
+about “the women who cut their hands,” who now declare him innocent of
+any wrongdoing. [D.3′] This is immediately followed by Zulaykhā confessing
+that she tried to seduce him, thereby [D.2′] exonerating Joseph before
+Potiphar. [D.1′] The king, witnessing testimony of Joseph’s trustworthiness
+and seemingly impressed with Joseph’s ability to interpret dreams, makes
+Joseph the overseer of the storehouses.
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                     155
+
+    As the above schema illustrates, each of Joseph’s misfortunes is
+systematically undone in the exact reverse order in which they occurred, with
+the turning point in the narrative being the king’s dream.
+
+                              D.7′. 45. Freed prisoner remembers Joseph
+                         D.6′. 46–49. Joseph interprets dream of king
+                    D.5′. 50. Joseph is freed
+               D.4′. 51. Women declare Joseph innocent
+          D.3′. 51. Zulaykhā declares Joseph innocent
+     D.2′. 52–53. Joseph is exonerated before Potiphar
+D.1′. 54–57. Joseph is made keeper of the storehouses
+
+The entire sūrah can be outlined concentrically as follows, in twenty-one
+scenes:
+
+A. 1–3. Preface
+  B. 4–6. Joseph’s dream
+     C. 7–18. Joseph and his brothers: separated from Jacob
+       D.1. 19–22. Joseph is a slave in Egypt
+          D.2 23, 24. Joseph resists Zulaykhā out of loyalty to Potiphar
+            D.3. 24–29. Joseph is assaulted by Zulaykhā
+               D.4. 30–32. Zulaykhā displays Joseph, women cut hands
+                 D.5. 33–35. Joseph is imprisoned
+                    D.6. 36–41. Joseph interprets dreams of prisoners
+                      D.7. 42. Freed prisoner forgets Joseph
+                         D.8. 43, 44. King has a dream
+                      D.7′. 45. Freed prisoner remembers Joseph
+                    D.6′. 46–49. Joseph interprets dream of king
+                 D.5′. 50. Joseph is freed
+               D.4′. 51. Women declare him innocent
+            D.3′. 51. Zulaykhā declares him innocent
+          D.2′. 52–53. Joseph is exonerated before Potiphar
+       D.1′. 54–57. Joseph is made keeper of the storehouses
+     C′. 58–98. Joseph and his brothers: reunited with Jacob
+  B′. 99–101. Fulfillment of Joseph’s dream
+A′. 102–111. Conclusion
+
+    Another way to illustrate the mirroring and concentric structure of the
+sūrah is in the following table (see Figure 1). Starting from the top and then
+reading down the left column, we have the first half of the sūrah’s narrative
+[A–D.7]. Then, starting from the bottom and reading the right column
+upwards, we continue the narrative and see the correspondences with the
+156                                                       JAWAD ANWAR QURESHI
+
+first half of the sūrah mirrored exactly [D.7′–A′]. The middle column broadly
+notes the tensions from the first half of the sūrah and their resolution in the
+second half.
+
+                      A. 1–3. Preface / A′. 102–111. Conclusion
+ B. 4–6. Joseph’s dream              DREAM /                  B′. 99–101. Joseph’s
+                                  DREAM REALIZED              dream realized
+ C. 7–18. Joseph                    SEPARATION /              C′. 58–98. Joseph
+ separated from Jacob                 REUNION                 reunited with Jacob
+ D.1. 19–22. Joseph sold          STATUS IN EGYPT             D.1′. 54–57. Joseph made
+ as a slave                         LOW / HIGH                keeper of the storehouses
+ D.2. 23, 24. Joseph resists        TEMPTATION/               D.2′. 52, 53. Joseph’s
+ Zulaykhā out of loyalty            EXONERATION               loyalty is confirmed
+ to Potiphar
+ D.3. 24–29. Joseph                 TEMPTATION /              D.3′. 51. Zulaykhā
+ tempted by Zulaykhā                EXONERATION               declares him innocent
+ D.4. 30–32. Zulaykhā               TEMPTATION /              D.4′. 51. Women declare
+ displays Joseph, women             EXONERATION               him innocent
+ cut their hands
+ D.5. 33–35. Joseph put           IMPRISONMENT /              D.5′. 50. Joseph taken out
+ in prison                           FREEDOM                  of prison
+ D.6. 36–41. Joseph                  INTERPRETS               D.6′. 46–49. Joseph
+ interprets dreams of                  DREAMS                 interprets the king’s
+ prisoners.                       PRISONERS / KING            dream.
+ D.7. 42. Freed prisoner            FORGETTING /              D.7′. 45. The freed
+ forgets Joseph                     REMEMBERING               prisoner remembers
+                                                              Joseph
+                               D.8. 43–44. The king’s dream
+Figure 1. The ring structure of Q 12.
+
+What the above presentation of the concentric structure of Q 12 does not
+take into account is the monotheistic sermon that Joseph delivers while in
+prison (vv. 35–42). Some scholars have been drawn to this aspect of the
+narrative, seeing it as the climax of Joseph’s story. Neuwirth, for example,
+describes it as “the crowning keystone in the narrative arch … situated at the
+center of the central complex of scenes.”16 I have marked the king’s dream,
+instead of this sermon, as the center of the ring because the mirroring of
+
+   16. Quoted by Sidney Griffith, The Bible in Arabic: The Scriptures of the “People of the
+Book” in the Language of Islam (Princeton, NJ: Princeton University Press, 2013), 75. See
+Neuwirth, “Zur Struktur der Yūsuf-Sure,” 14.
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                         157
+
+the narrative would not be maintained were the sermon made the center.
+The sermon occurs at what I have marked as [D.5] while Joseph is in prison,
+verses 38–40. Were this taken to be the center, it would not account for the
+parallelism of his former cellmate’s forgetting then remembering, nor the
+symmetry between his interpretation of first the prisoners’ dreams and then
+the king’s. The sermon, however, does not lose any of its importance by not
+being the center of the ring; rather, it is significant because of its proximity to
+the center and Joseph’s disclosing his ability to interpret dreams.
+    Cuypers sees the sūrah not as being concentrically arranged as I have it,
+but as having a mirror structure ABCDEF/F′E′D′C′B′A′.17 He treats Joseph’s
+imprisonment, preaching, and interpretation of the prisoners’ dreams all
+together in [F] as mirroring Joseph’s being in prison and interpreting the
+king’s dream in [F′]. This does not account for a number of points that are
+clearly mirrored, what I have marked as [D.4–D.4′], throwing off the order of
+events. It is only when the king’s dream is treated as the center, as the pivot of
+the story marking a change in Joseph’s fortune, that we can account for the
+mirroring of each scene.
+    A closer look at the verses of Joseph’s imprisonment demonstrates “a ring-
+within-a-ring.” Verses 35 to 42 form a concentric ring the center of which is
+the monotheistic sermon that Joseph delivers to his cellmates.
+
+35. Potiphar decides to imprison Joseph “for a time”
+     36. The prisoners recount their dreams
+          37–40. Joseph delivers a monotheistic sermon
+     41. Joseph interprets their dreams
+42. Joseph remains in prison “for some years”
+
+We can thus see some of the key conventions of ring composition in this sūrah
+that Douglas described: the narrative in two halves, with parallel sections, and
+the pivot of the story in the center. In the first half of the narrative, Joseph is
+subjected to a variety of trials and tribulations, while in the second, he is freed
+of each burden in the opposite sequence of its occurrence and rewarded. We
+can also note a ring-within-a-ring that has as its center Joseph revealing his
+monotheistic faith and preaching to his fellow prisoners.
+
+
+                   Parallelism in Jacob’s Family Drama
+Section [C], detailing Jacob’s family drama, deserves a closer look, as it is in
+fact longer than the central part of the story, Joseph in Egypt [D]. Rather
+
+
+   17. Cuypers, “Structures rhétoriques,” 135.
+158                                                 JAWAD ANWAR QURESHI
+
+than displaying the concentric structure that has been outlined thus far,
+the events in sections [C] and [C′] display, with one exception, parallelism
+(ABCD/A′B′C′D′). In these two sections are six plot points: (1) a plot is
+devised; (2) the brothers plead with Jacob to let one of their siblings go off
+with them despite Jacob’s protests; (3) the brothers lose that sibling, resulting
+in Jacob being separated from them; (4) the brothers return to Jacob, crying,
+with an explanation; (5) evidence is brought in the form of Joseph’s shirt; and
+(6) Jacob doubts the words of his children and resigns himself to be patient.
+    In its eleven verses (vv. 8–18), section [C] contains these six plot points
+in the following order: [C.1] The brothers display their jealousy of both
+Joseph and Benjamin, and set into motion their plot to eliminate Joseph. The
+mention of Joseph “and his brother” is key here, as the latter will be the object
+of plotting in the paralleling section at the end of the sūrah (vv. 8–10). [C.2]
+The brothers then try to convince their father Jacob of their good intentions
+toward Joseph, and Jacob relents (vv. 11–14). [C.3] The brothers then cast
+Joseph into the well and he is separated from them and his father (v. 15).
+The narrator informs the listener that Joseph was inspired at that moment,
+that he would inform his brothers of their action of theirs while they were
+unaware of him. [C.4] The brothers return to Jacob, crying, claiming that
+a wolf ate Joseph (vv. 16–17). [C.5] They produce his shirt with blood on
+it as evidence to the ‘truth’ of their claim (v. 18), [C.6] which Jacob rejects,
+castigating them and sufficing himself with being forbearing in this trial—
+“He said, ‘Nay! Rather your souls have prompted you to do wrong! But it is
+best to be patient’” (v. 18).
+    In section [C′], we find that parallels of these six events occur in the same
+order as above, with one exception. This time, the sibling that the brothers are
+concerned with is Benjamin and not Joseph, and here it is Joseph that plots
+against his brothers. His scheme is ultimately to be reunited with Benjamin
+and Jacob. [C′.1] The brothers, without Benjamin, are in Egypt with their
+goods (biḍāʿah), and Joseph, now the keeper of the storehouses, recognizes
+them. He asks them to return with one of their brothers so that he too might
+get a share of the goods that Joseph is distributing, warning the brothers that
+they would get nothing if they did not return with him. To further entice
+them, Joseph has his servants restore their goods to them, making them think
+that they might actually receive more. This is the beginning of Joseph’s plot
+against the brothers (vv. 58–62). [C′.2] The brothers return to Jacob and
+ask to take Benjamin away to Egypt with them. To Jacob, this is already too
+similar to their request from before regarding Joseph. Finding their goods
+in their bags, they start to think that they can return to Egypt and receive a
+greater portion. The brothers have fallen for Joseph’s plot. Jacob relents to
+his sons’ request but demands that they take an oath to return, and he orders
+them to enter from different gates (vv. 63–68). [C′.3] Seeing Benjamin, Joseph
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                              159
+
+
+ Plot elements       C. 7–18.                         C′. 58–98.
+ Scheme              7–10. The brothers plot          58–62. Joseph plots against
+                     against Joseph                   the brothers
+ Plead with Jacob    11–14. Brothers plead to take    63–68. Brothers plead to take
+                     Joseph                           Benjamin
+ Loss of a brother   15. Brothers lose Joseph         69–79. Brothers lose
+                                                      Benjamin
+ Return to Jacob     16–17. Brothers return to        80–82. Brothers return to
+                     Jacob crying deceitfully         Jacob crying truthfully
+ Joseph’s shirt      18. Brothers bring Joseph’s      87–98.* Brothers bring
+                     shirt with false blood           Jacob’s true shirt
+ Jacob’s             18. Jacob resigns himself to     83–86.* Jacob resigns himself
+ resignation         be patient                       to be patient
+
+Figure 2. Parallelism in Q 12.
+
+reveals his true identity to his brother and puts into play another ploy to
+keep Benjamin with him and also bring Jacob to Egypt. Joseph has the king’s
+chalice (siqāyah) placed in Benjamin’s bag, and as the brothers are departing,
+he accuses them of theft, where the penalty of theft will be meted out to the
+one in whose bag the chalice is found. The brothers try to convince Joseph
+to take another in place of Benjamin but fail (vv. 69–79). [C′.4] The brothers
+come together to confer, and the eldest of them reminds them of the oath
+they gave Jacob. He decides that he will not return unless Jacob permits it
+or God decides for him, and offers an explanation of their innocence in
+losing Benjamin. Here, the verses begin with the eldest brother’s words to
+his siblings but the scene shifts seemingly in mid-delivery to the conversation
+with Jacob (vv. 80–82). [C′.5] At this point in the narrative, for the story to
+be completely parallel, the brothers would have to produce Joseph’s shirt as
+evidence. Given the story thus far, that is not possible. Rather, Jacob, having
+heard this claim from his sons before, resigns to be patient, repeating the
+exact words from [C.6], “He said, ‘Nay! Rather your souls have prompted
+you to do wrong! But it is best to be patient’” (Q 12:18, 83) (vv. 83–86). [C′.6]
+Jacob asks his sons to ascertain the fate of Joseph and his brother.18 When the
+brothers return to Joseph, he reveals himself to them as well, forgives them
+for their earlier actions, and sends them back to their father. Joseph asks them
+to cast his shirt on their father’s face to cure his blindness, and to bring the
+entire family to him in Egypt. Meanwhile, Jacob has premonitions of Joseph’s
+
+    18. There is a slippage that happens here, as Jacob, according to the story, should
+not know that Joseph was the keeper of the storehouses in Egypt. Despite this, he says,
+“My sons, go find out about Joseph and his brother” (Q 12:87).
+160                                                 JAWAD ANWAR QURESHI
+
+return, and Jacob’s vision is returned when Joseph’s shirt is placed on his
+face. The brothers are reconciled with their father who forgives them for their
+wrongdoing (vv. 87–98).
+    As is clear, with the exception of the order of Joseph’s shirt being brought
+forth as evidence and Jacob’s resignation, the two sections are almost entirely
+parallel to each other. The parallels between these events are outlined in the
+preceding table (Figure 2). It should be remembered that the parallels are not
+exact, as two acts (Joseph’s shirt returning and Jacob’s resignation) in [C′]
+do not occur in the same order as in [C]. There is thus a partial symmetry
+between these two sections.
+
+
+                     Correspondences within the Sūrah
+Douglas notes that ring compositions mark the beginning and end of a ring
+by the repetition of a particular phrase, the recurrence of certain wording,
+or the fulfillment or resolution of a tension. These features are present too in
+Q 12.
+    Starting with the central ring [D], what I have called “Joseph in Egypt,”
+we in fact have the repetition of a phrase word for word, marking the
+beginning and end of the ring. Verse 21, which initiates the ring and speaks
+of Joseph being taken to Egypt and sold as a slave, reads, “In this way We
+settled Joseph in the land” (wa-kadhālika makkannā li-yūsufa fī’l-arḍ). The end of
+the Egyptian part of Joseph’s narrative—after he was freed and given charge
+of the storehouses—concludes in the same way. Verse 56 reads: “In this way
+We settled Joseph in the land” (wa-kadhālika makkannā li-yūsufa fī’l-arḍ). The
+central ring in the sūrah, the Egypt sequence, is thus bookended with the exact
+same words, marking the beginning and end of this ring.
+    There is a parallelism too in the verses immediately following these, verses
+22 and 57 respectively, in reference to God’s reward. The first, verse 22,
+emphasizes the reward for those that do good, whereas verse 57 emphasizes
+the reward of the hereafter for those who believe and have taqwā. The word
+translated as “reward” is not the same, however, the first being jazāʾ and
+the second ajr. They nonetheless convey the same sense of recompense and
+reward.
+    Within this central ring too there is another repetition of a phrase spoken
+by the same characters but in different circumstances, reflecting the changing
+fate of Joseph in the two halves of the story. In verse 31, Zulaykhā parades
+Joseph in front of the women of the city to absolve herself in their eyes. She
+serves them fruit and hands them knives with which to cut it. As Joseph enters
+upon them, they are so struck with his beauty that they inadvertently cut their
+own hands. They proclaim, “God forbid!” (ḥāsha li’llāh) and absolve Zulaykhā
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                            161
+
+of any blame. Likewise, when Joseph is freed from the prison and the king
+enquires about him with the women, they declare again, “God forbid!” (ḥāsha
+li’llāh) (v. 51), this time absolving Joseph of any blame.
+     The ring featuring the account of Joseph’s trials [C] also has markers
+indicating the beginning and the end of the ring, not in the repetition of
+phrases, but in opening and closing the plot. The bookends for this ring are
+found in verses 15 and 89—in verse 15, Joseph is at the bottom of the well
+that his brothers threw him in when the divine narrator states: “We inspired
+him, saying, ‘You will tell them of all this [at a time] when they do not realize
+[who you are]!’” This promise is fulfilled in verses 89–90 when Joseph, now
+the keeper of the grain in Egypt, says to his brothers, “Do you now realize
+what you did to Joseph and his brother when you were ignorant?” A phrase
+is not repeated in this section, but we see a clear fulfillment of an element of
+the plot.
+     We find the repetition of an exact phrase here as well. Jacob, after being
+deceived by his children regarding Joseph’s death, rebukes them and rejects
+their false explanation: “He said, ‘Nay! Rather your souls have prompted you
+to do wrong! But it is best to be patient’” (qāla bal sawwalatkum anfusukum amran
+fa-ṣabrun jamīl) (v. 18). Later in the story, when his same children return from
+Egypt without another of his sons, this time without Benjamin, Jacob repeats
+the exact same phrase: “Nay! Rather your souls have prompted you to do
+wrong! But it is best to be patient” (v. 83).
+     Throughout the sūrah, we find mention of Joseph’s ability to interpret
+dreams. Jacob informs him of this in the very beginning, “This is about how
+your Lord will choose you and teach you to interpret dreams ( yuʿallimuka min
+taʾwīli’l-aḥādith)” (v. 6). At the first low point of Joseph’s life, after he was cast
+in a well and picked up by a passing caravan to be sold into slavery in a
+foreign land, verse 21 states “that we might teach him the interpretation of
+dreams (li-nuʿallimahu min taʾwīli’l-aḥādith).” At a second low point of Joseph’s
+life, wrongly imprisoned after being sexually assaulted, we find the fulfillment
+of Jacob’s words as Joseph displays this divinely granted ability (v. 41). In the
+final scene of Joseph’s narrative, as he reflects on God’s blessings to him, he
+supplicates God (v. 101), saying, “Lord! You have given me authority; You
+have taught me (ʿallamtanī) something about the interpretation of dreams
+(min taʾwīli’l-aḥādith).” In these three instances (vv. 6, 21, 101), the phrase min
+taʾwīli’l-aḥādith is associated with the verb ʿallama and God teaching Joseph.
+Verses 6 and 101 correspond to each other as occurring at the beginning and
+end of Joseph’s narrative, bookmarking ring [B]. Verses 21 and 41 correspond
+to each other as reflecting the two low points of Joseph’s life, slavery and
+prison. In the former he is promised this knowledge, and in the latter he
+manifests it and his fortune changes.
+162                                                 JAWAD ANWAR QURESHI
+
+    Joseph’s shirt plays an important role in key moments of his life. In ring
+[C], Joseph’s shirt is first brought to Jacob with “lying blood” (v. 18) on it as
+the brothers offer explanations for their missing brother. This act is mirrored
+exactly in verse 93, where Joseph orders his brothers to place his true shirt
+on Jacob’s face. In both instances, his shirt serves as evidence of sorts for
+the claims being made, in the first instance a false claim, while in the second
+a true one. In ring [D] his shirt serves as evidence as well, when Potiphar
+catches Joseph and Zulaykhā in a compromising position (vv. 25–28). Torn
+as it was from behind, it proved to Potiphar the truth of Joseph’s claim and
+exposed Zulaykhā’s treachery.
+    In the preface and concluding sections, we find another set of parallels
+repeated in the address to Muḥammad. Emphasis is given to the fact that
+Muḥammad did not have knowledge of these stories from before, expressed
+in the beginning as, “Before this you were one of those who knew nothing
+about them” (v. 3), and the conclusion as, “This account is part of what was
+beyond your knowledge” (v. 102).
+    We thus see key features of ring composition—namely, marking the
+beginning and end of a ring through the repetition of a phrase or certain
+wording; the foreshadowing of an idea; or the recurrence of particular
+material objects—in at least the aforementioned instances in Q 12. In three
+cases, we find exact phrases repeated marking the beginning and ending of
+the central ring [D] (vv. 21, 56); in [D] as well, the repetition of a phrase (vv.
+31, 51) reflecting Joseph’s new status; and in the ring around it, [C], we have
+Jacob repeat an exact phrase to his sons (vv. 15, 85). The case of Joseph and
+dream interpretation (vv. 6, 101) is also clearly mirrored in the beginning and
+end of ring [B], as is the role of his shirt in ring [C]. These repetitions are
+literary signals that flag key moments in the narrative for the listener.
+
+
+                               Prophetic Rings
+Having outlined the ring composition of Q 12 and drawn attention to its
+concentric and parallel structures, I now turn to some features of these rings in
+order to consider the larger argument of the sūrah. Each of the rings discussed
+above has as its focus a prophetic persona and some form of prophetic activity.
+The preface and conclusion [A/A′] stand out from the rest of the narrative
+sections of this sūrah in that they are predominantly in the second person,
+using the masculine singular pronoun. Given that the person addressed is
+presumably Muḥammad, I refer to it as the Muḥammad Ring. The second
+ring [B/B′] introduces two prophetic figures, Joseph and Jacob, but has as its
+focus a prophetic act in the form of Joseph’s dream in the first part and the
+dream’s realization in the conclusion. I refer to this as the Dream Ring. While
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                             163
+
+the third ring, [C/C′], also relates to Joseph, it is primarily concerned with the
+personality of Jacob and the drama in his family. The central ring, [D/D′],
+focuses exclusively on how Joseph was “established in the land” of Egypt and
+details his experiences there. It connects the various rings of this narrative as
+it has as its central moment Joseph’s divinely gifted ability to interpret dreams.
+    With this in mind, we can think of the rings in Q 12 as follows:
+
+A. Muḥammad Ring
+    B. Dream Ring
+         C. Jacob/Family Drama Ring
+              D. Joseph Ring
+         C′. Jacob/Family Drama Ring
+    B′. Dream Ring
+A′. Muḥammad Ring
+
+The sūrah can also be visualized in the following manner (see Figure 3). This
+image is hardly to scale, as the bulk of the sūrah is actually in the central two rings.
+
+
+
+
+                                 UHAMMAD RING
+                             A. M
+
+                                        REAM RING
+                                    B. D
+
+                                       FAMILY
+                                   COB/       RI
+                                 JA
+                                                          N
+                            C.
+
+
+
+
+                                                           G
+
+
+
+
+                                       D. JOSEPH
+                             C ’.
+
+
+
+
+                                                              G
+                                                          IN
+
+
+
+
+                                 AC
+                                J
+
+
+
+
+                                       OB                 R
+                                            / FA M I LY
+
+                                 B’.
+                                       D R E A M RIN G
+
+                            A’.
+                                M   U H A M M A D RIN G
+
+
+Figure 3. Prophetic rings.
+164                                                  JAWAD ANWAR QURESHI
+
+                              Reading the Rings
+What does all this mean? While the plot elements of the sūrah can be outlined
+as above, the argument of the sūrah becomes clearer when we keep in mind
+the context of its promulgation. Scholars generally agree that Q 12 dates
+from the third Meccan phase. This period reflects an intensification of the
+Prophet Muḥammad’s missionary work and increased opposition to it. Walid
+Saleh treats Q 12 as part of a group of sūrahs that fit together as a “booklet,”
+having an affinity in terms of content and dating from the same time period.19
+These sūrahs, Q 10–15, reflect a critical juncture in Muḥammad’s mission,
+and present him as struggling with his failure to win converts, the futility
+of his preaching and warning, the impending punishment to befall Mecca
+promised in earlier sūrahs, and his growing sense of despair. An outcome of
+this situation is a rethinking of prophetic history and the search for a new
+strategy for Muḥammad’s mission. Rather than following the warnings
+established in other sūrahs of his preaching, rejection, and punishment, Q 12
+stands out as the story of a prophet who, despite a richly detailed series of
+trials, is ultimately victorious. Not only that, Joseph’s story ends with him in a
+position of authority in a polity.
+    The pessimistic tone of this grouping of sūrahs is reflected in the verses
+that conclude the Muḥammad Ring. The closing section laments that
+“however eagerly you may want them to, most men will not believe” (v. 103),
+and “most of them will only believe in God while also joining others with
+Him” (v. 106). This negative view of Muḥammad’s mission notwithstanding,
+the sūrah, in very qurʾānic fashion, leaves room for the possibility of success:
+“When the messengers lost all hope and realized that they had been dismissed
+as liars, Our help came to them: We saved whomever We pleased, but Our
+punishment will not be turned away from guilty people” (v. 110). It is the
+sentiment of this verse, with its promise of victory and divine help, that
+Joseph’s story expresses.
+    The point of the Muḥammad Ring, however, is not to dwell on
+Muḥammad’s despair, but rather to establish his prophetic authority as one
+who provides knowledge from the Unseen. This is what is repeated in the
+beginning and conclusion of the ring (vv. 2, 102), e.g.: “This account is part of
+the Unseen that We reveal to you. You were not present with Joseph’s brothers
+when they made their treacherous plans” (Q 12:102). The knowledge from
+the Unseen that Muḥammad provides is the details of the narrative of Joseph
+and his family that takes up the remaining rings over the next hundred or so
+
+   19. See Walid Saleh, “End of Hope: Sūras 10–15, Despair and a Way Out
+of Mecca,” in Angelika Neuwirth and Michael A. Sells (eds.), Qurʾānic Studies Today
+(Abingdon, UK: Routledge, 2016), 105–123, 108.
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                        165
+
+verses. The activity associated with Joseph throughout the sūrah, his ability to
+interpret dreams, is a species of prophetic activity. In aligning Muḥammad
+with Joseph, a parallel is made between their relationship to the Unseen. In
+Joseph’s case, this plays out as knowing the meaning of dreams in relation to
+future events, but in Muḥammad’s case (in Q 12 specifically) it is knowledge
+of the past and the lessons to be drawn therefrom. In this way, the rings
+pertaining to Muḥammad [A], the dream [B], and Joseph [D] are aligned
+with respect to the Unseen, whereas ring [C], the family drama between
+Jacob’s descendants, provides the arena wherein the Unseen unfolds.
+    Plotting and scheming are ubiquitous throughout this sūrah. The root k-y-d
+as a “plot” or “treachery” occurs repeatedly in the various rings, associated
+with various people. Jacob warns Joseph that his brothers will “plot strongly
+against you” ( yakīdu laka kaydan) (v. 5). Potiphar rebukes Zulaykhā, saying,
+“This is another instance of women’s treachery (kaydakunna): your treachery
+is truly great” (v. 28). Joseph prays to God to save him from the women’s
+treachery, which God answers (v. 33, 34). We find the root m-k-r occur in a
+similar fashion. Zulaykhā gets word of the gossip or malicious talk (makrihinna)
+of the women of the city (v. 31). The brothers of Joseph are described as
+making treacherous plans ( yamkirūna) when they plotted to kill him (v. 102).
+    All of this plotting, scheming, and treachery is accompanied by temptation
+and seduction. The root r-w-d in its verbal form rāwada, with the sense of “to
+seduce,” occurs six times where Zulaykhā or the women of the city are the
+subject and Joseph the object of the verb (vv. 23, 26, 30, 32, 51 twice, 61).
+Jacob’s sons too use this verb when they describe how they will convince Jacob
+to send Benjamin with them (v. 61).
+    Further, Satan plays a key role in manipulating events against Joseph.
+Jacob, after warning Joseph about the potential plot of his brothers, states,
+“Indeed, Satan is man’s sworn enemy” (v. 5). The suggestion to kill Joseph and
+to later be righteous (v. 9) (which the brothers tacitly reject) is not attributed
+to any of the brothers, in contrast to the suggestion in the next verse to cast
+him out (v. 10). Based on Jacob’s warning about Satan’s enmity, I suggest
+that the idea of killing Joseph was Satan’s voice or insinuation among the
+brothers. Joseph explicitly attributes the family drama to Satan: “after Satan
+sowed discord between me and my brothers” (v. 100). Satan appears again at
+a crucial moment of Joseph’s life in Egypt; as his cellmate was released and
+Joseph asked him to mention him to his master, “Satan made him forget to do
+this, and so Joseph remained in prison for a number of years” (v. 42). What is
+conveyed through all of this is a sense that Joseph is under siege from a variety
+of forces and circumstances outside of his control.
+    Jacob announces how he is going to handle his trial (separation from his
+two beloved sons) through ṣabr jamīl (v. 83). Joseph embodies his father’s ethic
+with each trial that he faces. For two-thirds of Joseph’s story, he is passive,
+166                                                    JAWAD ANWAR QURESHI
+
+the victim of other people’s plots and schemes. What keeps him going is his
+faith in the monotheism of the patriarchs. This is first announced by Jacob (v.
+6), then stated dramatically in Joseph’s prison sermon. The words are put in
+Joseph’s mouth, but the audience is Muḥammad’s.
+
+   This is part of what my Lord has taught me: I reject the faith of those who
+   disbelieve in God and deny the life to come, and I follow the faith of my
+   forefathers Abraham, Isaac, and Jacob. Because of God’s grace to us and to all
+   humanity, we would never worship anything beside God, but most people are
+   ungrateful. Fellow prisoners, would many diverse gods be better than God the
+   One, the All-Powerful? [No indeed!] All those you worship instead of Him are
+   mere names you and your forefathers have invented, names for which God has
+   sent down no sanction. Authority belongs to God alone, and He orders you to
+   worship none but Him: this is the true faith, though most people do not realize
+   it (Q 12:37–40).
+
+Even after this sermon, when his fortunes start to change, Joseph is passively
+exonerated, as he does not make a case in his own defense but rather lets
+events unfold. It is only after he is established in Egypt when his brothers
+come for their share of his distribution that Joseph exerts some agency and
+actively deceives his brothers and plots against them. This plotting, however,
+is not attributed to Joseph, but rather is claimed by the divine voice: “In this
+way We plotted on behalf of Joseph” (kadhālika kidnā li-yūsufa) (v. 76). Joseph,
+in recounting God’s blessings upon him to Jacob, says, “My Lord is most
+subtle in achieving what He will (inna rabbī laṭīfun li-mā yashāʾu); He is the All-
+Knowing, the Truly Wise” (v. 100). It is this divine, subtle plotting on behalf
+of Joseph that won out against all of Joseph’s opponents.
+    In telling Joseph’s story, the Qurʾān provides Muḥammad and his nascent
+community with an archetype. The themes of family betrayal, plotting and
+scheming, attempted murder, and exile detailed over rings B, C, and D
+were surely not unfamiliar to Muḥammad’s Meccan followers and reflected
+their own experiences. The message for Muḥammad’s first audience, facing
+heightened persecution, is clear at this point. In the same way that Joseph
+received knowledge from God, so too does Muḥammad. As God subtly
+worked on behalf of Joseph to counter the machinations of those who were
+envious of Joseph, ripped apart his family, and tried to seduce and morally
+corrupt him, so too will God act on behalf of Muḥammad and his followers.
+As Jacob and Joseph showed forbearance in the trials that they faced from their
+loved ones, so too should Muḥammad and his followers remain forbearing.
+As Joseph was steadfast in his monotheistic conviction and breaking from the
+religion of his peers, affirming the religion of the patriarchs, so too should
+Muḥammad and his followers maintain their monotheistic faith. The themes
+of patience in exile, as well as the promise of reconciliation, reunion, and
+RING COMPOSITION IN SŪRAT YŪSUF (Q 12)                                       167
+
+return, can be seen as preparing Muḥammad and his nascent community for
+their exile from their homeland of Mecca, the establishment of a community
+in Yathrib, and the promise of return. Q 12 thus presents not only a way out
+of Mecca, but ultimately, victory.20
+    The authors of the earliest sīrah and maghāzī texts certainly saw
+Muḥammad’s triumphant conquest of Mecca as related to Joseph’s narrative.
+To give but one example, we find the following account in the Maghāzī of Abū
+ʿAbd Allāh Muḥammad b. ʿUmar al-Wāqidī (d. 207/822). At the conquest
+of Mecca, Muḥammad cites a verse from Sūrat Yūsuf. The verse in question
+(Q 12:92) occurs after Joseph reveals himself to his brothers and frees them
+of any wrongdoing.
+
+   When the Messenger of God came out to the people, and they had gathered
+   around the Kaʿbah, while they were sitting, he said, “Praise belongs to
+   God, whose promise was true, who gave victory to His bondsman, and
+   who vanquished the confederates Himself. What do you say and what do
+   you think?” They [i.e., the Meccans] said, “We say good and think good! A
+   noble brother and the son of a noble brother! And you have power over us!”
+   The Messenger of God said, “I say as my brother Joseph did, ‘You will hear
+   no reproaches today. May God forgive you, He is the Most Merciful of the
+   merciful’”21 (Q 12:92).
+
+
+                                 Conclusion
+This article began with the notion of thematic coherence and structural unity
+of qurʾānic sūrahs and investigated Q 12 with attention to ring composition
+as a mechanism for such coherence and unity. It has demonstrated that Q 12
+has an intricate structure of mirroring, concentrism, and parallelism. The
+entire sūrah also has a series of correspondences between mirrored elements
+of the narrative. The sūrah details Joseph’s story framed in an address to
+Muḥammad. The lesson(s) of the former speaks to Muḥammad’s context in
+the late Meccan phase, as his missionary career was at a crossroads. In detailing
+the thematic and structural aspects of Q 12, this article has remained close to
+the literary features of the sūrah and sought to infer the sūrah’s structure and
+ring composition from there.
+    A new horizon for the study of the coherence and unity of sūrahs is
+presented by works that consider the intertextuality between groups of sūrahs,
+
+   20. For this political reading of Q 12, see M. S. Stern, “Muhammad and Joseph:
+A Study of Koranic Narrative,” JNES 44 (1985): 193–204; Saleh, “End of Hope,”
+114.
+   21. Abū ʿAbd Allāh Muḥammad b. ʿUmar al-Wāqidī, Kitāb al-Maghāzī, ed.
+Marsden Jones (3 vols.; London: Oxford University Press, 1966), 2.835.
+168                                                          JAWAD ANWAR QURESHI
+
+as in the work of Islam Dayeh on the ḥawāmīm (the seven sūrahs that begin
+with the Arabic letters ḥāʾ and mīm) (Q 40–46) and Walid Saleh on Q 10–15.22
+Future research into Q 12 and its intertextuality with other sūrahs will have
+to look at later Meccan and early Medinan sūrahs, particularly Sūrat al-Qaṣaṣ
+(Q 28) and those that offer parallels with Moses. Joseph is the patriarch that
+establishes the Israelites in Egypt, but Moses is the lawgiver that frees them
+from bondage and oppression. Joseph serves as an archetype for Muḥammad
+in one stage of his prophetic mission, while in the Medinan years, as the head
+of a polity, and in dialogue with Jewish tribes surrounding Yathrib, Moses is
+the model.
+
+
+
+
+   22. See Islam Dayeh, “Al-Ḥawāmīm: Intertextuality and Coherence in Meccan
+Surahs,” in Angelika Neuwirth, Nicolai Sinai, and Michael Marx (eds.), The Qurʾān in
+Context: Historical and Literary Investigations into the Qurʾānic Milieu (TSQ 6; Leiden: Brill,
+2010), 461–498; Saleh, “The End of Hope.”
+

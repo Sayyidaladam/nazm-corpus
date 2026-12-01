@@ -664,9 +664,13 @@ dossier ini dan masih terbuka penuh.
   ringkasan di C&Z 2024 yang terbaca). Artikel ini penting: ia mengajukan
   pembagian 1–65/66–98 yang sama dengan Neuwirth, dari 16 seksi pendek —
   saksi independen potensial atas jeda 65|66.
-- **Alhassen 2016**, "A Structural Analysis of Sūrat Maryam, Verses 1–58",
+- **Leyla Ozgur Alhassen, 2016**, "A Structural Analysis of Sūrat Maryam, Verses 1–58",
   *JQS* 18.1: 92–116, DOI 10.3366/jqs.2016.0223 (EUP berbayar; hanya abstrak
-  via Grafiati yang terbaca).
+  via Grafiati yang terbaca). Nama pengarang terverifikasi 2026-12-01:
+  Leyla Ozgur Alhassen (Crossref DOI 10.3366/jqs.2016.0223; De Gruyter
+  Bab 3 DOI 10.1515/9781474483209-005) — bukan "Na'ama Alhassen"; nama
+  itu tidak ditemukan di sumber mana pun (yang ada hanya Neamah
+  Al-Hassan, qari Irak, orang yang berbeda).
 
 ### 7.4 Lain-lain
 
@@ -851,7 +855,7 @@ huruf pembuka *kāf-hā-yā-ʿayn-ṣād* saja.
   almuslih.org hanya memuat Bab 3 + indeks.
 - Abdel Haleem, "Sūrat Maryam (Q. 19): Comforting Muḥammad", *JQS* 22.2
   (2020): 60–85 (EUP berbayar).
-- Alhassen, "A Structural Analysis of Sūrat Maryam, Verses 1–58", *JQS*
+- Alhassen, Leyla Ozgur, "A Structural Analysis of Sūrat Maryam, Verses 1–58", *JQS*
   18.1 (2016): 92–116 (EUP berbayar).
 - Heavenly Order, diagram cincin Yahya (Substack Part 1, gambar S3) —
   `AccessDenied` (dua kali unduhan).

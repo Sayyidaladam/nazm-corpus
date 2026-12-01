@@ -59,13 +59,17 @@ bin 'Abd al-'Aziz al-'Askar, Maktabat Dar al-Minhaj, Riyadh, cet. 1, 1426 H,
 
 Dossier menulis: "Tidak membahas Fatihah dan 21 surah lain (antara al-Tariq
 sampai al-Falaq)". **Itu tidak tepat.** Fihrist primer (93 judul, hlm. 47–84)
-mencakup **99 dari 114 surah**. Dua judul gabungan: QS 11–15 (Hud, Yusuf,
-Ra'd, Ibrahim, Hijr) dan QS 18–20 (Kahf, Maryam, Taha). Yang **tidak**
-dibahas — Fatihah + 14 surah: **QS 95 (At-Tin), 98 (Al-Bayyinah), 99
-(Az-Zalzalah), 100 (Al-'Adiyat), 101 (Al-Qari'ah), 103 (Al-'Asr), 105
+memang menyebut 99 surah (dua judul gabungan: QS 11–15 — Hud, Yusuf, Ra'd,
+Ibrahim, Hijr — dan QS 18–20 — Kahf, Maryam, Taha), tetapi **hanya 92 surah
+yang sungguh dibahas** dengan bahasan awal↔akhir yang substantif.
+**KOREKSI 2026-12-01 (verifikasi-marasid-cakupan.md):** 7 surah hanya berupa
+judul kosong tanpa isi — **QS 86 (At-Tariq), 87 (Al-A'la), 89 (Al-Fajr),
+91 (Asy-Syams), 92 (Al-Layl), 93 (Ad-Duha), 94 (Asy-Syarh)** — dan 15 surah
+tidak ada sama sekali: **QS 1 (Al-Fatihah), 95 (At-Tin), 98 (Al-Bayyinah),
+99 (Az-Zalzalah), 100 (Al-'Adiyat), 101 (Al-Qari'ah), 103 (Al-'Asr), 105
 (Al-Fil), 106 (Quraisy), 107 (Al-Ma'un), 108 (Al-Kawthar), 109 (Al-Kafirun),
-110 (An-Nasr), 111 (Al-Lahab), 113 (Al-Falaq).** QS 86 (At-Tariq) s.d. QS 104
-(Al-Humazah) justru **dibahas**, kecuali QS 95, 98, 99, 100, 101, 103.
+110 (An-Nasr), 111 (Al-Lahab), 113 (Al-Falaq).** 92 + 7 + 15 = 114. Angka
+lama "99/114" menghitung judul fihrist, bukan bahasan.
 
 **Catatan penting untuk prototipe:** QS 101 Al-Qari'ah — yang model cincinnya
 berstatus DRAF di prototipe — **tidak ada** di Marasid. Jadi Marasid tidak
@@ -75,8 +79,9 @@ memberi bingkai apa pun untuk QS 101.
 
 Hanya bingkai A…A′. Tidak ada segmen tengah B–C–B′, tidak ada poros ayat.
 Label prototipe: *"Bingkai awal–akhir Suyuti (Marasid) — TERVALIDASI, bukan
-cincin utuh"*. Cakupan per surah: 99 surah TERVALIDASI ada/tidaknya bingkai;
-15 surah di atas dinyatakan TIDAK DIBAHAS (bukan "belum dibaca").
+cincin utuh"*. Cakupan per surah: 92 surah TERVALIDASI ada bingkainya;
+7 surah hanya judul kosong (86, 87, 89, 91, 92, 93, 94); 15 surah di atas
+dinyatakan TIDAK ADA (bukan "belum dibaca").
 
 ---
 
@@ -251,8 +256,10 @@ naik, tetap dengan label "Islahi" (bukan cincin).
 1. **Marasid, edisi:** bukan ed. 'Ata / Dar al-Fadilah 2002 (itu *Tanasuq*),
    melainkan tahqiq al-'Askar, Dar al-Minhaj, Riyadh, cet. 1, 1426 H, 85 hlm.
 2. **Marasid, cakupan:** bukan "Fatihah + 21 surah lain (antara al-Tariq
-   sampai al-Falaq) tidak dibahas", melainkan **99/114 surah dibahas**;
-   yang tidak dibahas: Fatihah + QS 95, 98, 99, 100, 101, 103, 105–111, 113.
+   sampai al-Falaq) tidak dibahas", melainkan **92/114 surah dibahas**
+   (KOREKSI 2026-12-01: angka lama 99/114 menghitung judul fihrist);
+   7 judul kosong tanpa isi (86, 87, 89, 91, 92, 93, 94); yang tidak ada
+   sama sekali: Fatihah + QS 95, 98, 99, 100, 101, 103, 105–111, 113.
 3. **Mir/Islahi:** daftar pasangan lengkap kini tersedia (Bab V hlm. 75–77);
    Farahi memakai 9 kelompok, Islahi 7 — jangan tertukar atribusinya.
 4. **Cuypers:** hierarki terverifikasi penuh dari daftar isi primer; tetapi

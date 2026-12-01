@@ -18,6 +18,9 @@ fungsi Y Qasas sebagai pusat cincin (K3: Tidak); Mu'minun C/C′; Ma'idah poros 
    melainkan tahqiq al-'Askar, Dar al-Minhaj, Riyadh, cet. 1, 1426 H, 85 hlm.;
    (b) cakupan bukan "Fatihah + 21 surah tidak dibahas" — nyatanya **99 dari 114 surah
    dibahas**; yang tidak dibahas: Fatihah + QS 95, 98, 99, 100, 101, 103, 105–111, 113.
+   [KOREKSI 2026-12-01: angka 99 menghitung judul fihrist; yang sungguh dibahas
+   92 surah — 7 judul kosong (86, 87, 89, 91, 92, 93, 94) tanpa isi.
+   Lihat verifikasi-marasid-cakupan.md.]
    QS 101 (model DRAF di prototipe) **tidak ada** di Marasid.
 2. **Lapisan Suyuti, *Tanasuq al-Durar* — NAIK (sebagai lapisan antar-surah, BUKAN cincin).**
    Primer dibaca langsung: mukadimah di usul.ai (ed. 'Ata, Dar al-Fadilah 2002),
@@ -114,7 +117,8 @@ fungsi Y Qasas sebagai pusat cincin (K3: Tidak); Mu'minun C/C′; Ma'idah poros 
 
 ## Yang diterapkan ke prototipe pada putaran ini
 - Marasid → TERVALIDASI (lapisan bingkai) + 2 koreksi (edisi al-'Askar/Dar al-Minhaj
-  1426 H; cakupan 99/114 surah; QS 101 tidak ada di Marasid).
+  1426 H; cakupan 99/114 surah [KOREKSI 2026-12-01: 92/114 — lihat
+  verifikasi-marasid-cakupan.md]; QS 101 tidak ada di Marasid).
 - Tanasuq → TERVALIDASI (lapisan antar-surah); isi 113 kaitan tetap DRAF.
 - Hierarki Cuypers *Apocalypse* → TERVALIDASI (lapisan hierarki); pembagian ayat
   dalam-surah tetap DRAF; titik awal QS 81 "entirely arbitrary"; teks Kairo 1924.

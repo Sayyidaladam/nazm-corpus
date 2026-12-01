@@ -221,6 +221,55 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
     III 65–88) dan statusnya dikonfirmasi; bendera "menunggu keputusan
     pengguna" di dossier §0/§7 terselesaikan. Skema tetap tripartit,
     bukan cincin; ay. 27–29 tetap DRAF.
+24. **QS 57 al-Hadid (diputuskan pengguna 2026-12-01): ikuti rekomendasi
+    tim** — model utama DRAF Struktur 1 Heavenly Order (pusat C 16–17);
+    varian DRAF Struktur 2 (pusat F 12–15) dan Struktur 3 (pusat
+    pasangan J/J′ 12–15 ↔ 16–20); mini-cincin 57:1–6 sebagai sub-model
+    DRAF terpisah; ay. 25 hanya klaim tematik, bukan kandidat pusat.
+    Ketiga struktur dari penulis HO yang sama (bukan tiga saksi
+    independen); Archer hlm. 225, Abdel Haleem JQS 2008, al-Biqa'i
+    57:16 belum terbaca.
+25. **Label cakupan Marasid (diputuskan pengguna 2026-12-01): perbaiki
+    99 → 92** — 92 surah dengan bahasan awal↔akhir substantif; 7 judul
+    kosong tanpa isi (86, 87, 89, 91, 92, 93, 94); 15 tidak ada sama
+    sekali (1, 95, 98, 99, 100, 101, 103, 105–111, 113). Angka 99
+    menghitung judul fihrist. Istinbat muhaqqiq al-Shurbaji di catatan
+    kaki bukan perkataan Suyuti — jangan dikutip sebagai bingkai Suyuti.
+    Verifikasi: hidden_files/verifikasi-marasid-cakupan.md.
+26. **Farahi QS 51 (diputuskan pengguna 2026-12-01): Opsi A — model
+    sekuensial terpisah** — model baru `dharriyatFarahi`, tipe
+    SEQUENSIAL, TERVALIDASI (atribusi), `pivotIndex` −1, label eksplisit
+    "BUKAN cincin"; tujuh bagian 1–14, 15–19, 20–23, 24–37, 38–46,
+    47–51, 52–60; ʿamūd pembalasan; ayat tesis 51:5; label sumber
+    "Farahi — tafsir QS 51 (terj. Inggris Hashmi)". Naskah Urdu asli
+    belum dibaca langsung (DRAF). Catatan silang wajib: batas 37|38
+    kini dua saksi independen (Farahi + SRA) melawan Farrin (Farrin
+    tetap TERVALIDASI sebagai atribusi); rentang SRA identik dengan
+    Farahi; 15–19 terjelaskan; 4|5 tetap DRAF (§9A butir 13).
+27. **Rekomendasi diagram HO R1–R8 (diputuskan pengguna 2026-12-01):
+    terapkan semua** — R1 QS 33: konfirmasi Ring V1=Kiradoh /
+    Summary=Samin dicatat + 2 sub-model DRAF (Micro Ring "The Battle"
+    9–27 pusat ay. 21; Micro Mirror "Prophet's Family" 53–59 tanpa
+    pusat) + catatan "Part 1/3/4/5" dibetulkan (tidak ada di situs);
+    R2 QS 61: rentang varian diisi (A′ = 7–8, bukan 7–9); R3 QS 70:
+    cermin HO sebagai model DRAF terpisah (tanpa pusat); R4 QS 71:
+    cermin HO sebagai varian DRAF; R5 QS 75: koreksi B′ → 22–35,
+    A′ → 36–40 (30|31 adalah rekonstruksi prosa); R5b QS 75: label HO
+    menjadi "cermin" (preseden QS 109); R6 QS 76: verifikasi dicatat
+    (tanpa perubahan); R7 QS 85: kedua tampilan HO sebagai model DRAF
+    terpisah (cermin A–J tingkat klausa dengan ref ayat-utuh + catatan
+    belahan klausa tidak dirinci; Thematic Summary dua pusat 12 & 13);
+    pusat Cuypers 10–11 tidak berubah. Semua model baru DRAF.
+    Verifikasi: hidden_files/verifikasi-diagram-ho-33-61-70-71-75-76-85.md.
+29. **Edisi Inggris *The Banquet* sebagai primer Bab 13 (diputuskan
+    pengguna 2026-12-01): BOLEH** — edisi Inggris (Convivium 2009,
+    ISBN 9781934996058) disetujui sebagai primer KHUSUS untuk Bab 13
+    (hlm. 449–470) yang tidak ada dalam berkas Arab parsial; §9A
+    butir 28 (edisi Arab) tetap berdiri untuk bagian yang terbaca. R2 (catatan model Ma'idah) dan R4
+    (koreksi dossier akses + daftar ILL: Banquet = PARSIAL,
+    prioritas 1) didelegasikan 2026-12-01. Bab 13 tetap belum terbaca
+    dari sumber mana pun — rute ILL PTIQ / beli bekas ~USD 25–48
+    (pembelian belum disetujui).
 
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"
