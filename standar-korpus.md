@@ -270,6 +270,17 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
     prioritas 1) didelegasikan 2026-12-01. Bab 13 tetap belum terbaca
     dari sumber mana pun — rute ILL PTIQ / beli bekas ~USD 25–48
     (pembelian belum disetujui).
+30. **Lapisan 19↔42 (al-Biqa'i) + catatan al-Biqa'i QS 51 (diputuskan
+    pengguna 2026-12-01): TERAPKAN KEDUANYA SEBAGAI DRAF** —
+    (a) lapisan pasangan 19↔42 masuk Bagian 3 sebagai lapisan DRAF
+    ("satu lingkaran" menurut al-Biqa'i, terkonfirmasi verbatim dari
+    kepala QS 42; bukan cincin intra-surah); (b) temuan al-Biqa'i QS 51
+    masuk sebagai catatan DRAF di ketiga model QS 51 (maqsud;
+    23→24 eksplisit; 14→15 tanpa kalimat penghubung — al-Biqa'i
+    netral; penutup 51:60 redaksi *inṭabaqa*, bukan *rajaʿa*; rantai
+    50→51→52). Label "Farahi–Islahi" untuk QS 51 TETAP DILARANG
+    (Islahi tidak mengikuti tujuh bagian Farahi — dossier
+    islahi-qs51.md). Entri didelegasikan 2026-12-01.
 
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"
