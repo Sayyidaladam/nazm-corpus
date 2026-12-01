@@ -1,12 +1,14 @@
 # Dossier Al-Baqarah — QS 2:232–236 (Juz 2)
 
+> **REVISI 2026-12-01 (perbaikan tafsir):** Hamka 2:233–236 dan ringkasan sistematis Al-Mishbah 2:232–236 yang semula TERBLOKIR (D-1438/D-1439) kini TERISI dari berkas sumber yang tersedia kembali di `hidden_files/`; Bayna.co dicek (D-1450 ditutup). Butir baru D-2072 s.d. D-2085 (§7); putusan koordinator §9.2 butir 14–18. Riwayat D- lama TIDAK dihapus — status lama yang berubah dicatat sebagai DITUTUP/DIPERBARUI dengan rujukan ke butir baru.
+
 ## Ringkasan eksekutif
 
 - **Token: 194** (2:232 = 33; 2:233 = 64; 2:234 = 25; 2:235 = 47;
   2:236 = 25). QAC = Quran.com API v4 (kata saja) = 194, selisih 0 —
   tidak ada penggabungan token pada rentang ini; selisih spasi mentah
   (214) sepenuhnya 20 tanda mandiri (ۖ ×3, ۗ ×7, ۚ ×9, ۞ ×1).
-  Bayna.co BELUM dicek untuk rentang ini. **Kumulatif s.d. 2:236 =
+  Bayna.co dicek 2026-12-01: kata 5/5 = QAC, waqf 5/5 = Tanzil (D-2080). **Kumulatif s.d. 2:236 =
   4.682 token** (4.488 s.d. 2:231 + 194); **Juz 2 berjalan = 2.189
   token**.
 - **Teks Arab terverifikasi programatis dari berkas Tanzil v1.1**
@@ -62,22 +64,24 @@
   DAN cek batang kata Arab pada Tanzil 2:1–231). **Total akar Baqarah
   kini 382 (372 TERVALIDASI, 10 DRAF)** — ke-13 diterima dan q-r-ʾ diterima sebagai akar TERVALIDASI (diputuskan pengguna 2026-12-01, D-1430). **Saksi ẓarf baru: tidak ada**; saksi
   bebas berikutnya tetap 58.
-- **Tafsir TIDAK SEIMBANG pada rentang ini** (Hamka 1/5 penuh,
-  Al-Mishbah 0/5 sistematis, tahlili 5/5, ringkas 5/5; Jalalayn
-  sekunder 5/5); **rantai 30 rentang seimbang TERPUTUS** karena
-  kehilangan berkas `/tmp`, bukan karena ketidakseimbangan isi.
-  **Hamka 2:233–236 TERBLOKIR** (hanya kepala/ekor diketahui);
-  **Al-Mishbah sistematis TERBLOKIR sebagian** (pemetaan folio
-  terverifikasi: AYAT 232 folio 500–502, AYAT 233 folio 503–505,
-  AYAT 234 folio 506–508, AYAT 235 folio 509–511, AYAT 236 folio
-  512–514, AYAT 237 mulai folio 515). **Ringkas = Wajiz verbatim
-  5/5** — F-334 TERKONFIRMASI pada rentang ini; pola "ringkas turunan
-  Al-Mishbah" tidak dapat dikonfirmasi. **Kesalahan sitasi dalam
+- **Tafsir SEIMBANG pada rentang ini** (Hamka 5/5, Al-Mishbah 5/5 sistematis,
+  tahlili 5/5, ringkas 5/5; Jalalayn sekunder 5/5) — **diperbaiki 2026-12-01**
+  (D-2082): Hamka 2:233–236 terisi dari berkas pulih yang terverifikasi
+  verbatim terhadap `hamka01.txt` (D-2072; halaman 233 dikoreksi menjadi
+  559–564, D-2073); Al-Mishbah sistematis terisi dari `mishbah1.pdf` hlm. PDF
+  523–538 (D-2076; nomor PDF dossier dikoreksi, D-2077). Pemetaan folio
+  terverifikasi: AYAT 232 folio 500–502, AYAT 233 folio 503–505, AYAT 234
+  folio 506–508, AYAT 235 folio 509–511, AYAT 236 folio 512–514 (berakhir
+  515), AYAT 237 mulai folio 515. **Ringkas = Wajiz verbatim 5/5** — F-334
+  TERKONFIRMASI pada rentang ini; pola "ringkas turunan Al-Mishbah" tidak
+  dapat dikonfirmasi **dari materi lengkap** (D-2081). **Kesalahan sitasi dalam
   ringkas/Wajiz 2:233:** "Surah Luqman/31: 41" (seharusnya 31:14) dan
   "Surah al-Ahqaf/43:15" (seharusnya 46:15) — kesalahan sumber
-  Kemenag/Wajiz. **Kelompok XIX Al-Mishbah berlanjut penuh folio
-  500–515.**
-- **Daftar DRAF gabungan: 38 butir, D-1416 s.d. D-1453 (§7).** Tidak
+  Kemenag/Wajiz.
+  **Bayna.co DICEK 2026-12-01** (D-2080): status 200, kata 5/5 = QAC, waqf 5/5 = Tanzil; Bayna sepakat
+  Tanzil atas penghapusan waqf D-1417 dan penambahan waqf D-1418. **Kelompok
+  XIX Al-Mishbah berlanjut penuh folio 500–515.**
+- **Daftar DRAF gabungan: 38 butir lama (D-1416 s.d. D-1453) + 14 butir baru (D-2072 s.d. D-2085); 5 butir lama ditutup/diperbarui (D-1438, D-1439, D-1440, D-1445, D-1450) (§7).** Tidak
   ada status DRAF diubah menjadi TERVALIDASI pada tingkat akar di mana
   pun.
 
@@ -1255,12 +1259,39 @@ tanggaku" / "Kita tidak boleh membicarakan isteri orang lain").
 Akhir hlm. 557–558 memuat terjemahan Hamka atas pangkal (233) dan
 (234) lengkap serta awal subjudul "Menyusukan Anak".
 
-#### Al-Mishbah (AYAT 232, folio 500–502; PDF 514–516)
+#### Al-Mishbah (AYAT 232, folio 500–502; PDF 523–525)
 
-Awal folio 500 masih melanjutkan pembahasan AYAT 231 (larangan
-menjadikan hukum Allah sebagai olok-olok; nikmat = petunjuk). Uraian
-AYAT 232 sendiri **belum dapat diringkas sistematis — TERBLOKIR**
-(PDF hilang; D-P03). Terjemahan Shihab (via surahquran): larangan
+*Catatan sesi lalu (D-1439, kini terisi penuh): awal folio 500 masih
+melanjutkan pembahasan AYAT 231 (larangan menjadikan hukum Allah sebagai
+olok-olok; nikmat = petunjuk).*
+
+Ayat ini berbeda dari ayat sebelumnya walau redaksinya mirip: ayat lalu
+tentang wanita yang dicerai tetapi idahnya belum habis (suami masih berhak
+rujuk), ayat ini tentang yang idahnya sudah habis — karena itu larangan
+menghalangi baru diperlukan di sini. Larangan ditujukan kepada bekas suami,
+para wali, atau siapa pun: wanita itu berhak penuh menetapkan masa
+depannya, memilih bekas suaminya atau pria lain; sabda Nabi: janda lebih
+berhak atas dirinya daripada orang lain. Kata *ʿaḍl* (menghalangi) pada
+mulanya berarti menahan — diilustrasikan dengan ayam yang terhalang keluar
+telurnya dan unta yang sulit melahirkan. Memberi saran agar jangan menikah
+tanpa paksaan tidak terlarang; yang terlarang ialah mempersempit dan
+menghalangi dengan cara yang menyulitkan. Frasa "menikahi suami-suami
+mereka" memberi isyarat kerelaan wanita itu hak mutlak; orang lain nyaris
+tidak punya hak sedikit pun — berbeda dengan gadis. Syarat kerelaan itu
+harus *maʿrūf*: bila calonnya tidak wajar menurut agama, melarangnya dapat
+dibenarkan. Urusan rujuk hendaknya diselesaikan suami-istri berdua tanpa
+campur tangan pihak luar, karena merekalah yang merasakan pahit-getir
+perceraian dan karena hubungan khusus mereka dapat membantu rujuk kembali.
+*Dhālika* (bentuk tunggal) ditujukan kepada suami/pria per orang; *dhālikum*
+(bentuk jamak) mengisyaratkan manfaat petunjuk itu untuk banyak orang bila
+dilaksanakan — keluarga harmonis menenangkan seluruh keluarga bahkan
+masyarakat. "Lebih mengembangkan hubungan" lahir karena rujuk sesudah
+hubungan terganggu dapat memperkukuh cinta dan tali *mawaddah* serta kasih
+sayang; "lebih suci terhadap jiwa" karena rujuk atau cerai yang baik tidak
+meninggalkan dendam atau dosa.
+
+Terjemahan Shihab (via surahquran — teks di atas diringkas dari terjemahan
+kitab, folio 501; bandingkan redaksi surahquran): larangan
 ditujukan kepada para wali atau suami untuk menghalang-halangi
 kehendak perempuan menikah lagi dengan bekas suami atau laki-laki
 lain bila ada kerelaan dan keinginan membangun kehidupan terhormat
@@ -1270,7 +1301,6 @@ norma-norma hukum yang demikian meningkatkan keterkaitan sosial yang
 baik dan membersihkan diri dari noda dan bentuk hubungan masyarakat
 yang meragukan; Allah mengetahui kebaikan-kebaikan bersama, maslahat,
 dan rahasia-rahasia pribadi manusia yang mereka sendiri tidak tahu.
-
 #### Tahlili (surahquran; jumlah paragraf/karakter tidak dihitung sesi ini)
 
 Ayat ini menjelaskan wanita yang diceraikan suaminya dan kemungkinan
@@ -1368,28 +1398,125 @@ tidak mengetahuinya.
 
 Ringkas = Wajiz verbatim (F-334). Tidak ada jejak turunan Mishbah yang
 dapat dikonfirmasi dari materi Mishbah yang tersedia (awal folio 500
-membahas 2:231, bukan 2:232); perbandingan sistematis tertunda (D-P03).
+membahas 2:231, bukan 2:232); perbandingan sistematis kini dilakukan (D-2081): tidak ada jejak turunan Mishbah pada 2:232 — lihat §5.6.
 
 ### §5.2 — QS 2:233 (para ibu menyusukan anaknya dua tahun penuh; nafkah dan pakaian dari bapak; jangan saling memudaratkan)
 
 
-#### Hamka
+#### Hamka (hlm. 559–564; subjudul "Menyusukan Anak")
 
-**TERBLOKIR** — hanya kepala/ekor diketahui (D-P02): 19.012 karakter,
-hlm. 559–562. Kepala: "Menurut pendapat setengah ahli tafsir,
-ibu-ibu yang dimaksud ialah perempuan yang diceraikan suaminya dalam
-keadaan mengandung...". Ekor: hadith tentang dayang, wangi-wangian,
-"Demi Allah, aku tidaklah memerlukan harum-haruman ini. Cuma aku
-pernah mendengar Rasulullah..." — bersambung ke kepala 2:234. Catatan:
-terjemahan Hamka atas pangkal ayat 233 sudah tercantum di akhir
-bahasan 2:232 (hlm. 557–558).
+*Catatan sesi lalu (D-1438): kepala/ekor yang dulu dicatat — kepala
+"Menurut pendapat setengah ahli tafsir…" dan ekor hadith dayang — cocok
+dengan berkas pulih yang kini terverifikasi verbatim terhadap hamka01.txt;
+rentang halaman dikoreksi dari 559–562 menjadi 559–564 (D-2073).*
 
-#### Al-Mishbah (AYAT 233, folio 503–505; PDF 517–519)
+Setengah ahli tafsir berkata "ibu-ibu" yang dimaksud ialah perempuan yang
+diceraikan suaminya dalam keadaan mengandung, sebab ayat ini masih
+berhubungan dengan ayat sebelumnya tentang cerai; ahli tafsir lain berkata
+maksudnya umum — semua perempuan yang menyusukan anak, walaupun tidak
+bercerai. Ayat ini memberi petunjuk tentang kewajiban dan tanggung jawab
+seorang ibu: bahkan binatang tidak menyerahkan penyusuan anaknya kepada
+induk lain, dan bila penyusuan disia-siakan, berdosalah dia di hadapan
+Allah; ilmu ketabiban modern mengakui air susu ibu lebih baik dari segala
+air susu lain. Masa pengasuhan yang sebaik-baiknya disempurnakan dua tahun;
+dalam surat 46 (al-Ahgaf), ayat 15, anak baru dilepaskan dari bedungan ibu
+setelah 30 bulan — secepat-cepat masa mengandung enam bulan, ditambah 24
+bulan mengasuh. Lanjutan "bagi siapa yang ingin menyempurnakan penyusuan"
+menjelaskan dua tahun itu yang sebaik-baiknya; bila ada halangan — mis.
+anak baru enam bulan si ibu mengandung pula — bolehlah masa mengasuh
+dikurangi, supaya anak dalam perut jangan tersusu. Agama mengakui kebolehan
+anak disusukan perempuan lain; ibu susu itu menjadi mahram dan tidak boleh
+dinikahinya. Rasulullah waktu kecil disusukan Tsuaibah dan Halimah Sa'diyah
+— tetapi itu bukan hujjah dan syariat. Dikisahkan ketegasan Abu Muhammad
+al-Juwaini, ayah Imam al-Haramain: ia melarang keras anaknya Abdulmalik
+disusukan perempuan lain yang tidak dikenal ketaatannya, sampai memuntahkan
+susu tetangga yang sempat diminum bayinya; anak itu menjadi Imamul Haramain
+Abdulmalik al-Juwaini, guru madrasah-madrasah Naisabur dan pendidik Imam
+Ghazali. Hamka juga mengutip Ratu Elizabeth II yang tetap menyusukan
+putra-putrinya, dan Dr. Paul Gyorgy (profesor pediatrics, Philadelphia;
+disalin dari majalah Selecta no. 257): "Air susu ibu manusia adalah untuk
+bayi manusia, dan air susu sapi adalah untuk sapi!" — dengan data
+menurunnya penyusuan ibu di negara berkembang (80–90% bayi yang mendapat
+susu ibu ~10 bulan, kini berkurang) dan Amerika Serikat (12–25%). Atas yang
+mempunyai anak — baik masih berumah tangga maupun sudah bercerai — wajib
+perbelanjaan dan pakaian ibu yang menyusukan itu dengan sepatutnya
+(*maʿrūf*), menurut ukuran hidup yang layak; ibu memikul beban berat rohani
+dan jasmani, dan anak dibangsakan kepada ayahnya (ujar Sayyidina Ali: ibu
+hanyalah "pundi-pundi" tempat menyimpan barang). Kewajiban itu sekadar
+kesanggupan suami; perempuan tidak boleh meminta lebih, dan suami jangan
+meminta penyusuan tepat dua tahun bila istri tidak sanggup karena kesehatan.
+"Jangan disusahkan seorang ibu dengan anaknya" (mis. suami mencabut anak
+dari ibunya atau mengurangi belanja di luar kepatutan) dan "jangan pula
+disusahkan si empunya anak dengan anaknya" (mis. ayah dihalangi bertemu anak
+atau diminta belanja di atas kemampuan) — keduanya penting bagi pendidikan
+anak, karena dendam ibu-bapak yang bercerai kerap dipindahkan kepada anak
+kecil. Waris yang dimaksud ialah waris ayah anak itu bila ayah meninggal
+sedang anak masih kecil — keluarga yang umum, bukan semata penerima pusaka;
+Imam Ahmad menegaskan waris itu nenek, paman-paman, atau saudara-saudara
+anak itu. Menyapih sebelum dua tahun boleh bila atas keridaan kedua pihak
+(*tarāḍin*) dan musyawarah (*tasyāwur*) demi kemaslahatan anak — ayat ini
+mempertegas ujung ayat 228 (istri punya hak yang sama dengan suami, tetapi
+laki-laki pimpinan pengambil keputusan terakhir) dalam suasana cinta dan
+musyawarah. Bila anak diserahkan kepada perempuan lain, kata "kamu"
+ditujukan kepada orang banyak (keluarga), bukan hanya suami-istri, dan
+upahnya dibayar dengan sepatutnya (*bil-maʿrūf*) menurut ruang dan waktu.
+Ayat ditutup seruan takwa: anak kecil ini amanat Allah; janji tertulis pun
+dapat dimungkiri ("Janji biasa mungkir, titian biasa lapuk"), tetapi ingat
+segala yang dikerjakan tidak lepas dari penglihatan Allah.
 
-**TERBLOKIR sebagian** (D-P03). Catatan baca yang terselamatkan:
-al-Biqa'i menempatkan 2:233 antara talak dan wafat karena pernikahan
-membuahkan anak dan kemudian penyusuan. Terjemahan Shihab (via
-surahquran): ibu berkewajiban menyusui anaknya dua tahun penuh demi
+Terjemahan Hamka atas pangkal ayat 233 sudah tercantum di akhir bahasan
+2:232 (hlm. 557–558).
+#### Al-Mishbah (AYAT 233, folio 503–505, limpahan atas 506; PDF 526–528)
+
+*Catatan sesi lalu (D-1439, kini terisi penuh): al-Biqāʿī menempatkan 2:233
+antara talak dan wafat — penjelasan itu dalam kitab terletak dalam uraian
+AYAT 234 (folio 506), bukan dalam uraian 233 (D-2079). Catatan kaki (1)
+tentang ASI pada teks lama berasal dari catatan kaki terjemahan Shihab di
+surahquran, BUKAN dari kitab Al-Mishbah (D-2078); isinya dipertahankan di
+bawah ini sebagai terjemahan Shihab via surahquran, bukan sebagai isi kitab.*
+
+Ayat ini rangkaian pembicaraan keluarga: sesudah suami-istri, kini anak yang
+lahir dari hubungan itu — dan masih tentang wanita-wanita yang ditalak yang
+memiliki bayi. *Al-wālidāt* berbeda dari *ummahāt* (ibu kandung saja);
+*al-wālidāt* mencakup ibu kandung maupun bukan — al-Qur'an sejak dini
+menetapkan air susu ibu sebagai makanan terbaik bayi sampai dua tahun,
+dengan susu ibu kandung tetap lebih baik (bayi tenteram mendengar detak
+jantung ibu yang dikenalnya sejak dalam perut). Dua tahun adalah batas
+maksimal dan kesempurnaan penyusuan; penyusuan sesudah usia itu bukan
+penyusuan yang berdampak hukum. Penyusuan dua tahun itu diperintahkan
+tetapi bukan kewajiban — dipahami dari "bagi yang ingin menyempurnakan
+penyusuan" — namun anjuran yang sangat ditekankan, seakan-akan perintah
+wajib; bila ibu-bapak sepakat mengurangi masa itu, tidak mengapa, tetapi
+jangan melebihi dua tahun. Masa penyusuan tidak harus selalu 24 bulan: QS
+al-Ahqaf 46:15 menyatakan masa kehamilan dan penyusuan tiga puluh bulan —
+bila janin dikandung sembilan bulan, penyusuannya 21 bulan; bila dikandung
+enam bulan, penyusuannya 24 bulan. Nafkah ibu wajib atas ayah bila ibu itu
+telah diceraikannya secara *bāʾin*, bukan *rajʿī*; bila ibu masih berstatus
+istri walau telah ditalak *rajʿī*, kewajiban itu atas dasar hubungan
+suami-istri, dan bila mereka menuntut imbalan penyusuan, suami wajib
+memenuhinya selama dinilai wajar. Kewajiban itu atas ayah karena anak
+membawa nama ayah, seakan-akan anak lahir untuknya; pemberiannya harus
+*maʿrūf* — "seseorang tidak dibebani kecuali menurut kesanggupannya":
+ayah jangan mengurangi hak wajar ibu dengan mengandalkan kasih sayang ibu,
+ibu jangan menuntut di atas kemampuan ayah. Jaminan itu tetap walau ayah
+meninggal: para waris berkewajiban demikian — yang dimaksud waris adalah
+yang mewarisi sang ayah, yakni anak yang disusukan (warisan anak digunakan
+antara lain untuk biaya penyusuan dan makan-minum ibu yang menyusuinya);
+ada juga pendapat waris itu para ibu yang menyusui. Menyapih sebelum dua
+tahun boleh bila atas kerelaan keduanya (bukan paksaan) dan musyawarah.
+Shihab membedakan tiga tingkat penyusuan: sempurna (dua tahun, atau 30
+bulan kurang masa kandungan), cukup (kurang dari sempurna), dan tidak cukup
+(enggan menyusui — dapat mengakibatkan dosa); bila ibu tidak mencapai
+tingkat cukup, baik dengan alasan yang dapat dibenarkan (mis. sakit) maupun
+yang dapat menimbulkan kecaman (mis. meminta bayaran tidak wajar), ayah
+harus mencari orang lain yang dapat menyusui anaknya. Lanjutan ayat
+(folio 506): bila ayah ingin anaknya disusukan wanita lain dan ibunya
+tidak bersedia, tidak berdosa bila ia memberi pembayaran berupa upah atau
+hadiah menurut yang patut; frasa "tidak ada dosa bagi kamu" (bagi ayah)
+memberi kesan boleh jadi ibu yang enggan menyusui memikul dosa, karena air
+susunya menjadi mubazir dan kasih sayang kepada anak tidak difungsikannya.
+
+Terjemahan Shihab (via surahquran — teks lama dipertahankan apa adanya): ibu berkewajiban menyusui anaknya dua tahun penuh demi
 kemaslahatan anak bila orangtua ingin menyempurnakan penyusuan; ayah
 berkewajiban memberi nafkah (makan dan pakaian) kepada ibu sesuai
 dengan kemampuan, tidak boros dan tidak terlalu sedikit; manusia
@@ -1413,7 +1540,18 @@ alat reproduksi ibu); ilmu kedokteran modern membolehkan menyapih
 bertahap di bawah dua tahun bila bayi sehat memadai, tetapi bila
 tidak mampu mengunyah makanan luar, penyusuan harus disempurnakan
 dua tahun.
-
+Catatan kaki (1) pada terjemahan Shihab (via surahquran, bukan kitab
+Al-Mishbah): teks Qur'an menegaskan kewajiban menyusui ada pada ibu,
+bukan orang lain; menyusukan kepada orang lain hanya bila ibu tidak
+mampu; ahli fikih sepakat kewajiban menyusui ada pada ibu; ASI adalah
+makanan alami bayi, sesuai dengan kebutuhannya, bertambah seiring
+dengan besarnya bayi, dan kandungannya bermacam-macam sesuai dengan
+kebutuhan bayi; menyusui bermanfaat bagi ibu dan bayi (memperbaiki
+kesehatan bayi lewat perangsangan sistem pencernaan; mengembalikan
+alat reproduksi ibu); ilmu kedokteran modern membolehkan menyapih
+bertahap di bawah dua tahun bila bayi sehat memadai, tetapi bila
+tidak mampu mengunyah makanan luar, penyusuan harus disempurnakan
+dua tahun.
 #### Tahlili (surahquran; jumlah paragraf/karakter tidak dihitung sesi ini)
 
 Setiap ibu, meskipun janda, berkewajiban menyusui anaknya sampai dua
@@ -1551,21 +1689,133 @@ sistematis tertunda (D-P03).
 ### §5.3 — QS 2:234 (istri yang ditinggal mati suami beridah empat bulan sepuluh hari)
 
 
-#### Hamka
+#### Hamka (hlm. 565–568; subjudul "Iddah Berkabung")
 
-**TERBLOKIR** — hanya kepala/ekor diketahui (D-P02): 11.267 karakter,
-hlm. 565–568. Kepala melanjutkan hadith berkabung: "s.a.w. bersabda
-dari atas mimbar, berkata bahwa tidaklah halal bagi seorang perempuan
-yang beriman kepada Allah dan Hari Akhirat, berkabung atas suatu
-kematian...". Ekor: pepatah Melayu "Mabuk kepayang, siang tidak
-tersenangkan, malam tidak tertidurkan." Catatan: terjemahan Hamka atas
-pangkal ayat 234 sudah tercantum di akhir bahasan 2:232 (hlm. 557–558).
+*Catatan sesi lalu (D-1438): kepala/ekor yang dulu dicatat cocok dengan
+berkas pulih yang kini terverifikasi verbatim terhadap hamka01.txt.*
 
-#### Al-Mishbah (AYAT 234, folio 506–508; PDF 520–522)
+Laki-laki yang meninggal dunia sedang beristri, maka istri itu menahan
+diri — berkabung — empat bulan sepuluh hari: iddah wafat atau iddah
+berkabung. Orang Jahiliah pun berkabung setahun lamanya: istri berkurung di
+dalam rumah, tidak boleh keluar, tidak boleh berhias, bahkan tidak boleh
+mandi-mandi, sehingga ada yang berbau busuk; peraturan ini membatasinya
+menjadi empat bulan sepuluh hari. Selama iddah, istri menyatakan dukacita
+dengan meninggalkan segala lagak berhias — tidak memakai wangi-wangian dan
+tidak bercelak mata (fatwa Imam Malik, Imam Abu Hanifah, dan Imam Syafi'i:
+bila sakit mata sehingga terpaksa memakai celak, bolehlah pada malam hari
+dan segera dihapus setelah siang), tidak memakai sutera dan pakaian berhias,
+tidak memakai perhiasan emas dan perak; tanggalkan dukuh dan gelang.
+Berkabung ini hanya untuk menghormati kematian suami; kematian saudara,
+ayah, dan ibu hanya diizinkan tiga hari. Hadith Muslim dari Aisyah:
+"Tidaklah halal bagi seorang perempuan yang beriman kepada Allah dan hari
+yang akhir bahwa berkabung atas mayat, lebih dari tiga hari, kecuali
+terhadap suaminya, yaitu 4 bulan 10 hari." Hadith al-Baihaqi: ketika Abu
+Sufyan meninggal, Ummi Habibah berkabung tiga hari, lalu meminta
+wangi-wangian dan berkata, "Demi Allah, aku tidaklah memerlukan
+harum-haruman ini. Cuma aku pernah mendengar Rasulullah s.a.w. bersabda dari
+atas mimbar…" — demikian juga Zainab binti Jahasy ketika saudara
+laki-lakinya meninggal. **Perempuan hamil — dua pendapat, tidak diputuskan
+Hamka:** setengah berpendapat idahnya habis setelah anak dalam kandungannya
+lahir, walau sesaat sesudah suaminya wafat — alasannya hadith Subai'ah
+al-Aslamiyah (istri Sa'ad bin Khaulah, sahabat Badar): sesudah melahirkan
+dan lepas nifas ia berhias sebagai pertanda bersedia menerima pinangan,
+ditegur Abus-Sanabil bin Ba'kak, lalu Rasulullah berfatwa ia sudah lepas
+dari iddah dan boleh kawin lagi (Bukhari dan Muslim); Ibnu Syihab
+menjelaskan tidak mengapa nikah setelah anak lahir walau masih dalam nifas,
+asal suami tidak mendekatinya sampai suci. Dari jalan ini ayat 4 bulan 10
+hari dipahami umum lalu dikecualikan dengan ayat iddah hamil dalam Surat
+at-Thalaq (65). Pendapat lain — Ali bin Abu Thalib dan Ibnu Abbas — iddah
+itu mana yang lebih panjang: walau anak lahir sejam sesudah suami wafat,
+cukupkan 4 bulan 10 hari. Peraturan ini berlaku umum bagi segala istri —
+masih kecil (belum baligh), belum disetubuhi, telah tua, merdeka, ataupun
+telah putus asa daripada haid — sebab iddah wafat bukan semata untuk
+mengetahui benih suami di rahim (tiga kali suci/haid, ayat 228), melainkan
+iddah berkabung untuk menyatakan dukacita. Sesudah iddah habis, tidak
+mengapa atas kamu bila mereka berhias kembali — baju bagus, emas-perak,
+berbedak dan berlangir, asal dengan patut, berhias secara orang baik-baik,
+jangan sebagai orang "genit" yang hendak mencari-cari laki; sekali lagi
+*bil-maʿrūf* menjadi dalil betapa pandangan mata orang umum turut
+menentukan sopan-santun. Keluarga pelindung perempuan itu bertanggung jawab
+di hadapan Allah tentang keselamatannya selama iddah, dan perempuan itu
+bertanggung jawab atas dirinya; setelah diizinkan keluar atau berhias, Allah
+tidak melepaskan tilikan-Nya. Ayat ini menunjukkan penghargaan Allah kepada
+tegaknya rumah tangga dan kisah cinta suami-istri, sehingga perkabungan
+diakui dan diatur. Amat salah bila perempuan berkabung keluar rumah
+bertandang kian kemari atau berhias-hias seakan tidak dapat menahan hati
+mencari suami baru padahal tanah kubur suaminya masih merah; amat tercela
+kebiasaan baru di beberapa kota: perempuan sendiri menghantarkan jenazah
+suaminya ke kuburan — dua kesalahan: melanggar larangan Nabi agar perempuan
+jangan ikut mengantar jenazah, dan melanggar perintah Allah agar berdiam
+diri dalam rumah selama 4 bulan 10 hari. Bila iddah selesai, bolehlah ia
+berhias untuk menunggu pinangan suami baru bila ia ingin.
 
-**TERBLOKIR sebagian** (D-P03). Catatan baca yang terselamatkan:
-al-Biqa'i — penempatan 2:234 sistematis (setelah 2:233 tentang anak).
-Terjemahan Shihab (via surahquran): istri yang ditinggal mati suami
+Terjemahan Hamka atas pangkal ayat 234 sudah tercantum di akhir bahasan
+2:233 (hlm. 564).
+#### Al-Mishbah (AYAT 234, folio 506–508, limpahan atas 509; PDF 529–531)
+
+*Catatan sesi lalu (D-1439, kini terisi penuh): al-Biqāʿī — penempatan 2:234
+sistematis (setelah 2:233 tentang anak). Penjelasan al-Biqāʿī itu dalam
+kitab terletak di sini, dalam uraian AYAT 234 (D-2079).*
+
+Ayat ini masih tentang perceraian, tetapi perceraian akibat kematian;
+penempatannya beralasan, apalagi ayat lalu menyinggung kewajiban waris dan
+hak anak bila ayah meninggal. Al-Biqāʿī berpendapat ayat 233 tentang
+penyusuan sengaja ditempatkan antara uraian perceraian akibat talak dan
+perceraian akibat wafat, karena pernikahan yang disebut di awal kelompok
+ayat ini dapat membuahkan anak sehingga mengundang pembicaraan penyusuan;
+yang menyusui boleh jadi ibu kandung atau wanita lain, masih berstatus
+istri atau sudah bercerai. Karena perceraian akibat talak lebih banyak
+daripada akibat kematian, pembicaraan anak ditampilkan di antara uraian masa
+tunggu talak dan masa tunggu wafat — untuk memberi perhatian lebih besar
+kepada anak, karena ibu yang dicerai bisa mengabaikan anaknya akibat
+kejengkelan kepada mantan suami atau perhatian kepada calon/suami baru;
+begitu pula bapak kandung. Setelah menekankan perhatian kepada anak barulah
+ayat 234 berbicara tentang masa tunggu istri yang ditinggal wafat. Redaksi
+ayat sepintas ditujukan kepada suami-suami yang akan meninggal, tetapi banyak
+ulama memahaminya ditujukan langsung kepada istri-istri yang suaminya wafat
+— tidak masuk akal bila suami yang telah meninggal yang menjadi tujuan
+petunjuk ini. Ayat 240 mengisyaratkan suami hendaknya berwasiat agar
+istrinya menantinya selama setahun — itu batas maksimal; tidak dibenarkan
+suami berpesan apalagi melarang istrinya kawin setelah kematiannya. Ayat ini
+juga dapat dipahami ditujukan kepada seluruh anggota masyarakat — lelaki dan
+perempuan — agar berpesan kepada wanita yang wafat suaminya; dengan demikian
+ayat ini meletakkan tanggung jawab kepada setiap individu muslim untuk ikut
+menegur yang tidak melaksanakannya serta menenangkan dan menyabarkan
+janda-janda yang mengindahkannya. "Menunggu dengan menahan diri" (sebagaimana
+ayat 228) mengandung isyarat penantian atas kesadaran dan lubuk hati, bukan
+paksaan luar. Mengapa empat bulan sepuluh hari? Jelas bukan sekadar untuk
+mengetahui apakah ia hamil: yang melahirkan beberapa saat setelah suaminya
+wafat tidak perlu menunggu selama itu; seandainya hanya untuk itu, cukup tiga
+kali *quruʾ*, dan bila sudah menopause atau belum dewasa, cukup tiga bulan.
+Shihab menyatakan terus terang ia tidak menemukan penjelasan yang memuaskan
+tentang bilangan itu; para pakar hukum sering menegaskan makna bilangan yang
+ditetapkan agama berada di luar analogi atau jangkauan nalar. Bilangan bulan
+dan hari dipilih — agaknya — karena dapat diketahui semua orang, berbeda
+dengan haid atau suci, sehingga semua dapat ikut mengontrol dan tidak ada
+wanita yang mengaku telah habis masa tunggunya padahal masih tersisa beberapa
+hari. Makna masa tunggu itu salah satunya menampakkan rasa berkabung: istri
+tidak dibenarkan berdandan seakan merayakan kepergian suaminya serta segera
+mengharap suami baru; tidak keluar rumah kecuali untuk kepentingan yang amat
+mendesak. Diriwayatkan seorang wanita bertanya kepada Rasul saw., "Bolehkah
+putrinya yang suaminya baru saja meninggal dunia berdandan dengan bercelak
+mata?" Nabi menjawab, "Tidak, tidak, tidak! Itu hanya empat bulan sepuluh
+hari. Bukankah kalian dahulu pada masa Jahiliah menanti selama setahun?"
+(HR. Bukhari dan Muslim melalui Ummu Salamah). Ini bukan berarti istri
+dituntut memperburuk penampilan atau tidak membersihkan diri sebagaimana
+layak sehari-hari; yang dilarang adalah berhias sebagaimana menghadapi orang
+yang disegani atau menghadiri pesta. Karena itu, hemat Shihab, dapat
+dibenarkan bagi yang menjalani idah untuk keluar rumah guna keperluan
+mendesak — seperti wanita yang harus bekerja guna memenuhi kebutuhan hidup
+diri dan anak-anaknya, atau mengikuti studi, apalagi menempuh ujian yang bila
+tidak diikuti dapat berakibat buruk bagi masa depannya — tetapi bukan keluar
+untuk menonton atau menghadiri pesta gembira, apalagi hura-hura. Setelah
+idah berlalu, tidak dosa membiarkan mereka berbuat terhadap diri mereka
+menurut yang patut — berdandan sebagaimana layak atau bahkan kawin lagi;
+anggota masyarakat tidak boleh lagi melarangnya selama dilakukan dengan
+patut. Penutup: Allah mengetahui sekalipun yang rinci dari apa yang kamu
+perbuat, baik kamu nyatakan maupun rahasiakan.
+
+Terjemahan Shihab (via surahquran — teks lama dipertahankan apa adanya): istri yang ditinggal mati suami
 dalam keadaan tidak hamil harus menunggu idah 4 bulan 10 hari tanpa
 kawin, untuk melihat kondisi rahim dan pernyataan bela sungkawa;
 apabila idah berakhir, para wali boleh membiarkannya melakukan
@@ -1573,7 +1823,6 @@ pekerjaan-pekerjaan yang baik hingga akhir masa idah; sebaliknya ia
 tidak boleh melakukan pekerjaan yang dilarang agama; Allah Mahaperiksa
 atas segala rahasia dan mengetahui apa yang dilakukan untuk kemudian
 memperhitungkannya.
-
 #### Tahlili (surahquran; jumlah paragraf/karakter tidak dihitung sesi ini)
 
 Idah perempuan yang ditinggal mati suami adalah empat bulan sepuluh
@@ -1651,19 +1900,139 @@ sistematis tertunda (D-P03).
 ### §5.4 — QS 2:235 (meminang dengan sindiran selama idah; jangan akad sebelum idah habis)
 
 
-#### Hamka
+#### Hamka (hlm. 569–570; subjudul "Terkena Hati Kepada Perempuan Dalam Iddah")
 
-**TERBLOKIR** — hanya kepala/ekor diketahui (D-P02): 6.379 karakter,
-hlm. 569–570. Kepala: "Di sini kita bertemu beberapa kalimat yang
-menghendaki pengertian dan pengupasan. Pertama bertemu kata-kata
-'Arradh-Tum, yang berasal dari Ta'ridh...". Ekor mengutip pangkal
-ayat 236; hlm. "5 71" di akhir.
+*Catatan sesi lalu (D-1438): kepala/ekor yang dulu dicatat cocok dengan
+berkas pulih yang kini terverifikasi verbatim terhadap hamka01.txt.*
 
-#### Al-Mishbah (AYAT 235, folio 509–511; PDF 523–525)
+Pada pangkal ayat ini diberi petunjuk bahwa peraturan syara' agama Islam
+bukanlah peraturan yang kaku dan beku, melainkan membuka apa yang terbuhul
+dalam hati seseorang; ayat ini juga memberi petunjuk akan kasih sayang Tuhan
+kepada hamba-Nya laki-laki dan perempuan. Terhadap perempuan yang di dalam
+iddah kematian suami, atau perempuan talak *ba'in* (tidak dapat surut lagi
+suami pertamanya sebab sudah talak tiga), bolehlah seorang laki-laki menaruh
+hati dan bercita-cita kalau telah sampai iddahnya hendak meminang dia.
+"Tidaklah dosa atas kamu dari hal peminangan perempuan yang kamu sindirkan
+atau apa yang kamu simpankan dalam dirimu. Allah mengetahui bahwasanya kamu
+mengenang-ngenang perempuan-perempuan itu." Laki-laki yang "ada hati" kepada
+janda yang masih dalam berkabung atau janda talak ba'in tidak berdosa bila ia
+memulai pinangan secara sindiran, atau menyimpan saja cita-cita dalam hati
+akan meminang perempuan itu bila iddahnya sampai — perasaan cinta itu tumbuh
+sendiri, termasuk tabiat laki-laki terhadap perempuan; menyampaikan pinangan
+dengan sindiran lagi tidak berdosa, apatah lagi hanya menyimpan perasaan.
+Sebagai pepatah Melayu: "Mabuk kepayang, siang tidak tersenangkan, malam
+tidak tertidurkan." Pertama bertemu kata-kata *ʿarraḍtum*, dari *taʿrīḍ*,
+artinya yang kamu sindirkan. Az-Zamakhsyari (Tafsir al-Kasysyaf) mengatakan
+*taʿrīḍ* ialah menyebut barang sesuatu yang orang dapat memahamkan bahwa
+yang dimaksud bukan itu — misal: "Saya datang kemari ialah untuk mengucapkan
+salam kepadamu, dan karena ingin memandang wajahmu yang mulia." Kata kedua
+ialah *khitbah*, pinangan atau telangkai; bila dibaca *khutbah* (kha baris di
+depan), artinya pidato. Perempuan dalam iddah berkabung atau iddah ba'in
+boleh dipinang asal dengan cara sindiran; jangan memakai kata yang tepat,
+sebab dia sendiri pun belum boleh menjawab dan memutuskan pada waktu itu.
+Contoh sindiran dari bahasa dan sopan-santun kita: perempuan berkata, "Ah,
+nasib saya. Suami saya sudah meninggal, siapa lagi yang akan sudi melindungi
+saya!" — disambut lelaki itu, "Serahkanlah diri encik kepada Tuhan. Pasti
+akan ada orang yang akan melindungi." Atau suruh perempuan lain yang dekat
+dengan janda itu mengatakan, "Rupanya si fulan itu ada menaruh hati kepada
+saudara. Tetapi didiamkannya sebab saudara masih dalam iddah." "Tetapi
+jangan kamu berjanji dengan mereka itu secara rahasia" — karena hati telah
+"mabuk kepayang", jangan sampai melanggar batas dengan pertemuan rahasia dan
+ikatan janji kawin, sebab perempuan itu masih dalam iddah dan jauh daripada
+kesopanan kalau kenangannya kepada mendiang suaminya dipecah oleh rayuan
+lain; demikian juga perempuan dalam iddah talak ba'in. "Tetapi hendaklah
+kamu katakan kata-kata yang sopan" — dalam ilmu nahu, "tetapi" di sini adalah
+pengecualian yang terputus (*istithnāʾ munqaṭiʿ*): yang boleh hanya kata-kata
+yang sopan, kata-kata yang ma'ruf; bukan maksud ayat bahwa perjanjian rahasia
+boleh asal memakai kata-kata sopan. Pertemuan rahasia antara laki-laki dengan
+perempuan yang tidak disaksikan orang lain adalah *khalwat* yang sangat
+dilarang syara' dan tidak ma'ruf — betapapun sopan yang dibicarakan,
+bahayanya amat besar; sedangkan berkhalwat dengan perempuan lain yang tidak
+dalam iddah lagi terlarang, apatah lagi dengan perempuan yang dalam iddah.
+"Dan jangan kamu tentukan ikatan nikah, sehingga sampai catatan kepada
+janjinya" — meskipun dalam sindir-menyindir kedua belah pihak sudah ada
+kesepakatan, sebelum lepas iddah belumlah boleh mengakad nikah; kedua belah
+pihak sama-sama sabar menunggu iddah itu. "Dan ketahuilah bahwasanya Allah
+mengetahui apa yang ada dalam diri kamu masing-masing, sebab itu hati-hatilah
+terhadapNya" — Tuhan tidak menutup mati perasaan itu dan tidak memandang
+berdosa bila ada perasaan tersembunyi, bahkan terus menelangkai dengan
+sindiran; tetapi Tuhan akan murka bila perasaan diperturutkan lalu melanggar
+kesopanan sampai berkata tepat kepada orang di dalam iddah. Tuhan lebih
+senang bila sehabis iddahnya perempuan itu mendapat suami baru, jangan terlalu
+lama hidupnya terlantar — tetapi "tenggang-menenggang" Tuhan itu jangan
+diterima dengan salah. Penutup ayat, "Dan ketahuilah bahwasanya Allah Maha
+Pengampun lagi Penyayang", memberi isyarat bila terjadi kejanggalan yang
+tidak sengaja, yang bukan sengaja melanggar, dapatlah diampuni Tuhan; dan
+kalau dapat janganlah diperturutkan "rasa hati" itu. Ayat ini juga memberi
+kesempatan kepada perempuan dalam iddah itu "menerima" dengan diam segala
+pinangan yang disindirkan kepadanya, tetapi belum menjawabnya dengan sesuatu
+keputusan — supaya kelak bila sampai iddahnya dia bisa memilih kalau yang
+meminang sindir itu berdua bertiga; pada masa itu wali penjaganya dalam iddah
+tidak boleh menghambatnya lagi kalau akan keluar, asal menurut yang ma'ruf,
+sebagai disebut di dalam ayat 240 di atas tadi. (Hamka menulis "di atas tadi"
+untuk ayat 240 — dicatat apa adanya.)
 
-**TERBLOKIR sebagian** (D-P03). Catatan baca yang terselamatkan:
-2:235 — akhir idah dan lamaran terang-terangan. Terjemahan Shihab
-(via surahquran): tidak ada dosa bagi kaum lelaki untuk meminang
+Terjemahan Hamka atas pangkal ayat 235 sudah tercantum di akhir bahasan
+2:234 (hlm. 567–568).
+#### Al-Mishbah (AYAT 235, folio 509–511, limpahan atas 512; PDF 532–534)
+
+*Catatan sesi lalu (D-1439, kini terisi penuh): "2:235 — akhir idah dan
+lamaran terang-terangan."*
+
+Setelah ayat lalu menguraikan masa tunggu wanita yang disusul larangan
+kawin, ayat ini menjelaskan batas-batas yang dibenarkan dalam konteks
+perkawinan. Tuntunan ditujukan kepada para pria yang ingin kawin: tidak dosa
+meminang wanita-wanita yang telah bercerai dengan perceraian *bāʾin* — yang
+telah putus hak bekas suaminya untuk rujuk kecuali dengan akad nikah baru
+sesuai syarat-syaratnya — pada saat masa tunggu mereka, dengan syarat pinangan
+disampaikan dengan sindiran, yakni tidak tegas dan terang-terangan menyebut
+maksud menikahinya. Sindiran antara lain dengan menyatakan "Mudah-mudahan
+saya mendapat jodoh yang baik." Rasul saw. ketika meminang Ummu Salamah
+dengan sindiran berkata kepadanya: "Anda telah mengetahui bahwa saya adalah
+Rasulullah dan pilihan-Nya, dan Anda pun telah mengetahui kedudukan saya di
+tengah masyarakat." Karena meminang dengan sindiran pada masa idah tidak
+dosa, maka dosa meminang wanita *bāʾin* dengan terang-terangan, dan dosa pula
+meminang wanita *rajʿī* — karena mereka masih dapat dirujuk suaminya,
+sehingga meminangnya dapat berkesan di hati mereka dan berdampak negatif bila
+ternyata suaminya rujuk. Terhadap wanita yang dicerai wafat suaminya dan
+sedang dalam masa tunggu, tidak diperkenankan dipinang secara terang-terangan,
+baik langsung maupun tidak — karena mereka dituntut berkabung, sedangkan
+perkawinan adalah suatu kegembiraan. Setelah membenarkan sindiran, dibenarkan
+pula menyembunyikan keinginan mengawini mereka dalam hati: Allah mengetahui
+detak-detik manusia dan bahwa kecenderungan kepada lawan jenis adalah naluri
+yang terbawa sejak lahir serta dorongan yang sukar dibendung setelah dewasa.
+Tuntunan Islam sangat realistis: ia mengakui naluri dan tidak memasungnya,
+membenarkan bisikan hati dan tidak melarangnya. Hanya saja, agar desakan cinta
+itu tidak berakibat negatif, ditetapkan batas: jangan mengadakan janji kawin
+secara rahasia — misalnya meminta mereka tidak kawin selain dengan Anda, atau
+mengucapkan kata-kata yang Anda malu atau dinilai buruk oleh agama dan adat
+mengucapkannya di hadapan umum; jangan juga melakukan sesuatu yang melanggar
+agama dan kamu rahasiakan, yakni berzina dengan mengandalkan bahwa setelah
+masa idah berlalu kalian akan hidup sebagai suami istri. Ayat ini tidak secara
+mudah melarang para pria mengucapkan sesuatu kepada wanita yang sedang
+menjalani masa idah; bila ingin mengucapkan kata-kata kepadanya, ucapkanlah
+kata-kata yang *maʿrūf*, sopan, dan terhormat — yakni sindiran yang baik. Masa
+tunggu wanita terasa panjang bagi yang ingin mengawininya, sehingga izin
+melamar dengan sindiran dapat mengundang langkah terlarang untuk bercampur
+dengannya, atau paling tidak melakukan sekadar akad nikah walau belum
+bercampur. Karena itu lanjutan ayat mengingatkan: jangan berketetapan hati
+berakad nikah sebelum habis masa idahnya. Bila ketetapan hati melakukan akad
+nikah telah dilarang, tentu lebih terlarang melakukan akad itu sendiri — karena
+akad tidak seharusnya terlaksana tanpa ketetapan hati. Ayat ini juga
+mengisyaratkan perkawinan hendaknya dilaksanakan setelah berpikir matang
+tentang calon pasangan, biaya hidup, dan tanggung jawab perkawinan;
+perkawinan bukanlah coba-coba atau langkah tanpa pikir. Bila idah belum
+selesai, kamu belum boleh melamar secara terang-terangan atau resmi, tidak
+juga menetapkan waktu pelaksanaan akad nikah. Penutup (folio 512): ketahuilah
+Allah mengetahui apa yang ada dalam hatimu — yang dipikirkan benak serta yang
+bergelora dalam jiwa, bisikan positif atau negatif — karena itu takutlah
+kepada-Nya dan upayakan agar tidak terlintas dalam benak hal-hal yang
+dilarang-Nya; Allah, di samping Maha Pedih siksa-Nya, juga Maha Pengampun yang
+menutupi kesalahan dan aib manusia, dan Maha Penyantun yang menangguhkan
+sanksi padahal Dia mampu menjatuhkannya, agar manusia dapat menyesal dan
+memperbaiki diri.
+
+Terjemahan Shihab (via surahquran — teks lama dipertahankan apa adanya): tidak ada dosa bagi kaum lelaki untuk meminang
 wanita yang sedang dalam idah karena ditinggal mati suami dengan
 isyarat (sindiran) dan menyembunyikan maksud itu dalam hati; Allah
 mengetahui kalian tidak akan dapat bersabar untuk tidak membicarakan
@@ -1677,7 +2046,6 @@ larangan-Nya; jangan berputus asa dari kasih sayang-Nya apabila
 melanggar perintah-Nya — Allah Mahaluas ampunan, memaafkan kesalahan
 dan menerima pertobatan; Allah Maha Penyabar yang tidak segera
 menjatuhkan hukuman terhadap orang yang berbuat kejahatan.
-
 #### Tahlili (surahquran; jumlah paragraf/karakter tidak dihitung sesi ini)
 
 Laki-laki boleh mengucapkan kata sindiran untuk meminang wanita yang
@@ -1773,22 +2141,141 @@ sistematis tertunda (D-P03).
 ### §5.5 — QS 2:236 (menceraikan sebelum disentuh dan sebelum mahar ditetapkan; beri mut'ah)
 
 
-#### Hamka
+#### Hamka (hlm. 571–572; subjudul "Talak Sebelum Disetubuhi")
 
-**TERBLOKIR** — hanya kepala/ekor diketahui (D-P02): 6.827 karakter,
-hlm. 572. Kepala: "Untuk mengetahui kedudukan ayat ini, yaitu boleh
-menceraikan isteri sebelum 'disentuh'...". Ekor: "...beri-memberi,
-sama-sama meninggalkan kesan yang baik, yang walaupun ada perceraian,
-namun silaturrahmi kedua belah pihak masih tetap utuh dan teguh...".
+*Catatan sesi lalu (D-1438): kepala yang dulu dicatat cocok dengan berkas
+pulih yang kini terverifikasi verbatim terhadap hamka01.txt. Ekor yang dulu
+dicatat ("…beri-memberi, sama-sama meninggalkan kesan yang baik…") ternyata
+adalah awal uraian ayat 237, bukan ekor 236 (D-2074); ekor 236 yang benar
+adalah paragraf* mutʿah *di bawah ini.*
 
-#### Al-Mishbah (AYAT 236, folio 512–514, berakhir folio 515; PDF 526–528; AYAT 237 mulai folio 515)
+Untuk mengetahui kedudukan ayat ini — boleh menceraikan istri sebelum
+"disentuh", tegasnya sebelum dicampuri, dan boleh pula sebelum maharnya
+dibayar — hendaklah diketahui adat-istiadat setengah negeri dalam Islam,
+terutama seketika ayat ini turun. Seorang gadis mempunyai kewajiban yang mulia
+di samping akan bercampurgaulnya dengan suaminya, ialah menghubungkan antara
+dua keluarga supaya lebih akrab; sampai sekarang di negeri-negeri Islam yang
+belum kemasukan pengaruh barat, atau di negeri-negeri timur seumumnya, masih
+kuat dan penting hubungan ipar besan antara kedua keluarga, sehingga menjadi
+pepatah di beberapa negeri di Indonesia: "Yang nikah adalah mempelai sama
+mempelai, tetapi yang kawin adalah keluarga dengan keluarga." Kadang-kadang
+orang tua yang mempunyai anak perempuan menawarkan anaknya kepada laki-laki
+yang dia sukai, terlebih untuk memperkarib persaudaraan; kemudian ternyata
+perempuan itu tidak suka kepada suaminya, atau suami tidak suka kepada
+perempuan itu, padahal mereka belum lagi campur sebagai suami-istri — maka
+sebelum berlarut-larut bolehlah mereka bercerai. Dalam hal lain, meskipun
+seketika akad nikah sudah wajib diterangkan berapa mahar akan dibayar, ada
+pula yang berjanji mahar itu tidak tunai dibayar hari itu melainkan dijanjikan
+di hari lain; kalau keputusan bercerai juga akan terjadi, tidaklah mengapa —
+artinya boleh mentalak sebelum mahar dibayar. Tetapi di lanjutan ayat
+diterangkan kewajiban mentalak istri sebelum dicampuri atau sebelum mahar
+dibayar itu: "Dan berilah mereka bekal, (yaitu) bagi orang yang berkelapangan
+sekedar lapangannya" — berilah perempuan itu uang pengobat hatinya; kalau
+engkau orang kaya, berilah menurut ukuran kekayaanmu; "Dan bagi yang
+berkesempitan menurut kadarnya (sekedar kemampuannya pula)." Macamnya bekal
+itu: "Yaitu bekalan yang sepatutnya" — sekali lagi yang sepatutnya, atau yang
+ma'ruf, yaitu yang patut menurut kebiasaan di tempat itu dan di masa itu. Di
+ujung ayat ditegaskan: "Menjadi kewajiban bagi orang-orang yang ingin berbuat
+kebaikan" — inilah pendidikan budi pekerti yang sedalam-dalamnya kepada orang
+yang beriman. Sebab meskipun dua suami-istri tidak jadi melanjutkan pergaulan
+— diorak buhul sebelum berlarut-larut — meskipun akan bercerai, janganlah
+meninggalkan jejak yang tidak baik di hati keluarga kedua belah pihak; jangan
+menimbulkan kesan pada orang luaran bahwa bercerai karena perempuan itu tidak
+baik; walaupun mereka berdua yang bercerai, kekeluargaan kedua belah pihak
+masih tetap berbaik-baikan dan orang luar tidak mencela. Di kalangan ulama
+fikih memang ada pertikaian: setengah mengatakan wajib, setengah mengatakan
+*mandūb* atau "sunnat" saja membayar uang pengobat hati itu. Hamka berpegang
+teguh langsung kepada al-Qur'an: pegang ujung ayat, yaitu bahwa ini adalah
+kewajiban bagi orang yang ingin berbuat baik, yaitu *muḥsinīn*, dari kata
+*iḥsān*. Sebagai Muslim kita beragama memegang tiga rangka yang tidak
+terpisah, yaitu Islam, Iman, dan Ihsan; Ihsan ialah beribadat kepada Allah
+seakan-akan Allah itu kelihatan, dan walaupun kita tidak dapat melihat Dia,
+namun Dia tetap melihat kita; ahli-ahli tasawuf mengatakan iman untuk hati,
+Islam untuk amal, dan Ihsan untuk perasaan. Alangkah malangnya hidup orang
+yang tidak berperasaan. Sayyidina Hasan bin Ali bin Abu Thalib, cucu
+Rasulullah s.a.w., ketika menceraikan seorang istrinya telah mengirim uang
+pengobat hati ini 10.000 dirham — dari seorang sebagai Sayyidina Hasan adalah
+ma'ruf, patut — tetapi seketika menyampaikan uang itu beliau masih berkata
+dengan segala kerendahan hati: "Uang itu hanya sedikit, dari seorang kekasih
+yang terpaksa berpisah." Uang obat hati itu dinamai *mutʿah*. Benar-benar
+pengobat hati yang luka karena bercerai, tetapi apa boleh buat: ada masa
+bertemu, ada masa berpisah.
 
-**TERBLOKIR sebagian** (D-P03). Catatan baca yang terselamatkan:
-2:236 mahar/mut'ah — debat *al-Muḥsinīn* (anjuran: memberi lebih dari
-kewajiban) vs *ḥaqqan* (wajib); rujukan QS Hud 11:6, an-Nisa' 4:4,
-Maryam 19:20 (*mass* / *lams* / *lamas*); "Agaknya, pandangan yang
-menyatakan bahwa perintah tersebut merupakan anjuran lebih tepat...".
-Terjemahan Shihab (via surahquran): para suami tidak berdosa dan
+Terjemahan Hamka atas pangkal ayat 236 sudah tercantum di akhir bahasan
+2:235 (hlm. 570).
+#### Al-Mishbah (AYAT 236, folio 512–514, berakhir folio 515; PDF 535–538)
+
+*Catatan sesi lalu (D-1439, kini terisi penuh): "2:236 mahar/mut'ah — debat
+al-Muḥsinīn (anjuran) vs ḥaqqan (wajib); rujukan QS Hud 11:6, an-Nisa' 4:4,
+Maryam 19:20 (mass / lams / lamas); 'Agaknya, pandangan yang menyatakan
+bahwa perintah tersebut merupakan anjuran lebih tepat…'." — seluruhnya
+terkonfirmasi dari kitab.*
+
+Ayat-ayat lalu telah berbicara cukup panjang tentang perceraian, baik cerai
+mati maupun bukan, dan sampai kini belum dijelaskan soal mahar; sangat wajar
+menjelaskannya di sini, apalagi mas kawin dikenal pada masa sebelum Islam.
+Ayat-ayat lalu menjelaskan perceraian istri yang telah digauli suaminya,
+sedang ayat ini berbicara tentang perceraian terhadap istri yang belum
+digauli, baik sebelum maupun setelah mereka menyepakati jenis atau kadar mas
+kawin. Tidak ada kewajiban atas suami membayar mahar atau selainnya — kecuali
+yang akan ditetapkan nanti — bila ia menceraikan wanita yang telah menjalin
+ikatan perkawinan dengannya, selama ia belum menyentuhnya (yakni berhubungan
+seks) dan selama ia belum menentukan maharnya. "Selama kamu belum menyentuhnya"
+adalah istilah yang sangat sopan dan halus yang digunakan al-Qur'an untuk
+menunjuk hubungan seks. Ada beberapa istilah al-Qur'an dalam konteks hubungan
+dua pihak: *mass* — persentuhan dua benda tanpa ada yang membatasinya, tetapi
+sentuhan yang sangat halus dan sebentar, sehingga tidak menimbulkan kehangatan,
+bahkan boleh jadi tidak terasa; *lams* — bukan sekadar sentuhan, tetapi pegangan
+selama beberapa saat sehingga pasti terasa dan menimbulkan kehangatan;
+*lamās* — lebih dalam daripada sekadar menimbulkan kehangatan. Al-Qur'an di
+sini dan pada QS Maryam 19:20 menggunakan kata *mass* dalam arti bersetubuh:
+ketika Jibril menyampaikan kepada Maryam bahwa beliau akan dianugerahi
+seorang putra, Maryam berkata, "Bagaimana akan ada seorang anak laki-laki
+bagiku, sedang tidak pernah seorang manusia pun menyentuhku dan aku bukan
+(pula) seorang pezina!" Frasa "atau mewajibkan atas dirimu untuk mereka suatu
+kewajiban membayar mahar" menunjukkan mas kawin **bukanlah rukun** pada akad
+nikah: bila pun mas kawin tidak disebut pada saat akad, pernikahan tetap
+dinilai sah. Mas kawin dilukiskan dengan redaksi "mewajibkan (atas dirimu)
+untuk mereka suatu kewajiban" — untuk menjelaskan mas kawin adalah kewajiban
+suami yang harus diberikan kepada istrinya, tetapi hendaknya diberikan dengan
+tulus dari lubuk hati sang suami, karena dia sendiri yang mewajibkan atas
+dirinya. Di tempat lain Allah memerintahkan pemberian mas kawin dengan
+firman-Nya: "Berikanlah maskawin (mahar) kepada wanita (yang kamu nikahi)
+sebagai pemberian yang penuh kerelaan" (QS an-Nisāʾ 4:4). Sungguh buruk bila
+wali memaksakan jumlah tertentu untuk mas kawin, apalagi yang memberatkan
+calon suami; mas kawin bukanlah harga dari seorang istri, tetapi antara lain
+lambang kesediaan dan tanggung jawab suami memenuhi kebutuhan istri dan
+anak-anaknya. Walau suami yang menceraikan istrinya dalam kasus di atas tidak
+berkewajiban membayar sesuatu, sungguh bijaksana bila ia memberikan sesuatu
+kepadanya — hendaklah kamu berikan suatu *mutʿah* (pemberian kepada mereka):
+perceraian itu telah menimbulkan sesuatu yang dapat mengeruhkan hati istri
+dan keluarganya, bahkan dapat menyentuh nama baik mereka; pemberian itu
+sebagaimana ganti rugi, atau lambang hubungan yang masih tetap bersahabat
+dengan bekas istri dan keluarganya walaupun tanpa ikatan perkawinan; jumlahnya
+diserahkan kepada kerelaan bekas suami — yang luas (rezekinya) memberi menurut
+kemampuannya dan yang miskin menurut kemampuannya pula, yaitu pemberian
+menurut yang patut sesuai pandangan agama dan masyarakat. "Yang luas" — yakni
+rezekinya — ada juga yang memahaminya dalam arti yang luas geraknya di pentas
+bumi ini untuk mencari rezeki; orang yang berpangku tangan dan tidak bergerak
+aktif tidak akan memperoleh rezeki yang memadai. "Tidak ada suatu *dābbah* pun
+di bumi melainkan Allah-lah yang memberi rezekinya" (QS Hūd 11:6); makna
+*dābbah* adalah makhluk yang bergerak, sehingga semakin luas bergerak, semakin
+berpeluang makhluk itu memperoleh rezeki. **Debat *al-Muḥsinīn* vs *ḥaqqan*
+(penutup ayat, folio 515):** penutup ayat ini dijadikan dasar oleh dua
+kelompok ulama untuk menguatkan pendapat mereka tentang hukum pemberian
+*mutʿah* di atas. Yang mengarahkan pandangannya kepada kata *al-Muḥsinīn*
+berpendapat pemberian itu bersifat **anjuran**, karena orang-orang *muḥsin*
+adalah yang memberi lebih banyak daripada yang harus dia berikan dan mengambil
+lebih sedikit daripada yang seharusnya dia ambil. Adapun yang memahaminya
+**wajib**, mereka mengarahkan pandangan pada kata *ḥaqqan* yang diterjemahkan
+dengan "ketentuan" — karena tidak ada hak tanpa kewajiban, dan demikian pula
+sebaliknya, maka hak yang dimaksud ayat itu adalah ketentuan yang bersifat
+wajib. **Shihab menilai: "Agaknya, pandangan yang menyatakan bahwa perintah
+tersebut merupakan anjuran lebih tepat"** — karena awal ayat ini telah
+menegaskan bahwa tidak ada kewajiban membayar mahar — walau harus digarisbawahi
+bahwa perintah tersebut sangat dianjurkan.
+
+Terjemahan Shihab (via surahquran — teks lama dipertahankan apa adanya): para suami tidak berdosa dan
 tidak berkewajiban membayar maskawin apabila mencerai istri sebelum
 menggaulinya dan sebelum menetapkan maskawinnya; tetapi berilah mereka
 sesuatu yang dapat menyenangkan dirinya dan meringankan derita jiwanya;
@@ -1796,7 +2283,6 @@ itu semua hendaknya dilakukan secara sukarela dan lapang dada; yang
 kaya memberikannya sesuai kekayaannya dan yang miskin sesuai keadaannya;
 pemberian itu termasuk kebajikan yang selalu dilakukan orang-orang yang
 berakhlak baik.
-
 #### Tahlili (surahquran; ±7 baris; jumlah karakter tidak dihitung sesi ini)
 
 Suami yang menjatuhkan talak pada istrinya sebelum dukhūl (digauli) dan
@@ -1865,16 +2351,21 @@ sistematis tertunda (D-P03).
 Ringkas = Wajiz verbatim **5/5** (F-334 TERKONFIRMASI pada rentang
 ini — kelima ayat sama persis dengan "Tafsir Al-wajiz" surahquran,
 yang sama persis dengan tafsirShort Bimas dan Tafsir Ringkas
-litequran). Pola "ringkas turunan Al-Mishbah" (5/5 TURUNAN DEKAT
-(SEBAGIAN) pada 16 rentang penuh sebelumnya) **TIDAK DAPAT
-DIKONFIRMASI pada rentang ini** dari materi Mishbah yang tersedia —
-materi Mishbah yang sempat dibaca (folio 500–515) tidak menunjukkan
-jejak turunan pada ringkas 232–236; perbandingan sistematis ringkas
-vs Mishbah per ayat TERTUNDA sampai PDF diunduh ulang (D-P03). Temuan
-ini justru memperkuat F-334: teks yang dilabel "ringkas Kemenag"
-pada rentang ini identik dengan Wajiz Zuhaili, bukan turunan Mishbah.
-Label atribusi tidak diubah retroaktif (F-334: perlu konfirmasi
-cetakan).
+litequran). Pola "ringkas turunan Al-Mishbah" (5/5 TURUNAN DEKAT (SEBAGIAN) pada 16 rentang
+penuh sebelumnya) **TIDAK DAPAT DIKONFIRMASI pada rentang ini** — kini dari
+materi Mishbah yang **lengkap** (folio 500–515), bukan dari materi yang
+tersedia sebagian: perbandingan sistematis ringkas vs Mishbah per ayat
+dilakukan (D-2081) dan tidak menemukan satu pun jejak turunan pada
+232–236 — poin khas Mishbah (etimologi *ʿaḍl*, *dhālika* vs *dhālikum*,
+*al-wālidāt* vs *ummahāt*, tiga tingkat penyusuan, pertanyaan siapa yang
+dituju ayat 234, bilangan di luar analogi, hadis Ummu Salamah tentang celak,
+contoh pinangan Nabi kepada Ummu Salamah, larangan *berketetapan hati*
+berakad, *mass*/*lams*/*lamās*, mahar bukan rukun, debat *al-Muḥsinīn* vs
+*ḥaqqan*) tidak ada satu pun dalam ringkas; sitasi ringkas 2:233 justru
+salah di tempat Mishbah benar (46:15). Temuan ini justru memperkuat F-334:
+teks yang dilabel "ringkas Kemenag" pada rentang ini identik dengan Wajiz
+Zuhaili, bukan turunan Mishbah. Label atribusi tidak diubah retroaktif
+(F-334: perlu konfirmasi cetakan).
 
 ### §5.7 — Pluralitas (perbedaan tafsir yang dicatat, bukan diputuskan)
 
@@ -1894,12 +2385,12 @@ cetakan).
 - **2:235 — sindiran vs terang-terangan.** Sindiran boleh untuk idah
   mati/ba'in, tidak untuk raj'i (tahlili, ringkas, Mokhtasar); akad
   nikah dalam idah = haram qat'i, harus dibatalkan (tahlili).
-- **2:236 — mut'ah anjuran vs wajib.** Tahlili: "suatu anjuran";
-  ringkas: "dianjurkan" untuk yang mampu, "tetap dituntut" untuk yang
-  tidak mampu; Mokhtasar: "kewajiban yang harus ditunaikan";
-  Al-Mishbah: debat *al-Muḥsinīn* (anjuran) vs *ḥaqqan* (wajib) —
-  pandangan anjuran "agaknya lebih tepat"; Jalalayn: *ḥaqqan*
-  sebagai sifat kedua atau mashdar yang memperkuat.
+- **2:236 — mut'ah anjuran vs wajib.** Hamka: berpegang pada ujung ayat —
+- **2:233 — cakupan "ibu-ibu".** Hamka: setengah ahli tafsir — perempuan
+- **2:233 — kewajiban menyusui.** Mishbah: diperintahkan tetapi bukan
+- **2:234 — idah perempuan hamil.** Hamka: dua pendapat — habis dengan
+- **2:234 — mengapa 4 bulan 10 hari.** Mishbah: tidak menemukan penjelasan
+- **2:235 — bolehkah perempuan dalam idah keluar rumah.** (Hanya Mishbah
 
 ### §5.8 — Asbab nuzul (DRAF — dari tahlili, belum diverifikasi ke sumber primer)
 
@@ -1918,7 +2409,7 @@ ingatan/agregator (standar §6). Rasm Utsmani vs imla'i belum diputuskan.
 Tidak ada tabel qiraat pada rentang ini (D-1444). Kolom Arab prototipe
 tetap Tanzil Uthmani v1.1.
 
-## §7 — Daftar gabungan DRAF (D-1416 s.d. D-1453; 38 butir)
+## §7 — Daftar gabungan DRAF (D-1416 s.d. D-1453; 38 butir) + butir perbaikan D-2072 s.d. D-2085 (14 butir)
 
 
 | No. | Butir | Status |
@@ -1945,23 +2436,38 @@ tetap Tanzil Uthmani v1.1.
 | D-1435 | QAC class "PRO" untuk *lā* nahiyah 2:235:19 dicatat apa adanya | DRAF |
 | D-1436 | Tidak diputuskan: ṣ-l-w (D-93), n-w-r (D-109), y-q-n (D-68), ʾ-w-l (D-43), sengketa 7 vs 40 hari (2:80), konvensi lema (D-288) | TERBUKA |
 | D-1437 | Hamka 2:232 TERVALIDASI (hlm. 553–557/558, 17.524 karakter) | TERVALIDASI |
-| D-1438 | Hamka 2:233–236 TERBLOKIR (hanya kepala/ekor diketahui; 233: 19.012 karakter hlm. 559–562; 234: 11.267 karakter hlm. 565–568; 235: 6.379 karakter hlm. 569–570; 236: 6.827 karakter hlm. 572) — butuh unduh ulang hamka01.txt | TERBLOKIR |
-| D-1439 | Al-Mishbah 2:232–236 TERBLOKIR sebagian (pemetaan folio terverifikasi; ringkasan sistematis belum dapat ditulis penuh) — butuh unduh ulang mishbah1.pdf | TERBLOKIR |
-| D-1440 | Pola ringkas: ringkas = Wajiz verbatim 5/5 (F-334 TERKONFIRMASI); pola "ringkas turunan Al-Mishbah" tidak dapat dikonfirmasi pada rentang ini; perbandingan sistematis ringkas vs Mishbah per ayat tertunda (bersama D-1439) | DRAF |
+| D-1438 | Hamka 2:233–236 TERBLOKIR (hanya kepala/ekor diketahui; 233: 19.012 karakter hlm. 559–562; 234: 11.267 karakter hlm. 565–568; 235: 6.379 karakter hlm. 569–570; 236: 6.827 karakter hlm. 572) — butuh unduh ulang hamka01.txt [Ditutup perbaikan 2026-12-01.] | DITUTUP (lihat D-2072) |
+| D-1439 | Al-Mishbah 2:232–236 TERBLOKIR sebagian (pemetaan folio terverifikasi; ringkasan sistematis belum dapat ditulis penuh) — butuh unduh ulang mishbah1.pdf [Ditutup perbaikan 2026-12-01.] | DITUTUP (lihat D-2076) |
+| D-1440 | Pola ringkas: ringkas = Wajiz verbatim 5/5 (F-334 TERKONFIRMASI); pola "ringkas turunan Al-Mishbah" tidak dapat dikonfirmasi pada rentang ini; perbandingan sistematis ringkas vs Mishbah per ayat tertunda (bersama D-1439) [Diperbarui perbaikan 2026-12-01.] | DIPERBARUI (lihat D-2081) |
 | D-1441 | Kesalahan sitasi dalam ringkas/Wajiz 2:233: "Surah Luqman/31: 41" (seharusnya 31:14) dan "Surah al-Ahqaf/43:15" (seharusnya 46:15) — kesalahan sumber Kemenag/Wajiz | DRAF |
 | D-1442 | Artefak ringkas/Wajiz 2:232: "suaminya,6" dan "orangorang" — ada di ketiga sumber | DRAF |
 | D-1443 | Tahlili 2:232: "Qasim Ma'qil bin Yasir" [sic] dan "Abibaddah" [sic] — perlu cek cetakan | DRAF |
 | D-1444 | Catatan qiraat Jalalayn 2:236 ("tumaassuuhunna"; "'Ma' mashdariyah zharfiyah") — DRAF, tanpa tabel varian | DRAF |
-| D-1445 | Keseimbangan tafsir TIDAK SEIMBANG pada rentang ini (Hamka 1/5, Mishbah 0/5 sistematis, tahlili 5/5, ringkas 5/5, Jalalayn sekunder 5/5) — rantai 30 rentang seimbang TERPUTUS karena kehilangan berkas /tmp, bukan ketidakseimbangan isi | TERKONFIRMASI |
+| D-1445 | Keseimbangan tafsir TIDAK SEIMBANG pada rentang ini (Hamka 1/5, Mishbah 0/5 sistematis, tahlili 5/5, ringkas 5/5, Jalalayn sekunder 5/5) — rantai 30 rentang seimbang TERPUTUS karena kehilangan berkas /tmp, bukan ketidakseimbangan isi [Diperbarui perbaikan 2026-12-01.] | DIPERBARUI (lihat D-2082) |
 | D-1446 | Asbab nuzul 2:232 (Maʿqil bin Yasār) TERKONFIRMASI dari tahlili + Jalalayn + Hamka — tetap DRAF sampai verifikasi sumber primer | DRAF |
 | D-1447 | Koreksi hitungan kumulatif (selisih +5 dijelaskan; angka rantai TERKONFIRMASI: kumulatif 4.682, Juz 2 2.189) | TERKONFIRMASI (diperbaiki) |
 | D-1448 | Metode hitung token untuk dossier berikutnya: fungsi hitung harus mengecualikan basmalah 2:1 dan menggabung *baʿdamā* 2:181:3 | CATATAN |
 | D-1449 | Paralelisme: kontrol terverifikasi ulang (89/11, 224/220, 126/124); *ḥaythu* 29 (angka lama 31 tidak tereproduksi — D-901 tetap terbuka) | DRAF |
-| D-1450 | Bayna.co BELUM dicek untuk rentang ini | BELUM DICEK |
+| D-1450 | Bayna.co BELUM dicek untuk rentang ini [Ditutup perbaikan 2026-12-01.] | DITUTUP (lihat D-2080) |
 | D-1451 | Rukuk 31 = 2:232–235; rukuk 32 dibuka 2:236; halaman 39 dibuka 2:238; rubʿ 16 dibuka 2:243; rukuk 33 dibuka 2:243 | TERKONFIRMASI |
 | D-1452 | Kehilangan /tmp: Hamka 233–236, detail Al-Mishbah, bimas.html, aqc.json hilang; agregat terselamatkan dalam konteks dan disilang ulang sesi ini | CATATAN |
 | D-1453 | §3.8.3 per kata (berkas tim teks §8.4) DIREKONSTRUKSI sesi ini dari fetch langsung Bimas (transkripsi Arab display) dan disilang dengan agregat HTML-parse sesi lalu (cocok penuh 5/5 ayat) — terverifikasi dari transkripsi fetch, bukan dari berkas HTML asli; bila bimas.html diunduh ulang, cek ulang satu putaran | TERKONFIRMASI (sebagian) |
 
+
+| D-2072 | Hamka 2:233–236 TERISI — berkas pulih terverifikasi verbatim sebagai substring `hamka01.txt` (karakter 1.562.992–1.606.408, 0 perbedaan); D-1438 DITUTUP dengan koreksi D-2073 s.d. D-2075 | TERKONFIRMASI (ditutup) |
+| D-2073 | Koreksi rentang halaman Hamka 2:233: 559–564 (bukan 559–562) — running head 563 + daftar isi ("Iddah Berkabung … 564") | TERKONFIRMASI (diperbaiki) |
+| D-2074 | Koreksi ekor Hamka 2:236: ekor D-1438 ("…beri-memberi, sama-sama meninggalkan kesan yang baik…") adalah awal uraian 2:237, bukan 2:236; ekor 236 yang benar paragraf *mutʿah* ("Uang obat hati itu dinamai mut'ah…") | TERKONFIRMASI (diperbaiki) |
+| D-2075 | Hitungan karakter D-1438 vs segmen pulih: 233: 19.012 klaim vs 19.062 mentah (+50); 234: 11.267 vs 11.171 (−96); 235: 6.379 vs 6.364 (−15); 236: 6.827 vs 6.819 (−8); metode hitung D-1438 tidak tercatat — selisih <1% dicatat apa adanya, tidak direkonsiliasi | DRAF (catatan) |
+| D-2076 | Al-Mishbah 2:232–236 sistematis TERISI — ringkasan ditulis dari `mishbah1.pdf` hlm. PDF 523–538 (folio 500–515); D-1439 DITUTUP dengan koreksi D-2077 s.d. D-2079 | TERKONFIRMASI (ditutup) |
+| D-2077 | Koreksi nomor halaman PDF Al-Mishbah: dossier "PDF 514–516/517–519/520–522/523–525/526–528/529" salah 9 halaman; yang benar PDF 523–525 (232), 526–528 (233), 529–531 (234), 532–534 (235), 535–537 (236), 538 (237 mulai); folio 500–515 TERKONFIRMASI dari nomor folio tercetak (500, 503, 505, 510, 514 terbaca langsung; sisanya urutan + running head) | TERKONFIRMASI (diperbaiki) |
+| D-2078 | Catatan kaki (1) ASI pada dossier §5.2 TIDAK ditemukan dalam `mishbah1.pdf`/`mishbah1.txt` (0 hit) — sumbernya catatan kaki terjemahan Shihab di surahquran, bukan isi Tafsir Al-Mishbah; atribusi diperbaiki, isi tetap DRAF (tidak dihapus) | DRAF (atribusi diperbaiki) |
+| D-2079 | Lokus al-Biqāʿī tentang penempatan 2:233: dalam kitab terletak dalam uraian AYAT 234 (folio 506), bukan dalam uraian 233; isi tetap | TERKONFIRMASI (diperbaiki) |
+| D-2080 | Bayna.co DICEK 2026-12-01 (D-1450 DITUTUP): status 200; kata 33/64/25/47/25 = QAC 5/5; waqf = Tanzil 5/5; teks Arab Bayna berbeda encoding (imla'i) bukan leksikal; Bayna sepakat Tanzil atas D-1417 (hapus 2 waqf 233) dan D-1418 (tambah 1 waqf 236:20) — Bimas menyendiri; D-1417/D-1418/D-1419 tetap DRAF (penentu: cek cetakan) | TERKONFIRMASI (ditutup) |
+| D-2081 | Perbandingan sistematis ringkas vs Mishbah per ayat kini DILAKUKAN dari materi lengkap: tidak ada jejak turunan Mishbah pada 232–236; D-1440 DIPERBARUI (F-334 tetap TERKONFIRMASI) | TERKONFIRMASI |
+| D-2082 | Keseimbangan tafsir rentang ini kini SEIMBANG isi (Hamka 5/5, Mishbah 5/5 sistematis, tahlili 5/5, ringkas 5/5); D-1445 DIPERBARUI — putusnya rantai 30 rentang seimbang tetap dicatat sebagai kejadian sesi lalu, bukan keadaan kini | TERKONFIRMASI (diperbaiki) |
+| D-2083 | Prototipe Bagian 47: berkas `files/prototipe-korpus-al-baqarah/prototipe-korpus-al-baqarah.html` yang diperiksa tim hanya sampai Bagian 24 (QS 2:116–120); Bagian 47 (2:232–236) TIDAK ditemukan di berkas itu — **DIJAWAB koordinator: Bagian 47 ADA pada artefak web live `prototipe-korpus-al-baqarah` (terverifikasi pada edit prototipe 2026-12-01: blok Part 47 byte-identik dengan cadangan pra-edit); berkas .html yang diperiksa tim adalah ekspor lama, bukan artefak live** | DIJAWAB koordinator |
+| D-2084 | Artefak OCR djvu Hamka (baris sampah hlm. 563–564 — kutipan syair Ali; hlm. 567–568 — blok terjemahan 235–237; "5 71" = 571) dicatat; tidak memengaruhi isi ringkasan | CATATAN |
+| D-2085 | Hamka 2:233 mengutip QS 46:15 dengan benar ("surat 46 (al-Ahgaf), ayat 15") — saksi silang bahwa kesalahan sitasi Wajiz D-1441 khas Wajiz, bukan umum | TERKONFIRMASI |
 ## §8 — Berkas kerja
 
 - `dossier-teks-terjemahan-qs-2-232-236.md` — tim teks & terjemahan
@@ -1977,6 +2483,18 @@ tetap Tanzil Uthmani v1.1.
 - Catatan: berkas kerja Hamka (`hamka01.txt`) dan Al-Mishbah
   (`mishbah1.pdf`) di `/tmp` hilang pada pertengahan sesi (tmpfs
   terhapus); berkas tim di `hidden_files/` tidak terdampak (D-1452).
+- Berkas itu kini tersedia kembali di `hidden_files/` (hamka01.txt,
+  mishbah1.pdf) dan perbaikan ini memakai berkas tersebut.
+- Berkas kerja perbaikan 2026-12-01: `perbaikan-232-236-mishbah.md`
+  (ringkasan sistematis Al-Mishbah 5/5 + perbandingan ringkas–Mishbah),
+  `perbaikan-232-236-hamka.md` (verifikasi Hamka vs hamka01.txt +
+  ringkasan 2:233–236), `perbaikan-232-236-bayna.md` (cek Bayna.co,
+  D-1450), `perbaikan-232-236-draf-revisi.md` (draf revisi ini),
+  `perbaikan-232-236-prototipe-47.md` (draf konten prototipe).
+- `mishbah-2-232-236-pdf523-538.txt` — ekstraksi `mishbah1.pdf` hlm. PDF
+  523–538 (sumber Mishbah perbaikan).
+- `bayna-2-232-236.html`, `bayna-2-232-236-chapter.html`,
+  `bayna-2-232-236-words.json` — salinan + ekstraksi Bayna.co.
 
 ## §9 — Putusan koordinator
 
@@ -2025,6 +2543,17 @@ dari berkas Tanzil dan dari berkas-berkas dossier 2:1–231:
 - **Semua rujukan D- dalam badan dossier ini terverifikasi ada di tabel
   §7.** Semua rujukan D-P tim terpetakan ke nomor D- final di §7.
 
+**Rekonsiliasi perbaikan 2026-12-01 (D-2072 s.d. D-2085):**
+
+- **Hamka 2:233–236 TERISI; Al-Mishbah sistematis TERISI** (D-2072, D-2076).
+- **Bayna.co dicek: kata 5/5 = QAC; waqf 5/5 = Tanzil** (D-2080).
+- **Perbandingan ringkas vs Mishbah sistematis dilakukan: tidak ada jejak
+  turunan Mishbah** (D-2081).
+- **Koreksi: halaman Hamka 233 (559–564), ekor Hamka 236, nomor PDF Mishbah
+  (offset 23, bukan 14), lokus al-Biqāʿī (folio 506, uraian 234), atribusi
+  catatan kaki ASI (surahquran, bukan kitab)** (D-2073, D-2074, D-2077,
+  D-2078, D-2079).
+
 ### §9.2 — Putusan koordinator atas butir terbuka dari tim
 
 1. **Koreksi hitungan kumulatif DITERIMA (D-1447).** Selisih +5
@@ -2072,6 +2601,31 @@ dari berkas Tanzil dan dari berkas-berkas dossier 2:1–231:
     `bimas.html`, `aqc.json`); §8.4 per kata direkonstruksi dari fetch
     langsung Bimas — bila `bimas.html` diunduh ulang, cek ulang satu
     putaran.
+14. **Hamka 2:233–236 dan Al-Mishbah sistematis DITERIMA SEBAGAI TERISI
+    (D-2072, D-2076)** — dengan koreksi D-2073/D-2074/D-2077/D-2078/D-2079.
+    Hamka terverifikasi verbatim sebagai substring `hamka01.txt` (karakter
+    1.562.992–1.606.408, 0 perbedaan — hitung ulang koordinator); folio
+    Mishbah 500–515 terverifikasi dari nomor folio tercetak + running head
+    "Kelompok XIX ayat 23X" yang berurutan pada `mishbah1.txt`.
+15. **Bayna.co DITERIMA SEBAGAI DICEK (D-2080)** — D-1450 ditutup (status
+    200; kata 33/64/25/47/25 = QAC 5/5; waqf = Tanzil 5/5).
+16. **Keseimbangan DITERIMA SEBAGAI SEIMBANG (D-2082)** — D-1445 diperbarui;
+    putusnya rantai 30 tetap dicatat sebagai kejadian sesi lalu, bukan
+    keadaan kini.
+17. **Pola ringkas = Wajiz DITERIMA dengan perbandingan sistematis (D-2081).**
+    Dari materi Mishbah yang lengkap tidak ada jejak turunan Mishbah pada
+    232–236; F-334 justru diperkuat (Hamka 2:233 mengutip QS 46:15 dengan
+    benar, D-2085 — kesalahan sitasi khas Wajiz).
+18. **Adjudikasi koordinator atas draf tim perbaikan.** (a) D-2083 DIJAWAB:
+    Bagian 47 ADA pada artefak web live `prototipe-korpus-al-baqarah`
+    (terverifikasi pada edit prototipe 2026-12-01); berkas .html yang
+    diperiksa tim adalah ekspor lama (hanya sampai Bagian 24), bukan
+    artefak live. (b) Placeholder "[TEKS LAMA DIPERTAHANKAN APA ADANYA]"
+    pada draf diisi teks Shihab lama verbatim agar isi tidak hilang dari
+    dossier; baris penunjuk diubah titik menjadi titik-dua. (c) Butir
+    2:236 §5.7 yang lama DIGANTI (bukan ditambah) dengan butir baru draf —
+    butir baru mencakup seluruh isi butir lama ditambah Hamka dan Shihab;
+    kelima butir baru lainnya ditambahkan di akhir §5.7 sesuai draf.
 
 ### §9.3 — Butir lintas-dossier
 
@@ -2093,6 +2647,13 @@ dari berkas Tanzil dan dari berkas-berkas dossier 2:1–231:
 - Halaman 39 dibuka 2:238; rubʿ 16 dibuka 2:243; rukuk 33 dibuka
   2:243 — D-1451.
 - Token U+06D5 Bimas ditemukan (6 ayat Surah 2) — D-1420.
+
+**Ditutup/diperbarui perbaikan 2026-12-01:**
+- D-1438 DITUTUP (Hamka 2:233–236 terisi, D-2072); D-1439 DITUTUP (Mishbah sistematis terisi, D-2076).
+- D-1450 DITUTUP (Bayna.co dicek, D-2080).
+- D-1440 DIPERBARUI (perbandingan ringkas vs Mishbah sistematis dilakukan, D-2081).
+- D-1445 DIPERBARUI (keseimbangan kini SEIMBANG, D-2082).
+- D-2083 DIJAWAB koordinator (Bagian 47 ada pada artefak web live).
 
 **Tetap terbuka (menunggu manusia):**
 - D-48 — revisi ẓarf 2:61–65 tetap KONFLIK.
@@ -2130,9 +2691,8 @@ dari berkas Tanzil dan dari berkas-berkas dossier 2:1–231:
 - D-1387/D-1409 — q-r-ʾ (DIPUTUSKAN pengguna 2026-12-01: diterima TERVALIDASI).
 - D-1394/D-1410 — duplikasi kutipan Hamka 2:230 dalam djvu (perlu cek
   cetakan/pindaian).
-- D-1438/D-1439 — Hamka 2:233–236 dan Al-Mishbah sistematis TERBLOKIR
-  (butuh unduh ulang `hamka01.txt` / `mishbah1.pdf`).
-- D-1450 — Bayna.co BELUM dicek untuk rentang ini.
+- D-2075 — hitungan karakter D-1438 (selisih <1%, metode tidak tercatat).
+- D-2078 — atribusi catatan kaki ASI (isi tetap DRAF sebagai terjemahan Shihab via surahquran).
 
 ### §9.4 — Catatan untuk dossier berikutnya (QS 2:237–241)
 
@@ -2162,3 +2722,4 @@ dari berkas Tanzil dan dari berkas-berkas dossier 2:1–231:
 - **q-r-ʾ (D-1387) DIPUTUSKAN pengguna 2026-12-01**; duplikasi Hamka 2:230 (D-1394) menunggu manusia; Hamka 2:233–236 dan Al-Mishbah sistematis
   TERBLOKIR — butuh unduh ulang berkas oleh agen ber-browser
   langsung (D-1438, D-1439).**
+- **Koreksi perbaikan 2026-12-01 (atas §9.4 ini):** butir terakhir di atas sudah tidak berlaku — Hamka 2:233–236 dan Al-Mishbah sistematis kini TERISI (D-2072, D-2076); AYAT 237 mulai folio 515 = **PDF 538** (bukan PDF 529 — koreksi nomor PDF D-2077); penomoran D- rantai kini berakhir D-2085 (bukan D-1454).
