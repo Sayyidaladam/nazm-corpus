@@ -281,6 +281,129 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
     50→51→52). Label "Farahi–Islahi" untuk QS 51 TETAP DILARANG
     (Islahi tidak mengikuti tujuh bagian Farahi — dossier
     islahi-qs51.md). Entri didelegasikan 2026-12-01.
+31. **Perbaiki badge lapisan + varian Abdel Haleem 2020 QS 19
+    (diputuskan pengguna 2026-12-01): TERAPKAN** — (a) `layBadge`
+    diperbaiki 6 → 7 lapisan ("5 TERVALIDASI · 2 DRAF": rantai
+    al-Gharnathi + pasangan 19↔42); (b) model varian DRAF baru
+    `maryamAbdelHaleem` (Abdel Haleem 2020, JQS 22.2, 60–85, naskah
+    SOAS): 16 seksi dalam 2 bagian, BUKAN cincin, TIDAK ADA pusat,
+    pivotIndex −1; hero 110 → 111. Dossier QS 19 lama §4.2/§7.3
+    diperbarui (Abdel Haleem kini sudah dibaca). Entri didelegasikan
+    2026-12-01.
+32. **QS 19: tambah sub-model cincin Yahya HO + catat inventaris mikro
+    HO sebagai DRAF (DISETUJUI pengguna 2026-12-01 14:13 PST; cross-check Gemini 2026-12-01 13/15 COCOK — butir 8 TIDAK COCOK atas klaim keunikan rima ay. 1, butir 15a TIDAK DAPAT DIPERIKSA, butir 11 TERKONFIRMASI 16× (cross-check Agent37 tidak dapat dijalankan — jam gratis habis s.d. 7 Des 2026, digantikan Gemini); diterapkan ke prototipe 2026-12-01 14:45 PST, terverifikasi — hero 112, RING_MODELS 112, hash ar 5/5; dossier `qs19-heavenly-order-parts-2-9.md` §10):** (a) sub-model
+    DRAF baru `maryamYahyaHO` — cincin Yahya 12–15, A6 (12) / A6′ (15),
+    A7 (13a) / A7′ (14), **pusat A8 = *taqiyyā* (13b)**; diagram HO
+    Part 1 kini terbaca visual (arsip
+    `hidden_files/ho19-diagrams/part1-ring-yahya-12-15.png`); tampil
+    berdampingan dengan sub-model cincin Zakaria yang sudah ada (pusat
+    *raḍiyyā* ay. 6), tanpa digabung; atribusi "Heavenly Order,
+    Substack Part 1 (2023-05-12)"; skema tetap DRAF (sumber populer,
+    §9 K4). (b) Inventaris mikro HO QS 19 (5 struktur Level 1, 10
+    struktur Level 2, 3 struktur Level 3, termasuk paralel 16–34a,
+    paralel 34b–40, cincin [B] 41–50, cincin [C] 51–58 pusat Adam,
+    cincin [B′] 59–65 pusat surga, cincin [A′] 66–98 dengan
+    cincin-dalam A18/A19/A18′) dicatat sebagai **detail DRAF
+    terverifikasi di bawah varian HO yang sudah ada** — bukan sebagai
+    model-model terpisah; pemetaan intra-ayat (34a/34b, 48a/48b,
+    49a/49b, 60a/60b, 63a/63b) ditampilkan dengan label klausa HO apa
+    adanya, jangan dibulatkan. (c) Label varian HO diperkaya menjadi
+    "Heavenly Order (sintesis atas Gökkir 2006; Khan 2019; Alhassen
+    2016)" — tanpa mengubah status DRAF. (d) Catatan ay. 1: huruf
+    pembuka *kāf-hā-yā-ʿayn-ṣād* di luar cincin makro HO; penjelasan
+    HO (Part 11, motif Secrets: rahasia Allah, satu-satunya ayat tanpa
+    rima *iyyā*) dicatat sebagai catatan DRAF di varian HO. [Koreksi pencatatan 2026-12-01 (keputusan pengguna 14:32 PST, "Catat motif rahasia + koreksi rima"): motif rahasia dicatat DENGAN koreksi — ay. 1 BUKAN satu-satunya ayat tanpa rima *iyyā*; ay. 34–40 juga tidak berima *iyyā* (terverifikasi dari Tanzil; cross-check Gemini butir 8 TIDAK COCOK atas klaim keunikan lama).] (e) Tidak
+    ada kenaikan status apa pun; Zahniser 2021 tetap kosong (ILL
+    butir 6). Rekomendasi tim: terima apa adanya — cincin Yahya
+    tertahan dulu semata-mata karena diagram gagal dibaca (hambatan
+    teknis, bukan hambatan bukti); pasangan ayat terverifikasi visual +
+    jangkar Tanzil. Cross-check via sesi Agent37 yang sudah login
+    diminta sebelum diterapkan.
+33. **Lapisan 2 naik dari "isi DRAF" menjadi "isi TERVALIDASI
+    (atribusi) dengan pengecualian tercatat" (DISETUJUI pengguna 2026-12-01 14:13 PST; cross-check Gemini 2026-12-01 40/40 COCOK (klaim +2 penomoran model TIDAK diverifikasi — dicatat di dossier §12, jangkar ★ tidak diubah); diterapkan ke prototipe 2026-12-01 14:48 PST, terverifikasi — 12 string, node --check lolos, hero tetap 112; `ekstraksi-tanasuq-isi-tautan.md` §9):** Isi tautan *Tanasuq
+    al-Durar* (Suyuti) untuk 112/113 pasangan surah terverifikasi dari
+    teks primer ed. Dar al-Fadilah 2002 (tahqiq 'Ata–Ibrahim) —
+    reproduksi majles.alukah.net (dibaca penuh, baris 0–2282) dicek
+    silang ke usul.ai per halaman cetak; 145 fragmen ayat yang dikutip
+    Suyuti terkonfirmasi pada ayat yang dirujuk (Tanzil v1.1).
+    **Pengecualian tercatat:** (a) tautan 49→50 (Hujurat→Qaf) TIDAK
+    ADA isi — tidak ada entri Qaf di edisi ini (terverifikasi 3 jalur);
+    (b) tautan 78→79 (Naba'→Nazi'at) hanya naql Ibn 'Abbas dari
+    naskah "ظ", tanpa "أقول" Suyuti; istinbat muhaqqiq hlm. 150 BUKAN
+    Suyuti; (c) tautan 40→41 s.d. 45→46 (Hawamim) hanya tingkat
+    kelompok dalam entri Ghafir; (d) tautan 102→103 dan 103→104 hanya
+    disebut sepintas dalam entri Takathur, tanpa entri sendiri; (e)
+    tautan 83→84 tanpa isi terpisah; (f) halaman cetak per entri: yang
+    bertanda ★ sudah dipin persis, sisanya interval antar-jangkar
+    (±1–2 hlm) dan perlu dipin bila lab menghendaki sitasi halaman
+    persis; (g) 4 anomali nomor ayat tercatat di dossier §7 (2:229,
+    3:3, 11:1, 83:1 — "المطففين: 11" adalah kesalahan cetakan
+    sendiri). [Koreksi pencatatan 2026-12-01: "3" dikoreksi menjadi "4" — dossier §7 mencatat 4 anomali bernomor (A1–A4) + 1 ambig (A5).] "TERVALIDASI" di sini berarti atribusi terverifikasi
+    dari primer yang dibaca langsung, bukan kebenaran skema.
+    Cross-check via sesi Agent37 yang sudah login diminta sebelum
+    diterapkan.
+34. **Pair-list Islahi naik ke TERVALIDASI (atribusi edisi Inggris)
+    (DISETUJUI pengguna 2026-12-01 14:13 PST; cross-check Gemini 2026-12-01 25/25 COCOK, nihil TIDAK COCOK, tanpa pasangan eksplisit tambahan; diterapkan ke prototipe 2026-12-01 14:49 PST, terverifikasi — 16 string bersama butir 35, node --check lolos, hero tetap 112; dossier
+    `ekstraksi-islahi-pair-list.md` §9):** Daftar pasangan surah
+    menurut Islahi naik dari DRAF ke **TERVALIDASI sebagai atribusi
+    edisi Inggris** *Tadabbur-i Qur'an* (terj. Saleem; Kayani untuk
+    Vol. 1), berdasarkan pembacaan langsung blok pembuka 113 dari 114
+    surah. **41 pasangan eksplisit:** 2–3, 6–7, 10–11, 12–13, 16–17,
+    18–19, 20–21, 22–23, 25–26, 27–28, 29–30, 31–32, 34–35, 36–37,
+    38–39, 42–43, 44–45, 50–51, 52–53, 56–57, 61–62, 67–68, 69–70,
+    71–72, 73–74, 75–76, 77–78, 79–80, 81–82, 85–86, 87–88, 89–90,
+    91–92, 93–94, 95–96, 97–98, 101–102, 103–104, 105–106, 107–108,
+    113–114. **7 relasi suplemen eksplisit:** QS 4→3, 24→23,
+    33→Kelompok IV, 49→48, 63→62, 65+66→64 (bersama), 83→82. QS 1
+    (al-Fatihah) tetap pengecualian (bukan pasangan). "TERVALIDASI" di
+    sini berarti **atribusi terverifikasi dari edisi Inggris yang
+    dibaca langsung**, bukan kebenaran teori pasangan. **Catatan yang
+    ikut tercatat:** (a) korespondensi istilah Urdu Islahi dengan kata
+    "pair"/"counterpart"/"supplement" penerjemah tetap **DRAF** sampai
+    naskah Urdu dibaca; (b) pasangan 29–30 bersaksi **satu sisi** (QS
+    29 absen dari set 9 volume ini); (c) pasangan 61–62: kata
+    "counterpart" hanya dari sisi QS 61; (d) penerjemah Vol. 2, 3, 6
+    belum terverifikasi dari halaman judul (diduga Saleem — DRAF);
+    Vol. 1 adalah Kayani, bukan Saleem. **Larangan yang tetap
+    berlaku:** label "Farahi–Islahi" untuk QS 51 tetap DILARANG;
+    Islahi 7 kelompok, Farahi 9 kelompok — jangan disamakan.
+    Cross-check via sesi Agent37 yang sudah login diminta sebelum
+    diterapkan.
+35. **Koreksi terhadap daftar pasangan Mir + status LINK yang tetap
+    DRAF (DISETUJUI pengguna 2026-12-01 14:13 PST; cross-check Gemini 2026-12-01 25/25 COCOK (sama dengan butir 34); diterapkan ke prototipe 2026-12-01 14:49 PST, terverifikasi — bersama butir 34, 16 string; dossier
+    `ekstraksi-islahi-pair-list.md` §9):** (1) **109–110 bukan pasangan
+    eksplisit** — kedua sisi hanya LINK; pasangan ini tetap **DRAF**;
+    (2) **4–5 DITOLAK sebagai pasangan** — QS 4 adalah suplemen QS 3,
+    QS 5 tanpa relasi; (3) **65–66 DIREKLASIFIKASI** — bukan pasangan
+    satu sama lain, melainkan suplemen bersama QS 64; (4) **56–57
+    adalah pasangan eksplisit** ("counterpart", Vol. 8, hlm. 167) —
+    Mir menempatkan keduanya "tak terjelaskan"; (5) **QS 63 suplemen QS
+    62** dan **QS 83 suplemen QS 82** — keduanya eksplisit di primer;
+    (6) delapan pasangan "tersirat" Mir yang tersisa dicatat sebagai
+    **LINK, tetap DRAF sebagai pasangan**: 8–9 (LINK KUAT), 14–15,
+    40–41, 58–59, 99–100, 111–112 (lemah, lewat kutipan Farahi); (7)
+    kedua belas surah "tak terjelaskan" Mir (46, 47, 48, 54, 55, 56,
+    57, 60, 63, 64, 83, 84) semuanya memiliki relasi primer — tidak
+    ada yang kosong. Neraca: daftar eksplisit primer = daftar Mir −
+    {109–110} + {56–57} (tetap 41 pasangan).
+36. **Koreksi terjemahan ID/EN Minggu 5 (QS 99–105) (DISETUJUI pengguna 2026-12-01 14:13 PST; diterapkan ke prototipe 2026-12-01 14:22 PST, terverifikasi — 37 edit trans: ID 33, EN 4, AR 0; node --check lolos; hero tetap 111; dossier
+    `cek-terjemahan-minggu5.md` §5):** Terjemahan ID Minggu 5 hanya
+    **3 dari 17 string cocok** dengan Kemenag 2019 cetak (lampiran QS
+    99: 0 dari 5) — teks ID dossier adalah campuran Redaksi A 2002 dan
+    Quran.com resource 33 saat ini, bukan salinan setia satu edisi
+    mana pun; seluruh segmen ID harus diganti dengan teks §5.1 (QS 99,
+    100, 102, 103, 104, 105), bukan ditambal per kata. Terjemahan EN
+    **15 dari 17 cocok** dengan Saheeh (Quran.com API resource 20);
+    3 koreksi EN terbukti di §5.2 (QS 104 A′ dua kesalahan, QS 105 A′
+    "hard clay", QS 99 x "has inspired [i.e., commanded]"). Saksi ID:
+    buku cetak 2019 via archive.org (teks OCR lengkap; keaslian
+    ditriangulasi lewat penanda 2019 QS 2) dikoroborasi situs resmi
+    Kemenag dan equran.id. **3 butir mikro belum dapat diputuskan**
+    (§8: 100:8 "pada" vs "kepada harta"; 105:5 "(Allah)"; 100:11
+    "Mahateliti" vs "Maha Teliti") — butuh cek visual halaman cetak
+    fisik; §5.1 memakai bacaan mayoritas digital dengan tanda ⚠.
+    Usulan: terapkan koreksi §5.1 + §5.2 ke prototipe; tidak ada
+    kenaikan status dari cek ini.
 
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"

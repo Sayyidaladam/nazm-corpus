@@ -456,7 +456,7 @@ Text* (1996), hlm. 146–147 — direproduksi Toorawa hlm. 29–30 (JQS).
 | Blachère, *Le Coran* II | Tiga bagian: 1–63, 64–74, 75–98 | DRAF (via C&Z 2024; dipakai C&Z 2024 sebagai keputusan buku) |
 | Mortensen, *CdH* II | Tiga unit: 1–63, 64–65, 66–98; 64–65 ayat pusat penghubung | DRAF (via C&Z 2024) |
 | Alan Jones (terjemahan) | 2–33, 33–40, 41–74, 75–98 | DRAF (via Toorawa fn 50) |
-| Abdel Haleem 2020, JQS 22.2: 60–85, "Sūrat Maryam (Q. 19): Comforting Muḥammad" | Dua bagian 1–65 / 66–98 (16 seksi pendek, dua level tekstual) | **DRAF — artikelnya BELUM dibaca** (hanya metadata + ringkasan di C&Z 2024, "General Outline"); DOI 10.3366/jqs.2020.0425; EUP berbayar |
+| Abdel Haleem 2020, JQS 22.2: 60–85, "Sūrat Maryam (Q. 19): Comforting Muḥammad" | Dua bagian 1–65 / 66–98 (16 seksi pendek, dua level tekstual) | **SUDAH DIBACA PENUH 2026-12-01** — naskah diterima (accepted manuscript) dari Repositori SOAS dibaca penuh (1.736 baris ekstraksi); atribusi **TERVALIDASI**, skema tetap **DRAF**; lihat dossier `abdel-haleem-2020-qs19.md`. Catatan lama "BELUM dibaca" di baris ini kedaluwarsa. DOI 10.3366/jqs.2020.0425; VoR EUP berbayar belum dibaca |
 | Alhassen 2016, JQS 18.1: 92–116, "A Structural Analysis of Sūrat Maryam, Verses 1–58" | Analisis struktural 19:1–58 | **DRAF — artikelnya BELUM dibaca** (hanya abstrak via Grafiati); DOI 10.3366/jqs.2016.0223; EUP berbayar |
 
 ### 4.3 al-Biqa'i atas QS 19 — BELUM DIBACA
@@ -659,11 +659,16 @@ dossier ini dan masih terbuka penuh.
 
 ### 7.3 Artikel jurnal QS 19 yang belum dibaca
 
-- **Abdel Haleem 2020**, "Sūrat Maryam (Q. 19): Comforting Muḥammad", *JQS*
-  22.2: 60–85, DOI 10.3366/jqs.2020.0425 (EUP berbayar; hanya metadata +
-  ringkasan di C&Z 2024 yang terbaca). Artikel ini penting: ia mengajukan
-  pembagian 1–65/66–98 yang sama dengan Neuwirth, dari 16 seksi pendek —
-  saksi independen potensial atas jeda 65|66.
+- **Abdel Haleem 2020** — ~~BELUM dibaca~~ **SUDAH DIBACA PENUH 2026-12-01**,
+  "Sūrat Maryam (Q. 19): Comforting Muḥammad", *JQS* 22.2: 60–85, DOI
+  10.3366/jqs.2020.0425. Yang dibaca adalah naskah diterima (accepted
+  manuscript) dari Repositori SOAS — bukan VoR EUP berbayar. Dossier lengkap:
+  `abdel-haleem-2020-qs19.md` (16 seksi / 2 bagian, tesis penghiburan, *radd*,
+  bingkai *dhikr* ↔ *rikz*); atribusi TERVALIDASI, skema tetap DRAF. Butir ini
+  kedaluwarsa sebagai "belum dibaca" dan dipertahankan di sini sebagai catatan
+  perubahan status. Artikel ini penting: ia mengajukan pembagian 1–65/66–98
+  yang sama dengan Neuwirth, dari 16 seksi pendek — saksi independen atas
+  jeda 65|66 (bukan lagi "potensial").
 - **Leyla Ozgur Alhassen, 2016**, "A Structural Analysis of Sūrat Maryam, Verses 1–58",
   *JQS* 18.1: 92–116, DOI 10.3366/jqs.2016.0223 (EUP berbayar; hanya abstrak
   via Grafiati yang terbaca). Nama pengarang terverifikasi 2026-12-01:
