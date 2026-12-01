@@ -204,6 +204,23 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
     dari dua jalur independen yang dibaca langsung (via Farrin dan via
     Suyuti). Dovetail 114↔1 tetap DRAF; model QS 113 dan QS 114 sendiri
     tidak berubah statusnya.
+21. **QS 77 al-Mursalat (diputuskan pengguna 2026-12-01):** kedua skema
+    cincin masuk sebagai varian DRAF bersaing, AyahGuide sebagai varian
+    utama (pivot D 25–28, batas tepat pada refrain); tesis UIN Sunan
+    Kalijaga 2025 sebagai varian (pivot D 29–40; skema timpang, melintasi
+    refrain; BAB IV belum terbaca); Heavenly Order paralel tanpa pivot
+    sebagai pembanding ketiga. Farrin sendiri tidak punya skema cincin
+    QS 77 — tesis UIN hanya menerapkan metodenya. Ketiganya tetap DRAF.
+22. **QS 15 al-Hijr, pusat (diputuskan pengguna 2026-12-01): TETAP
+    DIPERSELISIHKAN** — ketiga kandidat tercatat tanpa dipilih: Section 8
+    formal 43–50; ay. 49–50 ("Titik Pusat" menurut prosa artikel);
+    pusat internal Section 8: 46–48. Model SRA 13 Section tetap DRAF;
+    atribusi TERVALIDASI.
+23. **QS 38 Ṣād (diputuskan pengguna 2026-12-01): TETAP TERVALIDASI
+    (atribusi)** — entri model tripartit Neuwirth (I 1–16 / II 17–64 /
+    III 65–88) dan statusnya dikonfirmasi; bendera "menunggu keputusan
+    pengguna" di dossier §0/§7 terselesaikan. Skema tetap tripartit,
+    bukan cincin; ay. 27–29 tetap DRAF.
 
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"

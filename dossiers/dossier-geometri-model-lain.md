@@ -300,7 +300,14 @@ diikuti QS 3 Ali 'Imran (7 segmen Appendix A + saksi kedua potensial Nevin Reda 
 - Yang diketahui: Carl W. Ernst, *How to Read the Qur'an* (2011), hlm. 163–166 —
   analisis cincin atas seluruh surah; dikutip Farrin (2014) dan Farrin (2015). Isi
   ringkas: larangan berkasih-sayang dengan musuh (1–3) ↔ kemungkinan persahabatan/
-  keadilan (7–9), dengan teladan Ibrahim (4–6) sebagai poros/kunci.
+  keadilan (7–9), dengan teladan Ibrahim (4–6) sebagai bagian dari cincin.
+- **KOREKSI 2026-12-01 (dossier-qs60-mumtahanah.md):** pusat cincin Ernst BUKAN
+  teladan Ibrahim (4–6) — sumber terverifikasi (profil UNC "People of the Book",
+  wawancara langsung dengan Ernst; Farrin 2014 cat. kaki "Ernst, *How to Read
+  the Qur'an* 166") menempatkan pusat di **ayat 7** ("Perhaps it may be possible
+  for God to create affection between you and your enemies"). Rentang segmen
+  A/A′, B/B′ beserta angka eksaknya tetap belum terverifikasi; hlm. 163–166
+  belum dibaca langsung.
 - **Status:** DRAF — rentang segmen Ernst belum terambil (hlm. 163–166 belum dibaca).
   Surah pendek (13 ayat) — kandidat prioritas berikutnya.
 
