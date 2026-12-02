@@ -1,0 +1,21 @@
+# Prompt Crosscheck OpenClaw — QS 4 An-Nisa' 4:171–176
+
+**Dossier:** `dossier-an-nisa-4-171-176.md` (rentang TERAKHIR QS 4, 4:171–176, 6 ayat).
+**Tugas:** periksa 10 klaim di bawah ini secara independen terhadap sumber primer yang tersedia untukmu (Tanzil, QAC Leeds, Quran.com, surahquran, dan berkas-berkas kerja di `~/workspace/goals/qur-an-corpus-lab/hidden_files/`). Untuk setiap klaim jawab: **COCOK / TIDAK COCOK / TIDAK DAPAT DIPERIKSA** + bukti singkat (angka, kutipan, atau nama berkas). Jangan mengubah status TERVALIDASI/DRAF di dossier — crosscheck ini hanya perbandingan, bukan validasi.
+
+## Klaim
+
+1. **NTOK 53/18/26/11/15/50 = 173 token; karakter Arab 468/182/261/104/153/426 = 1.594.** Hitung token dan karakter Arab per ayat dari Tanzil (quran-uthmani-txt2.txt) dan bandingkan dengan §3.1. Periksa juga SHA-256 per ayat: 171 `af67daab690dee4e238be2d2ed2a217276c0664f0c586b2ed38e4ccd3b924b7d`; 172 `f743ea6479553ff6906d286b0197367f4e719507f48ad29092a9ee3ef61c7bec`; 173 `4d3a88daaf532ed489eafa1def6f456bd28196bc61395733cf2259df0dc63a4b`; 174 `e261843c603e2e3e993ec97cf6a42c07f08ec80f2197165f3adca03f10edb67a`; 175 `2139b8c7345280f31b521128328f3831b0201a792b74574fb03f06541ba5334d`; 176 `d171a23a303a1547063f8d7042ea38c8be1b0838628577465a0b29d9e43bde6f`.
+2. **Aritmetika kumulatif: Surah 4 = 3.747 token (3.574 + 173); Juz 6 s.d. 4:176 = 566 (393 + 173); total lab = 13.344 + 29 kata Fatihah (13.171 + 173).** Periksa dengan menjumlah token seluruh `morph-table-4-*.json` (harus 3.747, 176 ayat, tanpa celah) dan dengan aritmetika dari keadaan awal.
+3. **2 akar baru: gh-l-w (171:4 *taghlū*) dan n-k-f (172:2/12, 173:13 *istankafa*); total akar lab 649 → 651 (641 TERVALIDASI, 10 DRAF).** Periksa bahwa kedua akar belum pernah muncul di dossier-dossier sebelumnya (pola eksak `| gh-l-w |` dan `| n-k-f |` di berkas .md hidden_files). Periksa juga bahwa 174:5 *bur'hānun* BUKAN akar baru — akar kuadriliteral b-r-h-n sudah TERVALIDASI sejak 2:111:15.
+4. **Lokus DRAF ada 14: ʾ-l-h ×12 (171:10, 171:19, 171:27, 171:36, 171:37 *ilāhun*, 171:52, 172:7, 173:23, 175:4, 176:3, 176:43, 176:47), n-w-s ×1 (174:2 *l-nāsu*), ṣ-r-ṭ ×1 (175:14 *ṣirāṭan*).** Periksa keempat belas lokus di QAC. Catatan: *nās* DRAF menurut §11 A2; ṣ-r-ṭ akar DRAF Fatihah §10.
+5. **Saksi ẓarf baru: TIDAK ADA; bebas berikutnya tetap 153. 173:22 *dūni* BUKAN saksi (kelas N berkonten).** Periksa bahwa tidak ada lokus LOC di rentang ini, dan bahwa *dūni* 173:22 bertag N di QAC (preseden: 117:4 *dūnihi* N, 119:16 *dūni* N; kontras 116:10 *dūna* LOC).
+6. **Batas mushaf baru: halaman 105 (mulai 171), rukuk 85 (mulai 172), halaman 106 (mulai 176); hizb 11, rubʿ 42, juz 6 tetap. QS 4 berakhir di halaman 106, rukuk 85.** Periksa di QC dan AQC bahwa batas-batas itu sepakat 6/6.
+7. **Mishbah TIDAK ADA; F-334 = 95 tetap dan TIDAK TERUKUR (bukan +0).** Periksa bahwa `mishbah2.txt` berakhir di tengah AYAT 153, dan bahwa hit 'AYAT 171'–'AYAT 176' di `mishbah2.txt` masing-masing 1× dan semuanya wilayah QS 3 (Ali 'Imran, Kelompok VIII).
+8. **D-1472 = 409/410 strong (404 + 5) — PERTAMA KALI GAGAL: 4:172 TIDAK strong.** Periksa terjemahan Shihab dan Muntakhab untuk 4:171–176 di surahquran (Shihab total 3.738 kar / 528 kata; Muntakhab 3.745 kar / 528 kata; Muntakhab +1 kar tiap ayat). Periksa bahwa satu-satunya perbedaan 172 adalah apostrof awal Muntakhab ("'Isâ al-Masîh" vs Shihab "Isâ al-Masîh") + titik penutup.
+9. **Bimas gagal ke-75; lubang 361 ayat (3:16–200 + 4:1–176). Bayna.co mati (404; md5 `38a3450c15d9062f88d5ee36bed27201`).** Periksa bukti gagal Bimas (web-api 403, 34 byte, md5 `733f2b119fcb5a31e3b9656575ebee4a`) dan berkas `bayna-4-171-176.html`.
+10. **Rujukan Tahlili BENAR (terverifikasi vs Tanzil): 5:77, 3:47 (dikutip dari "kadhalika"), 3:59, 9:30, 5:73, 19:93, 45:13 (*jamīʿan minhu* — membedakannya dari 31:20), 82:19, kelompok tahaddi 2:23/10:38/11:13/17:88, 2:257, 57:9 (dikutip penuh). Rujukan Hamka BENAR: al-Baqarah 2:261 (700× lipat: 7 tangkai × 100 biji).** Periksa ayat-ayat itu di Tanzil dan bandingkan dengan kutipan di Tahlili/Hamka.
+
+## Format jawaban
+
+Untuk setiap klaim: nomor, status (COCOK / TIDAK COCOK / TIDAK DAPAT DIPERIKSA), bukti 1–3 baris. Akhiri dengan ringkasan: berapa COCOK, berapa TIDAK COCOK, berapa TIDAK DAPAT DIPERIKSA, dan klaim mana (bila ada) yang menurutmu perlu diperbaiki di dossier.
