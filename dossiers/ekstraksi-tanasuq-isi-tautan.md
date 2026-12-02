@@ -182,16 +182,16 @@ Furqan 25:35–38 ijmal qisas (Musa+Harun, Nuh, 'Ad, Thamud, Ashab al-Rass, quru
 Tatimmah: sisa qurun — Sulayman/Dawud ditambah, kisah Lut lebih detail; urutan nuzul (Ibn 'Abbas, Jabir): Shu'ara'→Tas→Qasas; 27:7 "إني آنست نارا" = tafsil 26:21.
 
 ### 27→28 — al-Naml → al-Qasas
-**Penutur:** Suyuti • **hlm. ~114–115** • **majles L1212–1228**
+**Penutur:** Suyuti • **hlm. ★117** • **majles L1212–1228**
 Shu'ara' 26:18–19 (ucapan Fir'aun) + 26:21 (lari Musa), Naml 27:7 (sesudah lari) → Qasas memerinci keduanya berurutan ('uluw/dhabh Fir'aun, pengasuhan Musa, pembunuhan Qibti, lari ke Madyan, Shu'ayb, api di Tur, munajah).
 > "فكانت السورة شارحة لما أجمل في السورتين معًا على الترتيب" — menjelaskan Tas sebelum Qasas dan sesudah Shu'ara'.
 
 ### 28→29 — al-Qasas → al-'Ankabut
-**Penutur:** Suyuti • **hlm. ~115–116** • **majles L1240–1249**
+**Penutur:** Suyuti • **hlm. ★118** • **majles L1240–1249**
 Qasas dibuka 28:4 (Fir'aun menindas) → 'Ankabut dibuka fitnah/penyiksaan mukminin (29:2–3) sebagai tasliyah + dorongan sabar; 29:3 "ولقد فتنا..."; Qasas ditutup isyarat hijrah Nabi (28:85) → 'Ankabut ditutup isyarat hijrah mukminin (29:56).
 
 ### 29→30 — al-'Ankabut → al-Rum
-**Penutur:** Suyuti • **hlm. ~116–117** • **majles L1261–1269**
+**Penutur:** Suyuti • **hlm. ★119** • **majles L1261–1269**
 'Ankabut ditutup 29:69 "والذين جاهدوا فينا..." → Rum dibuka janji kemenangan Ahl al-Kitab + kegembiraan mukminin; keduanya dibuka Alif Lam Mim TANPA sebutan Kitab — pengecualian kaidah (hanya keduanya + Qalam), dijelaskan di *Asrar al-Tanzil*.
 
 ### 30→31 — al-Rum → Luqman
@@ -199,17 +199,17 @@ Qasas dibuka 28:4 (Fir'aun menindas) → 'Ankabut dibuka fitnah/penyiksaan mukmi
 Sama-sama Alif Lam Mim; 31:3–4 (hudan/rahmatan lil-muhsinin, muqinin bil-akhirah) terkait Rum 30:56; keduanya berisi ayat + bad' al-khalq; Rum 30:15 "في روضة يحبرون" (tafsir: sama') ↔ Luqman 31:6 "لهو الحديث" (tafsir: ghina').
 
 ### 31→32 — Luqman → al-Sajdah
-**Penutur:** Suyuti • **hlm. ~117–118** (interval antar-jangkar; perlu pin) • **majles L1303–1319**
+**Penutur:** Suyuti • **hlm. ★121** • **majles L1303–1319**
 Sajdah menjelaskan 5 mafatih al-ghayb di akhir Luqman (31:34): 32:5 'uruj→'ilm al-sa'ah; 32:6 'alim al-ghayb; 32:27 saq al-ma'→yunazzil al-ghayth; 32:7 khalq→ya'lamu ma fil-arham; 32:5/13→ma tadri nafsun madha taksibu ghadan; 32:10–11 mawt→ma tadri nafsun bi-ayyi ardin tamut.
-*Catatan interval halaman:* entri Sajdah–Fatir berada di antara jangkar hlm. 110 (Nur) dan hlm. 120 (Luqman); interval di sini dan pada 32→33 s.d. 35→36 adalah estimasi dan perlu dipin via usul.ai /N.
+*Catatan interval halaman (diperbarui 2026-12-01, B-4): entri 31→32 (★121) dan 32→33 (★122) kini sudah dipin via usul.ai; interval pada 34→35 s.d. 35→36 masih estimasi dan perlu dipin via usul.ai /N. Perhatian: interval lama 34→35 (~119–120) kini mustahil — 33→34 sudah dipin ★122, jadi 34→35 harus ≥122; pin 34→35/35→36 menjadi prioritas berikutnya (jangan ditebak).*
 
 ### 32→33 — al-Sajdah → al-Ahzab
-**Penutur:** Suyuti • **hlm. ~118–119** • **majles L1331–1336**
+**Penutur:** Suyuti • **hlm. ★122** • **majles L1331–1336**
 Tashabuh matla'/maqta': Sajdah ditutup perintah berpaling dari kafirin + menunggu (32:30) → Ahzab dibuka taqwa + jangan taati kafirin/munafiqin (33:1–2).
 > "حتى كأنهما سورة واحدة"
 
 ### 33→34 — al-Ahzab → Saba'
-**Penutur:** Suyuti • **hlm. ~119** • **majles L1348–1355**
+**Penutur:** Suyuti • **hlm. ★122** • **majles L1348–1355**
 Ahzab ditutup 33:73 ("...وكان الله غفورا رحيما") → Saba' dibuka mulk-Nya (layak bagi hukum itu); 33:73 "غفور رحيم" ↔ Saba' 34:2 "وهو الرحيم الغفور".
 
 ### 34→35 — Saba' → Fatir

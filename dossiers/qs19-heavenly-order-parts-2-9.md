@@ -100,11 +100,11 @@ Ronde ini:
   hanyalah repost HO lain, mis. al-Māʿūn/al-Kawthar). Cermin tidak
   diperlukan karena Substack langsung terbaca penuh.
 
-### 1.2 Seri yang dibaca (11 bagian, 2023-05-12 s.d. 2023-07-21)
+### 1.2 Seri yang dibaca (11 bagian; Part 1 2021-10-08, Part 2–11 2023-05-19 s.d. 2023-07-21)
 
 | Bagian | Tanggal | Isi pokok | Diagram dibaca |
 |---|---|---|---|
-| Part 1 | 2023-05-12 | Cincin makro (2–98); cincin Zakaria 2–11; cincin Yahya 12–15 | 3 (makro + Zakaria + Yahya) — Yahya BARU terbaca ronde ini |
+| Part 1 | 2021-10-08 | Cincin makro (2–98); cincin Zakaria 2–11; cincin Yahya 12–15 | 3 (makro + Zakaria + Yahya) — Yahya BARU terbaca ronde ini |
 | Part 2 | 2023-05-19 | Paralel Maryam–Isa 16–33; mini-cincin A12′ (26–29), A13′ (30–34a) | 3 |
 | Part 3 | 2023-05-26 | Tabel paralel Zakaria/Yahya ↔ Maryam/Isa; paralel akhir [A] 34b–40 | 2 |
 | Part 4 | 2023-06-02 | Jangkar lintas-bagian; cincin [B] Ibrahim 41–50 | 2 |
@@ -115,6 +115,8 @@ Ronde ini:
 | Part 9 | 2023-07-07 | Cincin [A′] 66–98; cincin-dalam A18, A19, A18′ | 4 |
 | Part 10 | 2023-07-14 | Tinjauan makro A/A′, B/B′, C; jangkar [A′] | 1 (makro, sama dengan Part 1) |
 | Part 11 (Final) | 2023-07-21 | Motif lintas-surah; ay. 1 ("Secrets"); tabel ringkasan lapisan | 1 (tabel lapisan) |
+
+**Koreksi tanggal 2026-12-01 (validasi menyeluruh gelombang 1, D §4):** Part 1 terbit **2021-10-08** (halaman Substack live, Published 2021-10-08, tanpa tanggal revisi); 2023-05-12 salah untuk Part 1. Tanggal Part 2–11 (2023) di atas belum diverifikasi satu per satu dari halamannya masing-masing — jangan dipakai sebagai sitasi pasti sebelum dicek.
 
 **Total diagram yang dibaca visual ronde ini: 20** (3 + 3 + 2 + 2 + 4 + 0 + 1 + 2 + 4 + 0 + 1
 = 22 gambar, tetapi diagram makro Part 10 identik dengan Part 1 dan tidak
@@ -712,7 +714,7 @@ dengan sengketa yang sudah dicatat, bukan bukti baru yang memutuskannya.
 > terbaca visual (arsip `hidden_files/ho19-diagrams/part1-ring-yahya-12-15.png`);
 > tampil berdampingan dengan sub-model cincin Zakaria yang sudah ada
 > (pusat *raḍiyyā* ay. 6), tanpa digabung; atribusi "Heavenly Order,
-> Substack Part 1 (2023-05-12)"; skema tetap DRAF (sumber populer, §9 K4).
+> Substack Part 1 (2021-10-08)"; skema tetap DRAF (sumber populer, §9 K4).
 > (b) Inventaris mikro HO QS 19 (§2 dossier ini: 5 struktur Level 1, 10
 > struktur Level 2, 3 struktur Level 3, termasuk paralel 16–34a, paralel
 > 34b–40, cincin [B] 41–50, cincin [C] 51–58 pusat Adam, cincin [B′]
@@ -804,9 +806,9 @@ DRAF, sehingga tidak ada risiko status yang berubah diam-diam.
 
 **✓ Dibaca langsung (teks + diagram visual):**
 
-- Heavenly Order, "Sūrat Maryam (Part 1)", Substack, 2023-05-12
+- Heavenly Order, "Sūrat Maryam (Part 1)", Substack, 2021-10-08
   (`heavenlyorder.substack.com/p/surat-maryam-part-1`) — dibaca ulang;
-  diagram cincin Yahya BARU terbaca ronde ini.
+  diagram cincin Yahya BARU terbaca ronde ini. [Koreksi tanggal 2026-12-01 (D §4): 2023-05-12 salah untuk Part 1.]
 - Heavenly Order, "Sūrat Maryam (Part 2)", 2023-05-19
   (`…/p/surat-maryam-part-2`) — prosa + 3 diagram.
 - Heavenly Order, "Sūrat Maryam (Part 3)", 2023-05-26

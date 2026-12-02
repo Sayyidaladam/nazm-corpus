@@ -85,9 +85,16 @@ la sourate » (hlm. 39).
 menyebut 12–16 sebagai « turning point… The attribute passage is the
 hinge », dengan al-Wadud di tengahnya. AyahGuide adalah tadabbur
 kontemplatif (« This is a tadabbur… It is not a fatwā »), bukan analisis
-retorika peer-review, dan tidak mengajukan skema cermin tandingan yang
-lengkap. Perlu keputusan manusia sebelum ditampilkan sebagai alternatif;
-jangan digabung dengan skema Cuypers.
+retorika peer-review. **KOREKSI 2026-12-01 (validasi menyeluruh gelombang 1,
+A-05; §9A butir 15):** kalimat lama berkas ini — "tidak mengajukan skema
+cermin tandingan yang lengkap" — adalah **KELIRU** dan dicabut; AyahGuide
+mengajukan cincin lengkap A 1–3↔A′ 21–22, B 4–9↔B′ 17–18, C 10–11↔C′ 19–20,
+pusat 12–16 al-Wadud (`validasi-draft-cuypers-lapisan.md` §2.1). Yang
+membuatnya tetap DRAF adalah jenis sumbernya, bukan ketidaklengkapan.
+Kalimat lama "Perlu keputusan manusia sebelum ditampilkan sebagai
+alternatif" sudah disusul keputusan pengguna §9A butir 15: varian ini kini
+sudah ditampilkan sebagai model alternatif tersendiri (DRAF). Jangan
+digabung dengan skema Cuypers.
 
 ## 3. QS 74 al-Muddaththir — Cuypers dkk., Studia rhetorica 37 (2014)
 

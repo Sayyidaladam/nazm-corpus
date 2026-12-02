@@ -136,9 +136,10 @@ Tabel ringkasan Cuypers sendiri (hlm. 38, §1.4):
 
 **Status: VARIAN BERSAING — DRAF, bukan primer Cuypers.**
 - AyahGuide menunjuk 12–16 sebagai *turning point / hinge* (titik balik), dengan al-Wadud sebagai atribut di tengahnya — bukan sebagai pusat struktur konsentris ABC/x/C′B′A′.
-- Halaman yang sama tetap memetakan 10–11 sebagai « a short warning » (peringatan singkat) dan 12–16 sebagai « the passage on God's attributes » — jadi AyahGuide tidak mengajukan skema cermin tandingan yang lengkap; ia mengajukan pusat fungsional yang berbeda (12–16) dari pusat Cuypers (10–11).
+- Halaman yang sama tetap memetakan 10–11 sebagai « a short warning » (peringatan singkat) dan 12–16 sebagai « the passage on God's attributes ».
+- **KOREKSI 2026-12-01 (validasi menyeluruh gelombang 1, A-05; §9A butir 15):** kalimat lama berkas ini — "AyahGuide tidak mengajukan skema cermin tandingan yang lengkap" — adalah **KELIRU** dan dicabut. Bagian « What the Structure Is Doing » pada halaman yang sama memberikan cincin lengkap dengan pasangan eksplisit: A 1–3 ↔ A′ 21–22 (sumpah langit ↔ Lauh Mahfuz); B 4–9 ↔ B′ 17–18 (parit ↔ Fir'aun & Tsamud); C 10–11 ↔ C′ 19–20 (peringatan/janji ↔ kafir diliputi); pusat x 12–16, al-Wadud (14) sebagai atribut di tengahnya (`validasi-draft-cuypers-lapisan.md` §2.1). Yang membuat varian ini tetap DRAF bukan ketidaklengkapan, melainkan jenis sumbernya (tadabbur kontemplatif, bukan analisis retorika peer-review).
 - AyahGuide adalah tadabbur/refleksi kontemplatif (halaman itu sendiri menyatakan « This is a tadabbur — a contemplative reflection. It is not a fatwā »), bukan analisis retorika Semitik peer-review seperti Cuypers.
-- **Implikasi untuk prototipe:** bila QS 85 masuk sebagai model, pusat Cuypers 10–11 adalah yang TERVALIDASI dari primer; 12–16 dicatat sebagai varian bersaing dan **memerlukan keputusan manusia** sebelum ditampilkan sebagai alternatif — jangan menggabungkan keduanya menjadi satu skema.
+- **Implikasi untuk prototipe:** bila QS 85 masuk sebagai model, pusat Cuypers 10–11 adalah yang TERVALIDASI dari primer; 12–16 dicatat sebagai varian bersaing — **kini sudah ditampilkan sebagai alternatif tersendiri (model AyahGuide, DRAF) atas keputusan pengguna §9A butir 15**; kalimat lama "memerlukan keputusan manusia sebelum ditampilkan sebagai alternatif" sudah disusul keputusan itu (koreksi 2026-12-01, A-05). Jangan menggabungkan keduanya menjadi satu skema.
 
 ---
 
