@@ -1,0 +1,8 @@
+# Status cross-check — Ali 'Imran 3:56–60
+
+- **Dossier final:** `hidden_files/dossier-ali-imran-3-56-60.md` (562 baris; 53 token; 0 akar baru; total akar lab 496; D-2959–D-3037; saksi ẓarf 82 dikunci, berikutnya 83; Mishbah 3:56+ kembali terisi — rantai seimbang pulih).
+- **Prompt OpenClaw:** `hidden_files/prompt-crosscheck-openclaw-3-56-60.md` (10 butir: token, 0 akar baru, saksi 82, Mishbah kembali terisi, ujaran Allah ditutup 3:56, ujaran malaikat 3:47 tanpa tutup, asbab 3:59, perumpamaan Isa–Adam, `kun fayakūn` 8×, `wa-mā lahum min nāṣirīn` 5×).
+- **Prompt Gemini:** `hidden_files/prompt-crosscheck-gemini-3-56-60.md` (10 butir yang sama).
+- **OpenClaw: BELUM DIKIRIM — TIDAK BISA DIKIRIM SAAT INI.** Per 2026-12-01 14:07 PST: login Agent37 sudah diperbaiki pengguna sendiri (email mhs, bukan mahs; workspace "Ahmadsayyidaladam's Workspace", instance "Riset Korpus Qur'an" xmie66jimn), TETAPI 10 jam gratis/minggu agen sudah habis — "This agent has used its 10 free hours for the week. They come back on Mon, 07 Dec, or upgrade to Basic to keep it running now." Tidak ada pesan cross-check yang bisa dikirim. Keputusan pengguna masih ditunggu (ditanyakan 2026-12-01 14:08 PST): tunggu sampai 7 Des, upgrade ke Basic (berbayar), atau Gemini saja. Prompt OpenClaw sudah siap tempel begitu jam kembali / bila pengguna upgrade.
+- **Gemini: BELUM DIKIRIM — perlu browser task agen induk** (AI Studio, Temporary chat, Gemini 3.8 Flash). Gemini API tetap GAGAL 403 (free tier tidak tersedia untuk project ini) — pakai AI Studio via browser.
+- **Dampak: nol pada dossier.** Cross-check hanya bahan pembanding; dossier tetap berdiri di atas verifikasi internal.

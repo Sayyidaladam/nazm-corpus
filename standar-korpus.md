@@ -464,6 +464,138 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
 
 64. **Koreksi faktual inventaris-C §15 (model live QS 69/74): TERIMA catatan yang dikoreksi — live QS 69 = skema Cuypers kasar 4 segmen (kunci `haqqah`), live QS 74 = skema Cuypers kasar 3 segmen (kunci `muddaththir`) (DISETUJUI pengguna 2026-12-01 16:09 PST; rekomendasi P-26).** Pembacaan live langsung oleh builder gelombang 2 + pemetaan persis hitungan segmen ke pembagian tingkat-atas Cuypers (69: 1–3 / 4–12 / 13–37 / 38–52; 74: 1–30 / 31 / 32–56); inventaris-C §15 sudah terbukti tidak andal pada bagian QS 69 yang sama (klaim "tidak ada artikel Cuypers tentang QS 69" salah — MIDÉO 39 ada). Bukti: laporan §(ii) P-26 + §(i)6. **Status penerapan: DITERAPKAN 2026-12-01 — inventaris-C §15 SUDAH dikoreksi langsung (Tim B, 4 edit; frasa lama 0× per grep; rentang per segmen kedua skema kasar kini tercatat); tidak ada perubahan prototipe.**
 
+70. **QS 51 SRA — gerbang baca-penuh LULUS via cermin 123dok; kenaikan atribusi (P-01) DITERAPKAN ke live 2026-12-02 (Tim B + koordinator).** Artikel Asnawi dkk. 2023 (*Jurnal Ilmiah Al-Mu'ashirah* 20(1): 71–84, DOI 10.22373/jim.v20i1.16021) dibaca penuh — 123dok baris 0–1447/1447 (termasuk ekor referensi). Angka lama "927/1447" adalah artefak paging, bukan isi hilang. Terverifikasi: dua passage 1–37/38–60; tujuh bagian 1–14, 15–19, 20–23, 24–37, 38–46, 47–51, 52–60; Tabel 1–7 (Tabel 5 ay. 38–46 ADA isinya — mengoreksi catatan lama "Tabel 5 terpotong"); §8 pemetaan aksial ABC/C′B′A′; pasangan A↔A′ (51:13↔51:59), B↔B′ (20–23↔47–51), C↔C′ (*musrifin* 34 ↔ *fasiqin* 46); ay. 21 pusat bagian 20–23. Inkonsistensi internal artikel terkonfirmasi: "The ninth Part" untuk bagian keenam; header Tabel 4 "verse (37-24)"; "each passage has three parts" vs tujuh bagian; *fasiqin* "in the 36th verse" (seharusnya 46); 15–19 tanpa pasangan. OJS: percobaan ke-4 gagal fetch tanpa status HTTP — JANGAN diulangi; status OJS kini tak terkonfirmasi (sebelumnya 404 ×3). Caveat provenans: 123dok adalah cermin pihak ketiga (bukan OJS/unggahan penulis); preseden §9A butir 28 (edisi Arab *Banquet* via almuslih.org) berlaku analog. **Penerapan BLOKIR ALAT:** namespace `artifact` di subagent ini hanya mengekspos `restore`/`share`/`unshare` — tidak ada `artifact.edit`/`status`/`get` — dan tidak ada salinan sumber prototipe di workspace; kenaikan TIDAK dapat diterapkan dari sesi ini. Payload untuk agen induk (rincian lengkap di `hidden_files/validasi-lanjutan-tim-B-sumber.md` § Butir 3): bila blok varian SRA sudah ada di live, ubah `mapStatus` → `validated` (atribusi) + sitasi + DOI + modelNote (cermin ABC/C′B′A′, bukan cincin berporos tunggal; 15–19 tanpa pasangan; inkonsistensi internal; sumber 123dok); bila belum ada, masukkan model baru kunci `dhariyatSRA` dengan 7 segmen dossier §5/§10, `mapStatus: validated` (atribusi), skema tetap DRAF, Arab byte-identik Tanzil. Cerminkan preseden QS 68 (butir 44). **DITERAPKAN 2026-12-02** — 19 penggantian mendarat di live dan terverifikasi: `mapStatus: "validated"` ditambahkan sebagai field pertama blok `dhariyatSra` (pola `haqqahCuypers`); title/source/modelNote (pembuka ID + paragraf kenaikan bertanggal di akhir ID/EN/AR)/catatan segmen A′/label tombol (ID 2 situs)/MODEL_NAMES/kalimat silang model Farrin (ID) diperbarui; paragraf tambahan 1× per bahasa hanya di blok `dhariyatSra` (ekor polos kini 2× — hanya `dhariyat` + `dharriyatFarahi`, tidak disentuh); RING_MODELS 117 kunci, pivotIndex 3, 7 segmen, hero 117; `node --check` lolos; 7 string ayat Arab segmen utuh; entri note2 + riwayat 2026-11-30 tidak diubah (preseden QS 68).
+
+71. **QS 96 — bab Gorgias 2012 Cuypers DIBACA PENUH via ResearchGate; payload kenaikan atribusi `alaqCuypers` siap; status TETAP DRAF — butuh putusan pengguna (Tim B, 2026-12-02).** Cuypers, "L'analyse rhétorique face à la critique historique de J. Wansbrough et de G. Lüling", dalam *The Coming of the Comforter* (ed. Segovia & Lourié), Gorgias Press, 2012 — dibaca penuh via ResearchGate, 2128/2128 baris. **Koreksi paginasi:** bab hlm. **343–370** (analisis QS 96 hlm. 348–362; §3 hlm. 363–365; kesimpulan hlm. 366–369); sitasi "348–370" adalah rentang analisis, bukan bab; sitasi IDEO "371–398" salah. Terverifikasi dari primer: tripartisi 1–5/6–8/9–19 ("L'analyse rhétorique confirme cette tripartition", hlm. 350); catatan kaki 18 (AI 34 2000 mengikuti bipartisi klasik, kini ditinggalkan); Bagian 1 paralel ABC//A′B′C′; *iqra'* = "invoque/appelle" (seruan berdoa) dengan paralel Mazmur 95; pusat 6–8 trimembre AA′B, ay. 7 poros lokal; Bagian 3 konsentris 9–13/14/15–19 dengan ay. 14 morceau pusat/pivot; korespondensi *lam ya'lam* 5↔14; paronomasia *iqra'*/*iqtarib*; tabel "L'ensemble de la sourate" hlm. 359; catatan kaki 33 merujuk pusat QS 85 ay. 10–11. Koroborasi AI 34 (2000) dibaca langsung: §7 dwibagian 1–5/6–19 dengan ay. 14 sudah anggota pusat Bagian 2 ("7.2.3. Le membre central (14)… joue bien le rôle de pivot") — perubahan 2000→2012 tepat seperti catatan kaki 18. Caveat provenans: pengunggah ResearchGate tak terverifikasi; PDF ber-watermark "Unauthenticated Download Date 12/9/19" (De Gruyter/Gorgias). **Rekomendasi (SATU): pengguna memutuskan kenaikan ATRIBUSI `alaqCuypers` ke TERVALIDASI (mapStatus validated, skema tetap DRAF)** — primer kini dibaca penuh; dissent Zellentin ("does not ultimately convince") + Asnawi tetap dicatat di modelNote. Payload: ubah `mapStatus` + sitasi Gorgias 2012 hlm. 343–370 (analisis 348–362) + catatan provenans RG + dissent; segmen/pusat/isi TIDAK berubah. Terapkan hanya setelah putusan pengguna. Sitasi di dossier QS 96 perlu dikoreksi ke 343–370 pada putaran berikut.
+
+72. **Cuypers AI 35/37/34 GRATIS PENUH di IFAO (situs penerbit); MIDÉO 23 + MIDEO 25–26 tidak ditemukan gratis → ILL butir 10–11 (Tim B, 2026-12-02).** AI 35 (2001) QS 85–90, `ifao.egnet.net/anisl/35/3` (7337 baris): QS 85 terverifikasi "trois parties, structure concentrique A / x / A': 1-9 / 10-11 / 12-22" — pusat 10–11. AI 37 (2003) QS 81–84, `ifao.egnet.net/anisl/037/05` (4336 baris): QS 81 terverifikasi dua kesatuan 1–14/15–29, tiga bagian 1–14/15–18/19–29, sumpah 15–18 pusat retoris; catatan kakinya mengonfirmasi AI 33 (1999) hlm. 31–62, AI 34 (2000) hlm. 95–138, AI 35 (2001) hlm. 27–99. AI 34 (2000) QS 92–98, `ifao.egnet.net/anisl/034/06` (4055 baris): QS 92 terverifikasi — pendahuluan 1–4, dua bagian 5–11/14–21 konsentris mengitari pusat 12–13 (§1.4; angka "(12-19)" pada judul §1.4 tampak salah ketik/OCR, isi + tabel menegaskan pusat 12–13). **Koreksi sitasi:** AI 34 = AnIsl 34 (2000), hlm. 95–138 ("2001" di header IFAO = tahun terbit katalog; "95–128" salah). Persée mencatat 4 kontribusi Cuypers 1999–2003 (AI 33/34/35/37); AI 33 (QS 99–104) tersedia via rute IFAO yang sama (tidak dibuka sesi ini). MIDÉO 23 (1997) QS 105–114 (hlm. 157–196): tidak ada koleksi MIDEO di Persée; OpenEdition MIDEO online sejak ~2016 — tidak ditemukan gratis → ILL butir 10. MIDEO 25–26 (2004) QS 112 (hlm. 141–175): tidak ditemukan PDF gratis → ILL butir 11; **koreksi sitasi:** ini MIDEO 25–26, bukan "Annales islamologiques (MIDÉO)". **Rekomendasi (SATU): pengguna memutuskan kenaikan ATRIBUSI QS 92 ke TERVALIDASI (primer IFAO dibaca penuh — cerminkan preseden QS 85)**; QS 81/85 tingkat-atas sudah cocok dengan klaim live; QS 86–90/82–84/93–98 tetap DRAF sampai verifikasi per-surah selesai. Bonus: StRBS 29b (Cuypers dkk., ISHR 2009) gratis di retoricabiblicaesemitica.org, memuat analisis QS 114 + QS 101 — tindak lanjut untuk inventaris-C §23.
+
+73. **Sapu ulang daftar ILL 2026-12-02 (Tim B): TIDAK ADA BUTIR YANG GUGUR; dua butir baru ditambah; rumusan Tujuan dipertahankan.** Hasil per butir (rincian di `hidden_files/validasi-lanjutan-tim-B-sumber.md` § Butir 14): (2) Apocalypse — ebook JSTOR terkonfirmasi lewat katalog USF (ISBN 9781948480994; JSTOR/Lockwood Press; unduh per bab) — butuh langganan institusi, BUKAN akses terbuka; nomor stabil JSTOR tidak ditemukan; tetap ILL. (6) Zahniser Bab 4 — tetap BUKAN OA (hanya Bab 3 & 6 OA, terkonfirmasi ulang di Routledge/VitalSource); tetap ILL. (7) Alhassen 2016 — tidak ada rute JSTOR gratis; EUP berbayar; alternatif Bab 3 buku (hlm. 40–74) terkonfirmasi isinya via resensi JQS 24(3); tetap ILL. (8) Abdel Haleem 2008 — tidak ditemukan rekaman repositori SOAS; tetap ILL. (9) Archer — repositori Georgetown tidak ditemukan lewat pencarian; tetap ILL. **Butir 10 (BARU):** Cuypers, MIDÉO 23 (1997), QS 105–114, hlm. 157–196. **Butir 11 (BARU):** Cuypers, MIDEO 25–26 (2004), QS 112, hlm. 141–175. Opsi email penulis (Cuypers) diperluas mencakup kedua artikel itu. Rumusan "Tujuan" daftar ILL dipertahankan sesuai koreksi pengguna 2026-12-01 17:59 PST (validasi primer skema geometri untuk proyek laboratorium korpus Al-Qur'an); identitas pengirim tetap mahasiswa S2 Ilmu Tafsir PTIQ Jakarta. Meneruskan daftar ke PTIQ tetap tugas pengguna.
+
+74. **Frames of Quran: MASIH "COMING SOON" — jadwal cek ulang Ramadan 2027 tetap (Tim B, 2026-12-02).** Situs framesofquran.com (di-crawl 1 hari lalu; dibuka penuh 184 baris): "Coming soon · join the waitlist"; "releasing it before Ramadan, insha'Allah"; "The app opens in small groups, supporters first"; penghitung Builders 0. Instagram @frames.of.quran aktif (660K pengikut); posting 2026-10-20: hitung mundur 111 hari ke Ramadan 8 Feb 2027, "66% of the wait is gone". Tidak ada pengumuman rilis. **Cek ulang menjelang/awal Ramadan 2027 (est. 8 Feb 2027).**
+
+65. **Koreksi label QS 109/111 — TERKONFIRMASI mendarat di live (catatan penerapan faktual Tim A 2026-12-01; BUKAN putusan baru, TIDAK ADA stempel DISETUJUI pada butir ini).** Label QS 109 "PARALEL"→"CERMIN" (ID/EN/AR + model note) dan notasi QS 111 "ABC/CB′A′"→"ABC/B′A′" (A 1 / B 2 / C 3 / B′ 4 / A′ 5) terverifikasi di live: teks audit live 2026-12-02 00:24Z memuat "CERMIN AB/B′A′" 1×, "ABC/CB" 0×; tombol `kafirun` "cermin Heavenly Order (DRAF)", `masad` "cincin ABC/B′A′, pusat ay. 3 (DRAF)"; `pivotIndex` tidak berubah (kafirun −1, masad 2); kedua model tetap DRAF. Bukti: `hidden_files/koreksi-gemini-109-111.md` + `hidden_files/validasi-lanjutan-tim-A-prototipe.md` (Tim A butir 1). Catatan: koreksi ini sebelumnya hanya tercatat di dossier koreksi, belum pernah tercatat di §9A.
+
+66. **Penandaan DRAF 12 butir non-tautan Lapisan 6 — DITERAPKAN ke live 2026-12-02 (catatan penerapan Tim A 2026-12-01; BUKAN putusan ambang, TIDAK ADA stempel DISETUJUI pada butir ini).** Mengikuti pola penandaan Fase 3 (akhiran "(ringkasan lab — DRAF)" / "(lab summary — DRAFT)" / "(خلاصة المختبر — مسودة)"): 2 dari 14 butir sudah bertanda (idx 13 Perpanjangan rantai penuh; idx 122 Temuan blok (a)–(d)); 12 sisanya (idx 0, 1, 2, 14, 29, 45, 60, 84, 123, 124, 125, 126) disusun sebagai payload 48 penggantian (ID 24 + EN 12 + AR 12), uji-terap lolos penuh pada salinan (penanda ID 230→254, EN 115→127, AR 115→127; kutipan primer 2392 span hash-identik; `node --check` lolos; `pivotIndex` 73 dan hero 117 model tidak berubah). Kutipan primer tidak disentuh. Bukti: `hidden_files/payload-prototipe-timA-butir2-2026-12-01.md` + `hidden_files/validasi-lanjutan-tim-A-prototipe.md` (Tim A butir 2). **Status penerapan: DITERAPKAN 2026-12-02 — 48 penggantian mendarat di live dan terverifikasi (penanda ID 230→254, EN 115→127, AR 115→127; kutipan primer hash-identik, 2392 span; pivotIndex 73; hero 117; `node --check` lolos).**
+
+67. **Koreksi tabel jangkar Arab B-04 — DITERAPKAN ke berkas 2026-12-01 (koreksi faktual Tim A; BUKAN kenaikan status, TIDAK ADA stempel DISETUJUI pada butir ini).** Pemeriksaan programatik penuh ke-24 entri `hidden_files/penutup-geometri-sisa.md` §B-04 vs berkas Tanzil v1.1 terverifikasi SHA-256 menemukan 22 entri menyimpang dengan satu pola (urutan harakat-lalu-syaddah vs Tanzil syaddah-lalu-harakat) — singkat butir ini menyebut "8 ayat jangkar", hitungan itu ternyata kurang; ke-22 entri diganti programatis dengan byte persis Tanzil, ditambah satu dagger-alif (U+0670) ekstra pada 2:178 yang dihapus (357 → 356 karakter). Verifikasi sesudah perbaikan: **24/24 entri byte-identik Tanzil** (konvensi 2:1 tanpa basmalah dan penghilangan penanda rub' ۞ dipertahankan). Blok P-09 prototipe (`baqarahFarrin2010`) TIDAK disentuh — terbukti 9/9 segmen `ar`-nya sudah byte-identik Tanzil. Bukti: catatan koreksi bertanggal di berkas B-04 + `hidden_files/validasi-lanjutan-tim-A-prototipe.md` (Tim A butir 11). **Status penerapan: DITERAPKAN 2026-12-01 — hanya berkas dossier; tidak ada perubahan prototipe.**
+
+68. **Rentang segmen skema kasar QS 69/74 — DIVERIFIKASI COCOK, tanpa perubahan (Tim A 2026-12-01; BUKAN putusan baru).** Live `haqqah`: 1–3 (judul) / 4–12 / 13–37 (pusat) / 38–52, mengubin 1–52, `pivotIndex: 2`; live `muddaththir`: 1–30 / 31 (pusat) / 32–56, mengubin 1–56, `pivotIndex: 1` — cocok dengan pembagian tingkat-atas Cuypers yang diverifikasi ulang dari primer (`cuypers-69-primer.md` MIDÉO 39: judul 1–3 + ABA′ 4–12/13–37/38–52; `cuypers-74-primer.md` StRBS 37: AXA′ 1–30/31/32–56), termasuk nuansa primer QS 69 bahwa 1–3 adalah passage judul tersendiri (bukan Bagian 1 ABA′). Konsisten dengan butir 64. Bukti: `hidden_files/validasi-lanjutan-tim-A-prototipe.md` (Tim A butir 12). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi cocok di live; tidak ada edit.**
+
+69. **Audit visual live 2026-12-02 00:24Z — DILAPORKAN (Tim A 2026-12-01; laporan temuan saja, BUKAN perbaikan).** Desktop 1440: mesin audit menandai 10× `text_truncated` (Peta Pikiran + Peta Konsep, overflow 12–119px) tetapi inspeksi visual atas screenshot audit yang sama menunjukkan semua teks tampil utuh di dalam kotaknya — diduga artefak pengukuran teks SVG; usulan: ukur ulang `getComputedTextLength` vs lebar simpul sebelum memperbaiki. Mobile 390: audit lulus (overflow 0, 0 clipped), tetapi paragraf hero yang di-justify menimbulkan celah antar-kata besar; usulan: rata-kiri hero pada mobile (≤600px). Ruang kosong: tidak ada pita kosong ≥200px di seluruh halaman (pita datar terbesar 120px, spasi antar-bagian normal). Dua butir lama terjawab: "dangling '1'" sesudah simpul Al-Fatihah TIDAK ADA (yang terlihat adalah lencana nomor bagian ① "Komposisi Cincin"); hero justify rapi di desktop, masalah hanya di mobile. Keterbatasan: audit berjalan dalam bahasa ID; EN/AR belum diperiksa visual — butuh `artifact.inspect` segar dengan ganti bahasa. Bukti: `hidden_files/validasi-lanjutan-tim-A-prototipe.md` (Tim A butir 13). **Status penerapan: TIDAK ADA — laporan saja; tindak lanjut visual diserahkan sebagai pekerjaan perbaikan.**
+
+75. **Pin jangkar Tanasuq 34→35 / 35→36 — DIVERIFIKASI + DITERAPKAN ke dossier (koreksi faktual Tim D, 2026-12-02; BUKAN kenaikan status, TIDAK ADA stempel DISETUJUI pada butir ini).** Kedua pin dibaca langsung dari halaman usul.ai (bukan tebakan): 34→35 (Fatir) = ★123 (tawaakhi hamd + "قال بعضهم" Saba' 34:54 + An'am 6:45); 35→36 (Ya-Sin) = ★124 (Fatir 35:37/42, 35:13→36:38–39, 35:12→36:41–43). Efek-rantai ikut terbaca langsung: 36→37 = ★125, 37→38 = ★125 (keduanya di /125), 38→39 = ★126 (/126) — rantai pin kini bersambung ★121–★126. 7 edit diterapkan ke `hidden_files/ekstraksi-tanasuq-isi-tautan.md` (§6: 5 entri + catatan interval; §10 butir 5 ditulis ulang), diverifikasi dengan grep. Tidak ada status yang berubah (pin = koreksi referensi). Klaim model Gemini soal "pergeseran +2" tidak dipakai. Bukti: `hidden_files/validasi-lanjutan-tim-D-ocr-tanasuq.md`.
+
+76. **Penerjemah Islahi Vol. 2/3/6 — GAGAL terverifikasi, TETAP DRAF (Tim D, 2026-12-02; BUKAN putusan baru).** Temuan kunci: halaman judul volume TIDAK ADA sama sekali dalam ketiga berkas PDF — Vol. 2 dimulai dari judul surah QS 3, Vol. 3 dari isi (hlm. cetak 2), Vol. 6 dari isi QS 30; pencarian "Rendered into English"/nama penerjemah di seluruh lapisan teks nihil. OCR (tesseract 5.3.4, dipasang sesi ini dari .deb cache apt + data bahasa urd/ara tessdata_fast; `tesseract --list-langs`: ara, eng, osd, urd) mengonfirmasi: Vol. 2 hlm. 1 → "Tadabbur i Qur'ān / Sūrah Āl-i'Imrān (3)" tanpa baris penerjemah; Vol. 6 hlm. 1 → isi QS 30; Vol. 3 hlm. 1 gagal segmentasi tesseract (bingkai/ornamen) tetapi isinya terkonfirmasi via lapisan teks + visual. Dugaan "Saleem" tetap DRAF. 1 edit diterapkan ke `hidden_files/ekstraksi-islahi-pair-list.md` §11 (rumusan "halaman judul berupa citra" dikoreksi menjadi "tidak ada dalam berkas"). Catatan: instalasi tesseract via dpkg + tessdata manual mungkin tidak bertahan bila VM di-reset — langkah instalasi terdokumentasi di catatan kerja Tim D §8.0. Bukti: `hidden_files/validasi-lanjutan-tim-D-ocr-tanasuq.md`.
+
+77. **Korespondensi istilah Urdu Islahi — TERBLOKIR, TETAP DRAF (Tim D, 2026-12-02; BUKAN putusan baru).** Tidak ada naskah Urdu di workspace (kesembilan PDF lokal berbahasa Inggris). Rute putaran berikut sudah dipetakan: Rahnuma eBooks 9 jilid Urdu (https://ebooks.rahnuma.org/category/religion/Quran/Tafseer/Tadabbur-e-Quran, ~89–152 MB/jilid) dan Rekhta (Vol. 3, Vol. 8); paket bahasa `urd` tesseract sudah terpasang tetapi belum terpakai karena tidak ada halaman Urdu untuk di-OCR. Bukti: `hidden_files/validasi-lanjutan-tim-D-ocr-tanasuq.md`.
+
+78. **Tujuh koreksi terjemahan ringkasan isi QS 69/74 — DITERAPKAN ke live 2026-12-02 (koreksi terbukti Tim E; BUKAN putusan ambang baru — penerapan koreksi yang terbukti sudah diotorisasi brief ronde ini, TIDAK ADA stempel DISETUJUI pada butir ini).** K-69-1/2 (A1, 69:5): "petir/thunderbolt" → "suara yang sangat keras/overpowering blast"; K-69-3/4 (B3, 69:33): "Maha Besar/God the Great" → "Maha Agung/Allah, the Most Great"; K-69-5/6 (A′3, 69:52): "Maha Besar/the Great" → "Maha Agung/the Most Great"; K-74-1 (B2, 74:25): kontradiksi internal "bukan perkataan manusia — melainkan perkataan manusia" → "tidak lain perkataan manusia". Saksi: Kemenag 2019 (Bimas/Simbi; K-74-1 juga OCR cetak 2019) + Saheeh International (Quran.com API resource 20). Verifikasi builder: ketujuh string lama 1× sebelum diganti, string baru 1× sesudahnya, string lama 0×; hanya field trans.id/trans.en berubah; Arab byte-identik Tanzil; RING_MODELS 117 kunci; hero 117; `node --check` lolos. Yang TIDAK dikoreksi: parafrasa longgar yang semakna (§5a dossier) dan 6 ringkasan parsial (§5b — celah cakupan, bukan kesalahan; lihat usulan 83). Bukti: `hidden_files/validasi-lanjutan-tim-E-terjemahan.md` §4.
+
+79. **Catatan bobot saksi QS 68 — DITERAPKAN ke live 2026-12-02 (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 79).** 6 penggantian modelNote `qalam` + `qalamAyahGuide` (ID/EN/AR): diagram primer Gold Mine Initiative dibaca langsung sebagai gambar (29 bagian A–P–A′, pusat P ≈ ay. 25–26, bukan 34); tepi 16|17 dan 33|34 didukung ENAM saksi (AyahGuide, Quran Architecture, Maududi, ruku′ 33|34, al-Biqa′i B8/B9/B10, diagram Gold Mine) melawan SRA sendirian; ay. 34 sebagai pembuka unit tandingan (L′ cermin L=17); tiga kandidat pusat mikro (Gold Mine P ≈25–26, AyahGuide 26–27, HO U=28) — tidak satu pun memutuskan tepi; TafsirLab (AI, berlabel) sejalan tetapi TIDAK dihitung sebagai saksi penentu. Tidak ada perubahan status/segmen/pivotIndex/hero. Verifikasi builder: 6/6 jangkar lama 1× sebelum diganti, teks baru 1× dan lama 0× sesudahnya; node --check lolos; hero 117; pivotIndex total 73. Bukti: `hidden_files/payload-prototipe-qs68-tim-C-2026-12-01-DISETUJUI.md` + `hidden_files/validasi-lanjutan-tim-C-qs68.md`. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+80. **Tepi pusat QS 68 tetap DISPUTED (16–32 vs 17–33) — TETAP DISPUTED (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 80).** Tidak ada saksi penentu; mengubah pusat SRA 16–32 → 17–33 berarti menulis ulang klaim artikel Al-Burhan 2023 (passage 2 = 16–32; P3 = 16–20; P6 = 33–39) dan menciptakan hibrida SRA–AyahGuide yang dilarang standar. Bobot saksi segmentasi (butir 79) mengarah ke 17–33, tetapi sengketa tepi tetap DISPUTED sebagai pilihan model. Bukti: `hidden_files/validasi-lanjutan-tim-C-qs68.md`. **Status penerapan: DITERAPKAN 2026-12-02 — tidak ada perubahan prototipe; dicatat.**
+
+81. **Kenaikan ATRIBUSI `alaqCuypers` → TERVALIDASI, skema tetap DRAF — DITERAPKAN ke live 2026-12-02 (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 81).** Bab Gorgias 2012 dibaca penuh via ResearchGate (2128/2128 baris, 2026-12-02); sitasi dikoreksi ke hlm. 343–370 (analisis 348–362) — "343–367" di live sebelumnya salah; caveat provenans: pengunggah ResearchGate tak terverifikasi. 15 penggantian: mapStatus "validated" + title/source/modelNote (pembuka + paragraf kenaikan bertanggal di akhir ID/EN/AR)/tombol (statis + btn ID/EN/AR)/MODEL_NAMES; segmen/pivotIndex (1)/Arab/RING_FOR_SURAH tidak berubah; dissent Zellentin + Asnawi tetap dicatat. Catatan verifikasi: frasa status pendek "(TERVALIDASI atribusi; skema tetap DRAF)" dan padanannya memang muncul 3×/2×/2× karena dipakai bersama di judul + tombol + entri btn — verifikasi string-lengkap: tiap judul/tombol/entri baru tepat 1×; jangkar lama 0×; node --check lolos; hero 117; pivotIndex total 73. Bukti: `hidden_files/payload-prototipe-alaqCuypers-2026-12-01.md`. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+82. **Kenaikan ATRIBUSI QS 92 → TERVALIDASI, skema tetap DRAF — DITERAPKAN ke live 2026-12-02 (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 82).** AnIsl 34 (2000) dibaca penuh dari situs penerbit IFAO (§1 QS 92, pusat 12–13 terverifikasi); sitasi benar AnIsl 34 (2000), hlm. 95–138. 15 penggantian (pola butir 81): mapStatus "validated" + title/source/modelNote (pembuka + paragraf kenaikan bertanggal)/tombol/MODEL_NAMES; segmen/pivotIndex (4)/Arab/RING_FOR_SURAH tidak berubah; QS 86–90/82–84/93–98 tetap DRAF, tidak disentuh. Verifikasi builder (tingkat skrip): 15/15 jangkar lama 1× sebelum diganti, 0× sesudahnya; tiap string-lengkap baru 1×; mapStatus validated + pivotIndex 4 terverifikasi pada blok layl; RING_MODELS 117 kunci (evaluasi Node); hero 117; pivotIndex total 73; node --check lolos. Catatan kejujuran: bukti diff/tangkapan runtime untuk edit ini tidak lengkap (comparison_complete: false; hanya tombol statis ID yang terlihat di diff) — konfirmasi 14 operasi lainnya bersandar pada verifikasi skrip builder, bukan pada diff visual. Bukti: `hidden_files/payload-prototipe-layl-2026-12-01.md`. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+83. **Enam ringkasan parsial QS 69/74 — DITANGGUHKAN (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 83).** Pekerjaan editorial terpisah, bukan koreksi validasi — ringkasan boleh memilih; kelengkapan per segmen adalah keputusan editorial lab. Celah cakupan (dossier Tim E §5b: QS 69 B3/A′1/A′3, QS 74 A1/C2b) tetap terbuka sebagai tindak lanjut. Bukti: `hidden_files/validasi-lanjutan-tim-E-terjemahan.md` §5b. **Status penerapan: DITERAPKAN 2026-12-02 — tidak ada perubahan prototipe; dicatat sebagai tindak lanjut terbuka.**
+
+84. **Bacaan mayoritas butir 16 DIPERTAHANKAN + cek visual buku cetak diserahkan ke pengguna (DISETUJUI pengguna 2026-12-01 18:22 PST; rekomendasi 84).** 100:8 "pada harta" (mayoritas digital 12–13 vs 2) dan 105:5 tanpa "(Allah)" (10 vs 1) dipertahankan; prototipe sudah memakai keduanya dengan ⚠ (§9A 36) — tidak ada edit. Kunci akhir tetap butuh cek visual buku cetak pengguna hlm. 599/601 (saksi digital kemungkinan satu garis keturunan; satu-satunya saksi cetak/OCR justru tidak sepakat pada kedua butir). Bukti: `hidden_files/validasi-lanjutan-tim-E-terjemahan.md` §6. **Status penerapan: DITERAPKAN 2026-12-02 — tidak ada perubahan prototipe; cek visual hlm. 599/601 menjadi tugas pengguna.**
+
+**Validasi otomatis gelombang 1 — §9A 85–116 (DISETUJUI pengguna 2026-12-01 22:18 PST — "Setujui semua 32 rekomendasi").** Ronde riset 2026-12-01 22:03 PST s.d. 2026-12-02 06:15 UTC (Tim Inventaris, Kelompok A, Kelompok B): 20 naikkan atribusi, 10 tahan DRAF, 2 penyeragaman lencana. Tidak ada kenaikan skema penuh; semua kenaikan adalah atribusi (pola §9A 70/81/82: `mapStatus: "validated"` + sitasi + modelNote/tombol/MODEL_NAMES; segmen/`pivotIndex`/Arab tidak berubah). Ambang P-01 (§9A 39) berlaku. **Caveat umum yang berlaku untuk semua butir Cuypers 85–102:** revisi buku Inggris *A Qur'anic Apocalypse* (Cuypers 2018) atas artikel-artikel Prancis belum terverifikasi; bila buku itu mengubah suatu pembagian, putusan terkait perlu ditinjau ulang. **Catatan pra-penerapan (dicatat saja, bukan bagian batch ini):** `maryamNeuwirth` terkonfirmasi DRAF di live (selisih ±1 inventaris terjawab ke arah DRAF — live menyebut atribusi DRAF dan "TIDAK naik ke TERVALIDASI"); `qiyamahSRA` lencananya DRAF tidak selaras dengan teksnya (atribusi TERVALIDASI §9A 39) — kandidat penyeragaman lencana batch berikut. Bukti: `hidden_files/validasi-otomatis-gelombang1-2026-12-01.md` (§2–§3, §6), `hidden_files/validasi-otomatis-gelombang1-kelompok-B.md`, `hidden_files/pra-penerapan-85-116-2026-12-01.md`. **Status penerapan: DITERAPKAN 2026-12-01 — 4 batch berurutan oleh koordinator depth-1 via artifact.edit (subagen depth-2 tidak memiliki artifact.edit); verifikasi tiap batch: jangkar lama 0×, string baru 1×, node --check lolos, segmen/`pivotIndex`/RING_FOR_SURAH tidak berubah; rincian per batch di `hidden_files/penerapan-85-116-2026-12-01.md`.**
+
+85. **Atribusi model `nas` (QS 114, struktur paralel A 1 / B 2 / C 3 / A′ 4 / B′ 5 / C′ 6, tanpa pusat) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §A1).** Pembelahan 1–3 // 4–6 sebagai dua segmen trimember antitetik terverifikasi dari Michel Cuypers, "La rhétorique sémitique dans le Coran et dans un papyrus pharaonique", StRBS 29b (2009) §1, dibaca penuh (430/430 baris) dari situs penerbit/seri; Cuypers menyatakan QS 114 mengilustrasikan paralelisme (ABC/A′B′C′) dan merinci segmen 1–3 (tiga nama Tuhan, tiga kali "des hommes") serta 4–6 (partikel *min*, akar "chuchoteur"/"chuchote", penutup "des hommes"). Heavenly Order tetap dicatat sebagai perumus awal model dan Cuypers sebagai saksi akademik independen yang berimpit persis (preseden QS 88); saksi kedua atas belahan 3+3: Quran Architecture, bacaan linear 3 tahap (1–3 / 4–5 / 6). **Caveat:** pemasangan anggota-ke-anggota live bersifat posisional (paruh pertama ↔ paruh kedua berurutan) sebagai figur paralelisme itu sendiri, bukan pasangan yang dirinci satu per satu oleh Cuypers — dicatat di modelNote; caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+86. **Atribusi model `takwir` (QS 81, A 1–14 / x 15–18 / A′ 19–29) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; teks gabungan Tim A + Tim B).** Pembagian tiga bagian dengan sumpah 15–18 sebagai pusat retoris terverifikasi dari Michel Cuypers, "La composition rhétorique des sourates 81 à 84", *Annales islamologiques* 37 (2003), hlm. 91–136, dibaca penuh dari situs penerbit IFAO (4.336 baris; bagian QS 81 terverifikasi: dua kesatuan 1–14/15–29, tiga bagian 1–14/15–18/19–29, sumpah 15–18 pusat retoris); live `takwir` cocok persis (`pivotIndex: 1`), cerminkan preseden QS 92 (§9A 82) dan QS 85. **Caveat:** revisi buku Inggris *A Qur'anic Apocalypse* (2018) atas artikel Prancis ini belum terverifikasi untuk QS 81, dan Cuypers sendiri menyebut titik awal QS 81 "entirely arbitrary" (catatan itu menyangkut titik awal pembagian, bukan pusat sumpah 15–18) — dicatat di modelNote. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+87. **Atribusi model `infitar` (QS 82, ABC/X/C′B′A′, pusat ay. 9) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §B2).** Tiga bagian 1–5 / 6–12 / 13–19 dan konstruksi konsentris final A 1–4 / B 5 / C 6–8 / X 9 / C′ 10–12 / B′ 13–14 / A′ 15–19 terverifikasi dari Michel Cuypers, *Annales islamologiques* 37 (2003) §2, dibaca penuh dari situs penerbit IFAO, termasuk pernyataan eksplisit bahwa ay. 9 adalah "le verset central de la partie et de toute la sourate". Caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+88. **Atribusi model `mutaffifin` (QS 83, A 1–17 / x 18–28 / A′ 29–36) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §B3).** Tiga bagian berpusat dengan bagian tengah 18–28 (gambaran nikmat surga bagi orang-orang benar) terverifikasi dari Michel Cuypers, *Annales islamologiques* 37 (2003) §4, dibaca penuh dari situs penerbit IFAO; Cuypers secara eksplisit menolak pembagian Neuwirth (1–6 / 7–28 / 29–36) yang memotong bagian tengah. Caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+89. **Atribusi model `inshiqaq` (QS 84, dua bagian paralel 1–15 // 16–25, pusat ay. 6 dan ay. 19) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §B4).** Pembagian dua bagian paralel yang masing-masing terdiri atas tiga morceau berpusat (1–5 / 6 / 7–15 // 16–18 / 19 / 20–25) terverifikasi dari Michel Cuypers, *Annales islamologiques* 37 (2003) §5, dibaca penuh dari situs penerbit IFAO, termasuk korespondensi eksplisit ay. 19 dengan ay. 6 (perjumpaan dengan Tuhan setelah usaha berat, "palier par palier"). Caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur paralel, bukan cincin berpusat tunggal. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+90. **Atribusi model `tariq` (QS 86, A 1–7 / x 8–10 / A′ 11–17) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §C1).** Tiga bagian konsentris dengan pusat 8–10 (segmen trimember aba′, "Le jugement est placé au centre") terverifikasi dari Michel Cuypers, *Annales islamologiques* 35 (2001) §2, dibaca penuh dari situs penerbit IFAO; Cuypers secara eksplisit menolak pembagian dua bagian paralel (1–10 / 11–17). Caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+91. **Atribusi varian `alaCuypers` (QS 87, A 1–8 / x 9 / A′ 10–19) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §C2).** Struktur berpusat dengan ay. 9 sebagai pusat — unimember yang dibatasi istilah seakar dh-k-r di kedua ujungnya ("rappelle" / "le Rappel") — terverifikasi dari Michel Cuypers, *Annales islamologiques* 35 (2001) §4, dibaca penuh dari situs penerbit IFAO. Model utama `ala` (Farrin 2020) sudah TERVALIDASI dan tidak berubah. **Caveat:** hipotesis interpolasi atas ay. 7 dan ay. 16–19 dicatat di modelNote sebagaimana dicatat Cuypers sendiri; caveat umum buku 2018 berlaku. Skema varian tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+92. **Atribusi model `fajr` (QS 89, A 1–5 / B 6–14 / C 15–20 / B′ 21–26 / A′ 27–30) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §C3).** Pembagian tiga bagian konsentris 1–14 / 15–20 / 21–30 dengan bagian pertama bermorceau 1–5 / 6–14 terverifikasi dari Michel Cuypers, *Annales islamologiques* 35 (2001) §7, dibaca penuh dari situs penerbit IFAO. **Caveat:** frasa persis "partie centrale (15-20)" tidak ditemukan via pencarian teks — verifikasi bersandar pada pernyataan tiga-bagian konsentris beserta pembagian morceau bagian pertama; perincian B′ 21–26 / A′ 27–30 adalah perincian live yang tidak dirinci Cuypers pada titik ini — dicatat di modelNote; caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+93. **Atribusi model `balad` (QS 90, A 1–11 / x 12 / A′ 13–20) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §C4).** Dua bagian yang dihubungkan anggota pusat ay. 12 ("Et qu'est-ce qui te fera connaître ce qu'est la montée?") terverifikasi dari Michel Cuypers, *Annales islamologiques* 35 (2001) §8, dibaca penuh dari situs penerbit IFAO. Caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+94. **Atribusi model `duha` (QS 93, dua morceau paralel A 1–5 // A′ 6–11) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §D1).** Pembagian dua morceau masing-masing dua segmen (1–3 / 4–5 // 6–8 / 9–11) beserta korespondensi anggota-ke-anggota 6↔9, 7↔10, 8↔11 dan simetri penutup 5↔11 terverifikasi dari Michel Cuypers, *Annales islamologiques* 34 (2000) §3, dibaca penuh dari situs penerbit IFAO. **Caveat:** bacaan Cuypers atas 93:4 yang non-eskatologis (al-ākhirah = "yang akhir/periode kemudian") dicatat di modelNote sebagai tafsir penulis, bukan putusan lab; caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur paralel. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+95. **Atribusi model `sharh` (QS 94, A 1–4 / x 5–6 / A′ 7–8) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §D2).** Struktur konsentris dengan dua morceau (1–4 / 7–8) membingkai segmen pusat (5–6) terverifikasi dari Michel Cuypers, *Annales islamologiques* 34 (2000) §4, dibaca penuh dari situs penerbit IFAO. Caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+96. **Atribusi model `tin` (QS 95, pendahuluan 1–3 + A 4–5 / x 6 / A′ 7–8) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §D3).** "Léger concentrisme" dengan segmen pusat (6) yang diapit segmen ekstrem simetris 4–5 / 7–8 terverifikasi dari Michel Cuypers, *Annales islamologiques* 34 (2000) §6, dibaca penuh dari situs penerbit IFAO. **Caveat:** hipotesis Blachère bahwa ay. 6 diduga tambahan belakangan (sebelumnya hanya dua bimembre tanpa pusat) dicatat di modelNote sebagaimana dicatat Cuypers sendiri — label Cuypers sendiri "léger concentrisme", bukan cincin penuh; caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+97. **Atribusi model `qadr` (QS 97, dua segmen trimember paralel 1–3 // 4–5) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §D4).** "Petit morceau en deux segments trimembres parallèles" beserta korespondensi 2↔4b dan 3↔5 terverifikasi dari Michel Cuypers, *Annales islamologiques* 34 (2000) §9, dibaca penuh dari situs penerbit IFAO. **Caveat:** hipotesis Blachère bahwa ay. 4 diduga tambahan belakangan dicatat di modelNote — dengan penilaian Cuypers bahwa redaksi final "rhétoriquement tout à fait satisfaisante"; caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur paralel. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+98. **Atribusi model `bayyinah` (QS 98, dua bagian paralel 1–5 // 6–8) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §D5).** "Deux parties parallèles (v. 1-5 / 6-8), chacune composée de deux morceaux, également parallèles" terverifikasi dari Michel Cuypers, *Annales islamologiques* 34 (2000) §10, dibaca penuh dari situs penerbit IFAO. Caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur paralel. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+99. **Atribusi model utama `adiyat` (QS 100, dua morceau sekuensial 1–5 / 6–11, sub-segmen 1–3/4–5 dan 6–8/9–11) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §E1).** "Deux morceaux nettement distincts" — sumpah (1–5) dan apodosisnya (6–11) — terverifikasi dari Michel Cuypers, *Annales islamologiques* 33 (1999) §1.2, hlm. 38. Cuypers eksplisit menyatakan surah ini BUKAN cincin; varian HO `adiyatHO` tetap DRAF karena memotong morceau 6–11 Cuypers (butir 104). **Caveat metode:** PDF IFAO artikel ini berupa pindaian tanpa lapisan teks — verifikasi dilakukan dengan membaca visual pindaian halaman Persée/IFAO (hlm. 38), dan kutipannya cocok dengan dossier minggu-5 yang dahulu membaca artikel yang sama secara penuh; caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur sekuensial. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+100. **Atribusi model utama `takathur` (QS 102, tiga segmen linear 1–2 / 3–5 / 6–8) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §E2).** Pembagian tiga segmen — morceau bimembre tunggal (1–2, dakwaan) dan morceau dua trimember (3–5 / 6–8, ancaman dan janji hukuman) — terverifikasi dari Michel Cuypers, *Annales islamologiques* 33 (1999) §1.4, hlm. 45, dibaca penuh secara visual dari pindaian Persée/IFAO. Cuypers secara eksplisit menolak pembagian empat pasang Neuwirth dan surah ini BUKAN cincin; varian HO `takathurHO` tetap DRAF (butir 105). **Caveat:** metode baca visual pindaian seperti butir 99; caveat umum buku 2018 berlaku. Skema tetap DRAF sebagai struktur linear. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+101. **Atribusi model utama `asr` (QS 103, dua unit antithetis 1–2 / 3) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §E3).** "Deux unités antithétiques" — perdition umum (1–2) dan pengecualian empat kebajikan (3) — terverifikasi dari Michel Cuypers, *Annales islamologiques* 33 (1999) §1.5, hlm. 47, dibaca penuh secara visual dari pindaian Persée/IFAO; surah ini BUKAN cincin menurut Cuypers; varian HO `asrHO` tetap DRAF (butir 106). **Caveat:** hipotesis Blachère bahwa ay. 3 diduga tambahan belakangan dicatat di modelNote beserta pembacaan gaya Cuypers sebagai alternatif; metode baca visual pindaian seperti butir 99; caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+102. **Atribusi model utama `humazah` (QS 104, A 1–4 / x 5 / A′ 6–9) naik menjadi TERVALIDASI (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §E4).** "Cette sourate, concentrique, est composée de deux morceaux séparés par un membre de transition" dengan anggota pusat ay. 5 (pertanyaan retoris stereotip, sebagaimana dalam QS 101) terverifikasi dari Michel Cuypers, *Annales islamologiques* 33 (1999) §1.6, hlm. 49–51, dibaca penuh secara visual dari pindaian Persée/IFAO, termasuk kiasme internal a/b/b′/a′ morceau pertama dan catatan bahwa pembagian ini sejalan dengan Neuwirth (hlm. 233). Varian HO `humazahHO` tetap DRAF karena tanpa pusat (butir 107). **Caveat:** metode baca visual pindaian seperti butir 99; caveat umum buku 2018 berlaku. Skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+103. **Model `shams` (QS 91, A 1–6 / B 7–8 / C 9–10 / B′ 11–13 / A′ 14–15) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F1).** Dari primer Cuypers yang terbaca penuh gelombang ini (*Annales islamologiques* 34 §2 dan 35 §10.2, situs IFAO) hanya pusat 9–10 yang terkonfirmasi ("Le centre de la S. 91 (9-10)"), sedangkan pembagian luar model live bersumber pada AyahGuide dan analisis rinci QS 91 oleh Cuypers sendiri berada di *MIDEO* 22 (1995), hlm. 111–115, yang belum ditemukan salinan gratisnya. Model tetap DRAF sampai MIDEO 22 terbaca (rute ILL/kontak penulis, Gelombang 2 — usul ILL baru). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+104. **Varian `adiyatHO` (QS 100) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F2).** Struktur cincin A 1–5 / B 6–8 / A′ 9–11 memotong morceau 6–11 Cuypers (*Annales islamologiques* 33 §1.2), yang menyatakan surah ini terdiri atas dua morceau sekuensial dan BUKAN cincin; sumber varian hanyalah Heavenly Order (K4). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+105. **Varian `takathurHO` (QS 102) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F2).** Struktur cincin A 1–2 / B 3–4 / C 5 / B′ 6–7 / A′ 8 bertentangan dengan pembagian tiga segmen linear 1–2 / 3–5 / 6–8 Cuypers (*Annales islamologiques* 33 §1.4), yang menyatakan surah ini BUKAN cincin; sumber varian hanyalah Heavenly Order (K4). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+106. **Varian `asrHO` (QS 103) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F2).** Cincin tingkat klausa di ay. 3 bertentangan dengan struktur dua unit antithetis 1–2 / 3 Cuypers (*Annales islamologiques* 33 §1.5), yang menyatakan surah ini BUKAN cincin; sumber varian hanyalah Heavenly Order (K4). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+107. **Varian `humazahHO` (QS 104) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F2).** Struktur tanpa pusat A 1 / B 2 / B′ 3 / A′ 4–9 bertentangan dengan struktur konsentris Cuypers A 1–4 / x 5 / A′ 6–9 (*Annales islamologiques* 33 §1.6), yang menempatkan ay. 5 sebagai anggota pusat; sumber varian hanyalah Heavenly Order (K4). **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+108. **Model `ikhlas` (QS 112, A 1 / B 2 / C 3a / B′ 3b / A′ 4, poros 3a) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F3).** Michel Cuypers, "Une lecture rhétorique et intertextuelle de la sourate al-Ikhlāṣ", *MIDEO* 25–26 (2004), hlm. 141–175, dibaca penuh (2.186/2.186 baris) dari salinan gratis, menyatakan surah ini terdiri atas dua segmen bimember paralel sinonimik yang antithetis (1–2 // 3–4) dan secara eksplisit menolak pembacaan kiasme ("nous ne la retiendrons pas") serta menilai hipotesis kiasmenya sendiri "peu sûre"; tidak ada saksi akademik atas poros 3a, sehingga atribusi cincin tidak dapat naik. **Caveat provenans:** salinan dibaca dari almuslih.org (situs pihak ketiga, bukan penerbit/IDEO; status hak cipta tidak dapat dipastikan) — teks terverifikasi autentik via sitasi silang (Amir-Moezzi + bibliografi Cuypers); karena putusan ini TAHAN (negatif), tidak ada kenaikan status yang bersandar pada salinan itu; ILL butir 11 tetap berlaku untuk salinan terverifikasi penerbit (prioritas turun). Tindak lanjut (bukan putusan status): pertimbangkan model paralel baru QS 112 (1–2 // 3–4, `pivotIndex: -1`) sebagai DRAF. **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+109. **Varian `ikhlasHO` (QS 112, A 1 / B 2 / C 3a / C′ 3b / B′ 4a / A′ 4b, pasangan pusat 3a↔3b) tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim B §F3).** Dengan alasan yang sama seperti butir 108 — Cuypers, *MIDEO* 25–26 (2004), menolak pembacaan kiasme QS 112 dan memberi struktur paralel (1–2 // 3–4) tanpa pusat; pasangan pusat 3a↔3b tidak memiliki saksi primer akademik. Caveat provenans seperti butir 108. **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+110. **Kenaikan ATRIBUSI `alaqAsnawi` (QS 96) → TERVALIDASI, skema tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §2).** Asnawi 2021, *QURANICA* 13/1, hlm. 165–194, DOI 10.22452/quranica.vol13no1.7, dibaca penuh (PDF OJS 30 hlm., 2.050 baris + ekstraksi pdftotext); live `alaqAsnawi` cocok persis (dua bagian paralel 1–8/9–19, 4 segmen 1–5/6–8/9–14/15–19, `pivotIndex: -1`, BUKAN cincin, tanpa pusat; poros lokal ay. 7 dan 17–18 hanya di catatan). **Caveat:** jurnalnya *peer-reviewed* University of Malaya (Malaysia) — bukan jurnal Indonesia — sehingga kenaikan ini bersandar pada ambang umum §9A 39 (atribusi dari primer yang dibaca langsung, bukan prestise jurnal; preseden Qureshi 2017, Robinson 2000), bukan pada pembacaan sempit P-01; dissent Zellentin tetap dicatat; QS 96 tetap diperselisihkan tanpa model utama. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+111. **Kenaikan ATRIBUSI `maryamAbdelHaleem` (QS 19) → TERVALIDASI, skema tetap DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §3).** Abdel Haleem 2020, *JQS* 22.2, hlm. 60–85, DOI 10.3366/jqs.2020.0425, dibaca penuh dari naskah diterima Repositori SOAS (green OA, 1.736 baris; VoR berbayar tidak dibaca); live cocok 16/16 seksi dalam 2 bagian 1–65/66–98, BUKAN cincin, tanpa pusat (`pivotIndex: -1`), termasuk S15 = 88–96 dengan diskrepansi "89–96" (daftar isi) vs "88–96" (judul + pembahasan) yang tetap dicatat di modelNote. **Caveat:** paginasi naskah ≠ VoR dan Table 1 yang tidak muncul dalam ekstraksi tetap dicatat. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+112. **Model `haqqah` (QS 69, model kasar 4 segmen) TETAP DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §4).** Rentang tingkat-atas 1–3/4–12/13–37/38–52 dan pusat 13–37 terverifikasi COCOK dengan sintesis akhir Cuypers, MIDÉO 39 (2024) (§9A 68), tetapi model kasar ini bukan kutipan skema rinci — skema rinci itu sudah dikutip tersendiri sebagai `haqqahCuypers` (10 segmen, atribusi TERVALIDASI) — dan atribusi sumber yang sama sudah dibawa model rinci tersebut; lencana TERVALIDASI kedua pada rendering kasar tidak menambah informasi atribusi dan berisiko dibaca sebagai pengesahan rendering kasar sebagai skema lengkap. **Dissent dicatat:** Tim Inventaris menilai rentang tingkat-atas yang cocok "cukup untuk usulan atribusi" — sintesis mengikuti Tim A (pemeriksa langsung blok live). Tidak ada perubahan: segmen, `pivotIndex: 2`, lencana DRAF, dan modelNote tidak disentuh; skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+113. **Model `muddaththir` (QS 74, model kasar 3 segmen) TETAP DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §5).** Rentang tingkat-atas AXA′ 1–30/31/32–56 dan pusat ay. 31 terverifikasi COCOK dengan Cuypers dkk., StRBS 37 (2014), hlm. 3 (§9A 68), tetapi model kasar ini bukan kutipan skema rinci — skema rinci itu sudah dikutip tersendiri sebagai `muddaththirCuypers` (12 segmen) — dan menaikkan lencana model kasar mendahului model rinci yang lencananya sendiri masih tanpa `mapStatus` di live (meski teks sumbernya mengklaim atribusi TERVALIDASI, §9A 38) adalah tidak koheren; penyeragaman lencana model rinci adalah putusan terpisah yang harus mendahului (butir 115). Tidak ada perubahan: segmen, `pivotIndex: 1`, lencana DRAF, dan modelNote tidak disentuh; skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-01 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+114. **Model `maryamCZ` (QS 19, varian Cuypers & Zahniser 2024) TETAP DRAF (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §6).** Tiga sekuens 1–63/64–74/75–98 cocok dengan "General Outline" buku 2024, tetapi yang terbaca hanyalah pratinjau Academia.edu (Pendahuluan + General Outline + General Conclusion) — bab-bab analisis yang membenarkan sekuens-sekuens itu belum dibaca, dan sekuens-sekuens itu adalah adopsi dari Blachère, bukan analisis penulis sendiri; pembacaan pratinjau saja tidak cukup untuk atribusi. Bab 4 Zahniser 2021 (ILL butir 6, Klar ed., hlm. 92–140) menyangkut skema lain (cincin 19:1–33) dan BUKAN gerbang untuk model ini — gerbang yang benar adalah bab analitis buku 2024. Tidak ada perubahan: segmen, `pivotIndex: -1`, lencana DRAF, dan modelNote tidak disentuh; skema tetap DRAF. **Kontingen (diterapkan):** klaim "atribusi TERVALIDASI" pada teks `source` dan kepala `modelNote` `maryamCZ` di live dipersempit menjadi atribusi DRAF — klaim itu memang ada di live (terverifikasi pra-penerapan: `source.id` "atribusi TERVALIDASI untuk yang terbaca itu" dan `modelNote.id` "Atribusi TERVALIDASI (Pendahuluan + Kesimpulan Umum dibaca langsung)"), dan penyempitan bekerja atas kedua kalimat itu. Tindak lanjut: bila bab analitis buku 2024 diperoleh dan dibaca, ajukan ulang. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+115. **Penyeragaman lencana `muddaththirCuypers` (QS 74, model rinci 12 segmen, AXA′ pusat ay. 31) — BUKAN kenaikan status (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §5).** Atribusi model ini SUDAH TERVALIDASI (§9A 38; StRBS 37 dibaca penuh; tombol "(DRAF)" dengan atribusi TERVALIDASI per spesifikasi payload, P-24), tetapi `mapStatus`-nya masih kosong di live (terverifikasi pra-penerapan) sementara teks sumber mengklaim atribusi TERVALIDASI — lencana dan teks tidak selaras. `mapStatus: "validated"` (atribusi) kini diisi agar lencana selaras dengan status yang sudah diputuskan; skema tetap DRAF; segmen/`pivotIndex`/Arab tidak berubah. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+116. **Penyeragaman lencana `buruj` (QS 85, model utama Cuypers, pusat 10–11) — BUKAN kenaikan status (DISETUJUI pengguna 2026-12-01 22:18 PST; Tim A §8).** Atribusi model ini SUDAH diputuskan TERVALIDASI (P-18/§9A 56; AnIsl 35 dibaca penuh dari IFAO), tetapi `mapStatus`-nya masih kosong di live (terverifikasi pra-penerapan) sementara hero/teks menyebut TERVALIDASI dan tombol berlabel "(DRAF)" — kesenjangan yang sudah dicatat sejak ronde validasi (inventaris-prototipe §46: "perlu diseragamkan"). `mapStatus: "validated"` (atribusi) kini diisi agar lencana selaras dengan status yang sudah diputuskan; skema tetap DRAF; segmen/`pivotIndex`/Arab tidak berubah. **Status penerapan: DITERAPKAN 2026-12-01.**
+
+**Validasi otomatis gelombang 2 — §9A 117–127 (DISETUJUI pengguna 2026-12-01 22:51 PST — "Setujui semua 11 rekomendasi").** Ronde riset 2026-12-01 (Tim A, Tim B, Tim C): 1 naikkan atribusi (120), 1 model baru DRAF (123), 2 penyeragaman lencana (117, 127), 1 perbaikan catatan (119), 1 perbaikan stat1/hero (118), 5 tahan DRAF (121, 122, 124, 125, 126). Tidak ada kenaikan skema penuh; semua kenaikan adalah atribusi (pola §9A 70/81/82: `mapStatus: "validated"` + sitasi + modelNote/tombol/MODEL_NAMES; segmen/`pivotIndex`/Arab tidak berubah). Ambang P-01 (§9A 39) berlaku. Penomoran: nomor 110–113 Tim B di-renumber ke 120–123 karena 110–113 sudah dipakai gelombang 1. **Caveat umum yang berlaku untuk butir Cuypers 123:** revisi buku Inggris *A Qur'anic Apocalypse* (Cuypers 2018) atas artikel Prancis MIDEO 25–26 belum terverifikasi; bila buku itu mengubah suatu pembagian, putusan terkait perlu ditinjau ulang. **Penyimpangan dari teks Tim C §3.1 (dicatat di sini):** kepala stat1 yang diterapkan adalah kepala gelombang 2 (putusan 117–127; hijau 50→53, DRAF 65→63, hero 117→118), bukan teks literal Tim C §3.1 yang masih mendeskripsikan gelombang 1 (85–116, "hero tetap 117 model") — teks gelombang 1 didemosikan menjadi entri "Sebelumnya:" pertama. Bukti: `hidden_files/validasi-otomatis-gelombang2-2026-12-01.md`, `hidden_files/validasi-otomatis-gelombang2-tim-A-u1-u3.md`, `hidden_files/validasi-otomatis-gelombang2-tim-B-qs78-80-qs112.md`, `hidden_files/validasi-otomatis-gelombang2-tim-C-qiyamah-kelasc.md`. **Status penerapan: DITERAPKAN 2026-12-02 — 3 batch berurutan oleh koordinator depth-1 via artifact.edit (69/69 op); verifikasi tiap batch: jangkar lama 0×, string baru 1×, `node --check` lolos; rincian di `hidden_files/penerapan-117-127-2026-12-01.md`.**
+
+117. **Penyeragaman lencana `qiyamahSRA` (QS 75) — BUKAN kenaikan status (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim C §1.3).** Atribusi SUDAH TERVALIDASI (§9A 39; Asnawi 2018, *Mutawatir* 8/1: 143–169, dibaca penuh), tetapi `mapStatus` masih kosong di live (terverifikasi pra-penerapan: 0 kemunculan di blok 28.177 karakter) sementara teks sumber mencatat TERVALIDASI dan tombol berlabel "(DRAF)". `mapStatus: "validated"` (atribusi) kini diisi + judul/tombol/MODEL_NAMES diselaraskan ke "(TERVALIDASI atribusi; skema tetap DRAF)"; source/modelNote tidak diubah; skema tetap DRAF. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+118. **Perbaikan stat1 hero + angka hero 117→118 (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim C §3.1, dengan penyesuaian).** stat1 masih menyebut QS 92 / putusan 79–84 sebagai terbaru. Kepala stat1 diganti di 4 lokasi (HTML + ID/EN/AR) dengan kepala gelombang 2 (putusan 117–127; hijau 50→53, DRAF 65→63, hero 117→118); kepala gelombang 1 (85–116) menjadi entri "Sebelumnya:" pertama dan kepala lama QS 92 menjadi entri kedua; rantai "Sebelumnya" lama dipertahankan. Angka hero `<b>117</b>`→`<b>118</b>` dan 16 situs teks "117 model" (mmSub/mmEsub/laySub/sec4 × HTML+ID/EN/AR) → 118. **Penyimpangan dicatat:** teks literal Tim C §3.1 mendeskripsikan gelombang 1 (85–116, "hero tetap 117 model") — tidak diterapkan harfiah karena batch ini menambah model ke-118; kepala gelombang 2 ditulis sebagai gantinya. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+119. **Perbaikan ekor `modelNote` `muddaththirCuypers` (QS 74) (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim C §3.2).** Ekor modelNote 3 bahasa masih menyebut B-06 "masih menunggu", padahal B-06 sudah diputuskan (§9A 39, 2026-12-01 16:09 PST) dan atribusi model ini SUDAH TERVALIDASI (§9A 38; `mapStatus` live "validated"). Ekor diganti dengan teks pengganti lengkap (B-06 diputuskan §9A 39). Skema tetap DRAF; segmen/`pivotIndex`/Arab tidak berubah. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+120. **Atribusi `naziat` (QS 79) naik menjadi TERVALIDASI, skema tetap DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B §A5).** Hamdi Putra Ahmad (Oxford), "Thematic and Structural Unity of Q 79", *QiST* 4(1) (2025), hlm. 41–55, DOI 10.23917/qist.v4i1.6698, dibaca penuh 906/906 baris (situs penerbit UMS, DOAJ, peer-review). Keempat segmen + batas cocok persis dengan live (A 1–14 / B 15–26 / B′ 27–33 / A′ 34–46). `mapStatus: "validated"` + judul/sumber/modelNote/tombol/MODEL_NAMES diperbarui (ID/EN/AR); segmen/`pivotIndex`/Arab tidak berubah. **Catatan kejujuran (wajib, tercatat di modelNote):** artikel membingkai struktur sebagai kesatuan tripartit, bukan cermin eksplisit — label cermin tetap bacaan Heavenly Order; saksi kedua (Alharthi 2019) belum terbaca. Butir (1) modelNote naziat direvisi agar tidak lagi menyebut model ini DRAF; kalimat butir (1) yang sama pada `muzzammil`/`abasa` TIDAK disentuh. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+121. **`naba` (QS 78) TAHAN DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B §B5).** Terblokir: tidak ada primer gratis yang dibaca penuh. Rute: ILL Neuwirth, *Frühmekkanische Suren* (2011) hlm. 458–473 / *Text and Commentary* Vol. 1 (Yale 2022) + Farrin App. B. Tidak ada perubahan prototipe. **Status penerapan: DITERAPKAN 2026-12-02 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+122. **`abasa` (QS 80) TAHAN DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B §C5).** Terblokir; rute ILL sama dengan butir 121. Tidak ada perubahan prototipe. **Status penerapan: DITERAPKAN 2026-12-02 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+123. **Model baru `ikhlasCuypers` (QS 112) MASUK sebagai DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B §D3/D5).** Cuypers, MIDEO 25–26 (2004) hlm. 141–175 §2, dibaca penuh 2.186/2.186 baris (salinan pihak ketiga almuslih.org — provenans belum terverifikasi; ILL butir 11 tetap berdiri). Paralel 1–2 // 3–4, tanpa poros, `pivotIndex: -1`, mirror 2/3/0/1 (konvensi `nas`), `mapStatus: "draft"`, 4 segmen A 112:1 / B 112:2 / A′ 112:3 / B′ 112:4; Arab byte-identik Tanzil baris 6222–6225 (diambil dari segmen live `ikhlas`, bukan dari teks spesifikasi Tim B — urutan diakritik spesifikasi adalah NFC, Tanzil mentah berbeda urutan syaddah/fathah). Disisipkan sesudah `ikhlasHO`, sebelum `falaq`; tombol + MODEL_NAMES + i18n ditambahkan; RING_FOR_SURAH[112] tetap `"ikhlas"`; `ikhlas`/`ikhlasHO` tidak disentuh. Hero 117→118, RING_MODELS 118 kunci. **Koreksi terjemahan saat penerapan (dicatat di modelNote butir penanda DRAF):** ID 112:3 draf tim "Dia tiada beranak..." dikoreksi ke Kemenag 2019 "Dia tidak beranak dan tidak pula diperanakkan" (situs resmi Bimas Kemenag); ID 112:4 "Dan tidak ada seorang pun yang setara dengan Dia" dikoreksi ke "Dan tidak ada sesuatu pun yang setara dengan Dia" (Kemenag 2019; "seorang pun"/"tiada" adalah wording Redaksi A 2002); EN 112:3–4 cocok Saheeh International persis. Terjemahan AR model ini adalah draf tim, ditandai DRAF (butir 7 modelNote); cek cetak final masih menunggu. **Caveat:** revisi buku Inggris *A Qur'anic Apocalypse* (2018) atas MIDEO 25–26 belum terverifikasi. **Tindak lanjut terpisah (bukan bagian batch ini):** segmen live `ikhlas`/`ikhlasHO` 112:3a/3b masih memakai wording lama "Dia tiada beranak" — perlu koreksi terpisah. **Status penerapan: DITERAPKAN 2026-12-02 — verifikasi: kunci tidak bertabrakan, segmen menutupi 112:1–4 tepat, Arab byte-identik Tanzil, `pivotIndex: -1`, RING_FOR_SURAH[112] tidak berubah, `node --check` lolos.**
+
+124. **`dukhan` (QS 44) TAHAN DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B).** K4 — hanya AyahGuide (sumber populer). Tidak ada perubahan prototipe. **Status penerapan: DITERAPKAN 2026-12-02 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+125. **`muzzammil` (QS 73) TAHAN DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B).** K4 — hanya sumber populer. Rute Gelombang 3: artikel SRA Asnawi dkk. 2025 (OA, teks penuh) → usulkan `muzzammilSRA` sebagai varian terpisah (DRAF dulu). Tidak ada perubahan prototipe. **Status penerapan: DITERAPKAN 2026-12-02 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+126. **`maun` (QS 107) TAHAN DRAF (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim B).** K4 — hanya sumber populer; MIDEO 23 menunggu ILL butir 10. Tidak ada perubahan prototipe. **Status penerapan: DITERAPKAN 2026-12-02 — diverifikasi tetap DRAF di live, tanpa perubahan.**
+
+127. **Penyeragaman lencana `maryamGokkir` (QS 19) — BUKAN kenaikan status (DISETUJUI pengguna 2026-12-01 22:51 PST; Tim C).** Atribusi SUDAH TERVALIDASI (Gökkir 2006, PDF ResearchGate dibaca penuh; dossier QS 19 §1.2), tetapi `mapStatus` masih kosong di live (terverifikasi pra-penerapan) sementara teks mencatat TERVALIDASI dan tombol berlabel "(DRAF)". `mapStatus: "validated"` (atribusi) kini diisi + judul/tombol/MODEL_NAMES diselaraskan ke "(TERVALIDASI atribusi; skema tetap DRAF)"; source/modelNote tidak diubah; skema tetap DRAF. PDF tidak diklaim sebagai unggahan penulis. **Status penerapan: DITERAPKAN 2026-12-02.**
+
+**Hasil akhir gelombang 2: hero 118 model; hijau 53 (49 `validated` + 4 `validatedAttr`); DRAF 63; SEBAGIAN TERVALIDASI 2 (Nur 6/8, Mu'minun 5/8).**
+
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"
 **DICABUT dan diganti** butir 17 di atas (Opsi A). Butir-butir §9 lama lainnya
@@ -501,3 +633,215 @@ Tidak ada status DRAF yang berubah menjadi TERVALIDASI oleh keputusan ini.
    *Kitāb al-Sab'ah*, *al-Taysīr*, *al-Syāṭibiyyah*, *al-Nasyr*,
    *al-Ṭayyibah*, mushaf Warsh/Qālūn. Sudah §6; konfirmasi saja.
 
+## 11. Keputusan validasi Ali 'Imran — Tema A, Akar DRAF warisan (diputuskan pengguna 2026-12-01)
+
+Dua belas butir Tema A dari daftar validasi DRAF Ali 'Imran 3:1–65
+(`hidden_files/validasi-draf-ali-imran-3-1-65.md`) disetujui seluruhnya
+2026-12-01 15:04 PST ("setujui semua rekomendasi Tema A"). Sebelas butir
+TAHAN DRAF — tidak ada perubahan status. Satu butir mengubah status.
+
+1. **A1 ʾ-l-h (67 lokus di QS 3:1–65): TAHAN DRAF.** Perdebatan a-l-h vs
+   ism ʿalam; tampilkan kedua pendapat berlabel seperti Fatihah (§10).
+2. **A2 n-w-s (6 lokus): TAHAN DRAF.** QAC n-w-s vs Bayna.co ʾ-n-s;
+   perlu putusan leksikografis.
+3. **A3 y-q-n (0 lokus di QS 3): TAHAN DRAF.** Tidak ada bukti baru.
+4. **A4 ʾ-kh-r (5 lokus): TAHAN DRAF.**
+5. **A5 ʾ-w-l (8 lokus): TAHAN DRAF.** Perdebatan ʾ-w-l vs ʾ-h-l untuk
+   lema *āl* (D-43).
+6. **A6 dh-w-y (1 lokus, 3:4:16): TAHAN DRAF.**
+7. **A7 w-y-l (0 lokus di QS 3): TAHAN DRAF.**
+8. **A8 ʿ-l-n (0 lokus di QS 3): TAHAN DRAF.**
+9. **A9 ṣ-r-ṭ (1 lokus, 3:51:7): TAHAN DRAF.** Perdebatan ṣ-r-ṭ vs Latin
+   *strāta*; tampilkan kedua pendapat berlabel.
+10. **A10 n-w-r (3 lokus): TAHAN DRAF.**
+11. **A11 ṣ-l-w — PUTUSAN CAKUPAN: DRAF ṣ-l-w hanya berlaku untuk lema
+    *aṣ-ṣalāh*.** Lema lain berakar ṣ-l-w naik ke TERVALIDASI:
+    *muṣallan* 2:125:11 (D-109, dossier 2:121–125) dan *yuṣallī* 3:39:5
+    (D-2673, dossier 3:36–40). Akar ṣ-l-w sendiri tidak termasuk 10 akar
+    DRAF lab; total akar lab TIDAK berubah (497 akar: 487 TERVALIDASI,
+    10 DRAF). Koreksi: lokus *yuṣallī* yang benar 3:39:5 (dossier 3:36–40
+    §4.4/§4.8/D-2673), bukan 3:39:2 seperti tertulis dalam daftar
+    validasi.
+12. **A12 sh-ṭ-n (1 lokus, 3:36:23): TAHAN DRAF (berkonten)** mengikuti
+    preseden M-05; inkonsistensi label QAC (PN) dicatat saja.
+
+### Tema B — Ẓarf/saksi (diputuskan pengguna 2026-12-01 15:10 PST)
+
+Lima butir Tema B dari daftar validasi yang sama disetujui seluruhnya
+2026-12-01 15:10 PST ("setujui semua rekomendasi Tema B"). Tidak satu pun
+mengubah status di dossier mana pun — hanya pencatatan putusan.
+
+1. **B1 D-48 KONFLIK — TAHAN DRAF (KONFLIK).** Klasifikasi ẓarf 2:61–65
+   tidak berubah; hitungan Surah 2 tetap 69 berkonten / 47 fungsi. D-419
+   (saksi 25/26) tetap terbuka hanya sejauh merujuk D-48.
+2. **B2 Saksi ʿinda 76/77/82 — TOLAK konsolidasi.** Penomoran saksi
+   mengunci lokus, bukan kata: saksi 76 (*ʿinda* 3:15:8), saksi 77
+   (*ʿinda* 3:19:3), dan saksi 82 (*ʿinda* 3:59:4) tetap tiga nomor untuk
+   tiga lokus. Tidak ada penomoran ulang retroaktif.
+3. **B3 *nidāʾ* 2:171:12 — TERIMA n-d-y.** Lab sudah mengunci n-d-y
+   (TERVALIDASI); QAC n-d-w dicatat sebagai varian saksi. Tidak ada
+   perubahan status.
+4. **B4 *kullamā* — TAHAN DRAF untuk lokus lama 2:87:17 dan 2:100:1.**
+   Keduanya tetap tanpa akar (→ fungsi) sampai ada berkas QAC; 3:37:10
+   tetap berkonten (berakar k-l-l).
+5. **B5 D-1509 — TAHAN DRAF.** Saksi 29/30 (*idh*/*fa-lammā*) tidak
+   berubah.
+
+### Tema C — Asbabun nuzul (diputuskan pengguna 2026-12-01 15:12 PST)
+
+Sembilan butir Tema C dari daftar validasi yang sama disetujui seluruhnya
+2026-12-01 15:12 PST ("setujui semua rekomendasi Tema C"). Semuanya TAHAN
+DRAF: klaim asbab sudah terbaca dari tafsir (TERVALIDASI sebagai isi
+tafsir) tetapi belum diverifikasi dari sumber asbab primer (al-Wahidi,
+al-Suyuti, dll.). Tidak satu pun mengubah status di dossier mana pun —
+hanya pencatatan putusan.
+
+1. **C1 Cakupan Najran 1–63 vs 1–83 (D-2122) — TAHAN DRAF.** Inkonsistensi
+   internal Hamka; perlu cek cetakan.
+2. **C2 Asbab 3:14 (D-2299) — TAHAN DRAF.** Tiga kandidat berlabel
+   (Najran, Algamah via ar-Razi, Yahudi Madinah pasca-Badar).
+3. **C3 Asbab 3:16–20 (D-2385) — TAHAN DRAF.**
+4. **C4 Asbab 3:23 (D-2479) — TAHAN DRAF.** Tiga versi berlabel
+   (Hamka, Mishbah, Jalalayn).
+5. **C5 Asbab 3:26 (D-2542, D-2543, D-2557) — TAHAN DRAF.** Dua jalur
+   sepakat pada inti, tetapi verifikasi primer belum ada.
+6. **C6 Asbab 3:31 tiga untai (D-2624) — TAHAN DRAF.**
+7. **C7 Asbab 3:32 Abdullah bin Ubay (D-2624) — TAHAN DRAF.** Satu
+   sumber (tahlili) belum cukup.
+8. **C8 Asbab 3:59 (D-3018, D-3036) — TAHAN DRAF.** Tahun ke-10 Hijri
+   juga perlu verifikasi.
+9. **C9 Asbab 3:61 dan 3:65 (D-3098) — TAHAN DRAF.**
+
+### Tema D — Sumber/lubang (diputuskan pengguna 2026-12-01 15:12 PST)
+
+Lima belas butir Tema D dari daftar validasi yang sama disetujui seluruhnya
+2026-12-01 15:12 PST ("setujui semua rekomendasi Tema D"). Tujuh butirnya
+berupa tindak lanjut yang belum dikerjakan (lihat daftar di bawah); lima
+butir TAHAN DRAF; tiga butir koreksi berlabel diterima dan diterapkan di
+dossier. Tidak ada status DRAF lain yang berubah.
+
+1. **D1 Lubang Bimas 3:16–65 — TINDAK LANJUT.** Baca ulang live browser;
+   JANGAN isi dari R33 di prototipe. Belum dikerjakan.
+2. **D2 Klaim Bimas 3:6–15 DRAF — TINDAK LANJUT.** Live re-read untuk
+   mengangkat ke TERVALIDASI. Belum dikerjakan.
+3. **D3 Bimas 3:1 `arabic` vs `kitabah` (D-2093, D-2106) — TINDAK
+   LANJUT.** Cek render live browser; TAHAN DRAF sampai terverifikasi.
+   Belum dikerjakan.
+4. **D4 Spasi ganda internal Bimas 3:11 (D-2256, D-2267) — TINDAK
+   LANJUT.** Cek render live browser. Belum dikerjakan.
+5. **D5 Anomali latin `minhubtigā'a` 3:7 (D-2183) — TINDAK LANJUT.**
+   Cek render live browser; TAHAN DRAF. Belum dikerjakan.
+6. **D6 Label "Tafsir Ringkas Kemenag" 3:1–5 via qurano (D-2149) —
+   TINDAK LANJUT.** Unduh ulang berkas dari qurano dan simpan; TAHAN
+   DRAF sampai ada berkasnya. Belum dikerjakan.
+7. **D7 Daftar U+06D5 sisi Bimas (D-3059) — TAHAN DRAF.** Lokus 3:49
+   belum terverifikasi; perlu cek render Bimas untuk 3:49 (dan 3:97).
+8. **D8 Folio Mishbah inferensi (13 rentang) + halaman Hamka inferensi
+   — TAHAN DRAF.** Perlu verifikasi cetakan.
+9. **D9 Mishbah 3:54–55 KOSONG (D-2934, D-2955, D-3088) — TINDAK
+   LANJUT.** Cari cetakan atau PDF gambar Mishbah jilid 1 (folio 96–99);
+   jangan isi dari tafsir lain. Belum dikerjakan.
+10. **D10 Halaman Hamka 759 hilang di OCR (D-2611) — TAHAN.** Diterima
+    sebagai celah OCR; verifikasi cetak bila memungkinkan.
+11. **D11 Halaman Hamka 752 hilang di OCR (D-2559) — TAHAN.** Diterima
+    sebagai celah OCR; verifikasi cetak bila memungkinkan.
+12. **D12 Header Hamka "(Ayat 38-39)" + ekor segmen 3:37 (D-2691,
+    D-2718) — TAHAN.** Celah OCR; pemotongan tetap dikunci pada kutipan
+    ayat.
+13. **D13 Dua rujukan ayat Mishbah diduga salah cetak/OCR (D-2323) —
+    TERIMA koreksi sebagai catatan lab berlabel "diduga salah
+    cetak/OCR".** Rujukan yang benar [8]:65–66 (bukan "[7]: 65-66") dan
+    7:198 (bukan "al-A'raf (7): 53"); diterapkan di dossier 3:11–15.
+    Verifikasi cetak bila memungkinkan.
+14. **D14 Nomor rujukan ayat Hamka 3:45 diduga salah baca OCR (D-2769)
+    — TERIMA koreksi dugaan sebagai catatan lab berlabel.** "Ibrahim
+    ayat 34" kemungkinan 14:24; "Taubat ayat 41" kemungkinan 9:40;
+    "an-Nahl ayat 45" kemungkinan 16:43; diterapkan di dossier 3:41–45.
+    Verifikasi cetak bila memungkinkan.
+15. **D15 Flag Hamka "Maryam 19:53" untuk Idris (D-2928, D-2957) —
+    TERIMA koreksi.** Rujukan yang benar 19:57 (Idris disebut 19:56–57);
+    diterapkan di dossier 3:51–55.
+
+**TINDAK LANJUT Tema D — belum dikerjakan:** D1 (baca ulang Bimas
+3:16–65 live browser), D2 (live re-read klaim Bimas 3:6–15), D3 (cek
+render Bimas 3:1), D4 (cek render spasi ganda 3:11), D5 (cek render latin
+3:7), D6 (unduh ulang berkas qurano 3:1–5), D9 (cari cetakan/PDF gambar
+Mishbah jilid 1 folio 96–99 untuk 3:54–55).
+
+### Tema E — Tafsir/isi (diputuskan pengguna 2026-12-01 15:12 PST)
+
+Delapan butir Tema E dari daftar validasi yang sama disetujui seluruhnya
+2026-12-01 15:12 PST ("setujui semua rekomendasi Tema E"). Semuanya TAHAN
+DRAF: kedua pendapat/varian dicatat berlabel, bukan diputus oleh lab. Tidak
+satu pun mengubah status di dossier mana pun — hanya pencatatan putusan.
+
+1. **E1 Sengketa 7 vs 40 hari — 2:80 (D-2464, D-2478) — TAHAN DRAF.**
+   Bukti baru (Mishbah 3:24 "40 atau 7 hari") tidak memutus; perlu sumber
+   asbab/riwayat primer.
+2. **E2 *Al-mulk* 3:26 (D-2542, D-2558) — TAHAN DRAF.** Hamka (Nubuwwah,
+   via Ibnu Abbas) vs Mishbah (kekuasaan memerintah); tahlili jalan tengah.
+3. **E3 Maryam Nabiyah (D-2766) — TAHAN DRAF.** Ibnu Hazm dkk. (nabiyah)
+   vs Qurthubi ("yang shahih" — bukan Rasul) vs tahlili (ilham kepada
+   wali, bukan wahyu kepada nabi).
+4. **E4 Malaikat vs Jibril 3:39 — TAHAN DRAF.** Varian berlabel: pra-2019
+   "(Jibril)" eksplisit vs R33/Saheeh "para malaikat" vs Mishbah
+   (qirāʾah menempatkan Jibril); Syaʿrawi kompromi.
+5. **E5 Tanda Zakaria (D-2765) — TAHAN DRAF.** Posisi Hamka berlabel:
+   anjuran berpuasa, menolak Lukas (bisu sebagai hukuman); bukan putusan
+   lab.
+6. **E6 Usia Zakaria 3:40 — TAHAN DRAF.** Kedua angka berlabel: Hamka
+   >90 tahun (riwayat lain 120); Jalalayn 120 tahun, isteri 98 tahun.
+7. **E7 Undian pengasuh Maryam 3:37, 3:44 — TAHAN DRAF.** Varian
+   berlabel: Hamka (jatuh ke Zakaria) vs tahlili (29 orang, qalam
+   Zakaria timbul di sungai Yordan) vs Mishbah 3:44 (undian).
+8. **E8 Ujaran malaikat 3:47 tanpa tutup (D-3105) — TAHAN DRAF.** Tetap
+   terbuka s.d. 3:65; jangan tutup tanpa bukti.
+
+### Tema F — Hitungan, konvensi & status berdiri (diputuskan pengguna 2026-12-01 15:13 PST)
+
+Delapan butir Tema F dari daftar validasi yang sama disetujui seluruhnya
+2026-12-01 15:13 PST ("setujui semua rekomendasi Tema F"). Dengan ini
+seluruh 57 butir daftar validasi DRAF Ali 'Imran 3:1–65 DIPUTUSKAN
+(12 Tema A + 5 Tema B + 9 Tema C + 15 Tema D + 8 Tema E + 8 Tema F).
+
+1. **F1 D-901 — metode kanonik angka kontrol (sisa butir) — TINDAK
+   LANJUT, belum dikerjakan.** Hitungan paralel sesi-sesi lalu yang
+   memakai urutan strip-dahulu perlu dicek ulang dengan metode waslah→alif
+   dahulu (normalisasi waslah→alif DAHULU; hitungan *alladhīna āmanū*
+   yang benar 220/26, bukan 237).
+2. **F2 D-93 — audit transliterasi SKB 1987 (Latin Bimas 2:121–125) —
+   TAHAN DRAF.** Audit pilihan Latin Bimas belum diputus.
+3. **F3 D-288 — konvensi lema — TAHAN DRAF.** Putusan konvensi
+   memengaruhi hitungan lema headline seluruh lab; perlu keputusan
+   eksplisit pengguna.
+4. **F4 D-1561 — keterbatasan sesi 2:247–252 (V-1925) — TERIMA penilaian
+   koordinator Juz 3.** Pengganti wordmorphology (wordbyword + kamus)
+   CUKUP untuk POS/segmentasi dan akar berkamus; TIDAK cukup untuk lokus
+   tanpa-akar QAC. Klausul f-ʾ-y MOOT. Ejaan akar ber-ḏāl dikunci "dh"
+   (V-1925).
+5. **F5 F-334 — atribusi "Tafsir Ringkas Kemenag" = Tafsir Al-Wajiz
+   (Zuhaili) — TERIMA sebagai temuan lab (atribusi).** Berdasar bukti
+   verbatim 5/5 berulang (terlihat lagi di 3:3–3:4, 3:7, 3:8, 3:10,
+   3:13, 3:15); Wajiz juga meminjam verbatim dari Muntakhab (2:264,
+   2:265, 2:269). Konfirmasi cetakan tetap verifikasi lanjutan, bukan
+   penghalang pencatatan.
+6. **F6 Waqf Bimas tukar — 7 di 3:6–10, 6 di 3:11–15 (D-2175, D-2316)
+   — TAHAN DRAF.** Perlu cek cetakan Mushaf Standar Indonesia.
+7. **F7 Interpretasi pasangan muʿānaqah 3:7 (D-2177) — TAHAN DRAF.**
+   Dua bacaan waqf terkenal; perlu cek cetakan Mushaf Standar Indonesia.
+8. **F8 Qiraat selain Hafs DRAF + rasm imla'i belum diputuskan (D-2108,
+   status berdiri) — TAHAN DRAF.** Qiraat selain Hafs seluruhnya DRAF
+   tanpa tabel varian dari ingatan/agregator; rasm Utsmani lapis utama,
+   imla'i belum diputuskan.
+
+### Catatan koordinator — batas Juz 4 menurut cetakan Hamka (2026-12-01, dossier 3:91–95 §9.2 butir 8)
+
+- **Pembagian juz Hamka vs standar:** cetakan Tafsir Al-Azhar memulai Juz 4
+  pada **3:92** ("Ayat 92 hingga 200"; Muqaddimah Juz 4 sesudah ujung ayat 91
+  — terverifikasi dari hamka-3-91-95.txt), sedangkan mushaf standar
+  (Tanzil/QC/AQC) memulai Juz 4 pada **3:93** (penanda ۞ di awal 3:93).
+  **Peta mushaf lab memakai batas standar** (Juz 3 berakhir 3:92, total Juz 3
+  FINAL = 2.622 token); bacaan Hamka dicatat berlabel sebagai varian
+  cetakan, bukan sebagai batas lab. Muqaddimah Juz 4 (10.644 kar) tercatat
+  di dossier 3:91–95 (posisinya di segmen 91) dan dirujuk ulang di dossier
+  3:96–100.
