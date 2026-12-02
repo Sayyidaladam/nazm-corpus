@@ -777,13 +777,17 @@ hasilnya negatif (tidak ada peningkatan), dicatat sebagai putusan tertutup.
   QS 114 (Farrin, "Concentric Symmetry… al-Fātiḥa, al-Raḥmān, and al-Nās",
   Baalbaki ed. 2014) masih (b) — artikel belum dibaca. Rute: baca AI 25–26 +
   artikel Baalbaki (cek gratis; bila tidak ada, ILL).
-- **QS 75 / 76 — rentang HO direkonstruksi dari prosa + batas Quran Architecture;
-  verifikasi visual diagram HO masih tertunda — kelas (a) dengan rute browser.**
-  QS 75: B′ = 22–35, A′ = 36–40 sudah dikoreksi dari diagram (bukan 22–30/31–40);
-  QS 76: 5/5 segmen + pusat C 7–10 TERKONFIRMASI dari diagram. Yang tertunda:
-  verifikasi visual LANGSUNG atas diagram HO (bukan hanya prosa + QA) untuk
-  menutup utang verifikasi sepenuhnya. Rute: tugas browser live ke
-  heavenlyorder.app/surah/75 dan /surah/76 (baca diagram visual).
+- **QS 75 / 76 — rentang HO direkonstruksi dari prosa + batas Quran Architecture; verifikasi visual
+  diagram HO QS 75 LUNAS 2026-12-02 — kelas (a) dengan rute browser.** QS 75: B′ = 22–35, A′ = 36–40
+  sudah dikoreksi dari diagram (bukan 22–30/31–40); QS 76: 5/5 segmen + pusat C 7–10 TERKONFIRMASI
+  dari diagram. Verifikasi visual LANGSUNG atas diagram HO QS 75 sudah dilakukan (cek live browser
+  parent, Rabu 2026-12-02 09:04–09:06 PST, tugas `browser-task:304188cf-0d13-59ac-ac09-c415c2166ff0`):
+  **LULUS PENUH V1–V10** — diagram menunjukkan A 1–6 / B 7–15 / C 16–19 / C′ 20–21 / B′ 22–35 /
+  A′ 36–40 (cermin, pasangan terdalam C/C′ 16–21, tanpa pusat tunggal), cocok persis dengan model live
+  `qiyamah` pasca-R5; Gerbang A lolos (R5 sudah mendarat); kontrol negatif `qiyamahSRA` tidak berubah;
+  regresi "pusat 12–19" lolos; kontrol QS 76 lolos; bukti PDF tersimpan (444.752 byte). Laporan
+  penutup: `hidden_files/verifikasi-visual-ho-qs75-2026-12-02.md`. [LUNAS per §9A 141; §23 sendiri
+  TIDAK tertutup — butir lain tetap terbuka.]
 - **QS 91 — rincian buku hlm. 144–153 tertahan — kelas (c).** Model AyahGuide DRAF
   (A 1–6 / B 7–8 / C 9–10 poros / B′ 11–13 / A′ 14–15; jangkar s-w-y 91:7 ↔
   91:15); HO konvergen (pusat sama: jiwa). Rincian buku yang dirujuk dossier

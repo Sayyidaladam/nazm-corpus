@@ -11,6 +11,8 @@
 
 **Pembaruan — 2026-12-02 (persetujuan pengguna):** butir 12 (MIDEO 22, QS 91) ditambah. Judul artikel dan paginasi terkonfirmasi dari catatan kaki Cuypers sendiri (AnIsl 34 cat. 8 → hlm. 111–115 untuk QS 91; AnIsl 35 cat. 1 → hlm. 107–111 untuk bagian Yusuf).
 
+**Pembaruan — 2026-12-02 (persetujuan pengguna, §9A 140):** butir 13 (Farrin/Baalbaki 2014, QS 114) ditambah. Cek Wayback Gelombang 6 Tim B GAGAL/TIDAK DAPAT DITENTUKAN (bukan bukti tidak ada snapshot); tautan AUB 404 terverifikasi ulang 2026-12-02. Jalur utama: Jafet Library, AUB; prioritas 2 (klaster QS 91/114).
+
 ---
 
 ## 1. Cuypers, *The Banquet* — Bab 5 dan Bab 13
@@ -128,6 +130,15 @@
 - **Alasan:** Validasi primer model QS 91 al-Shams untuk lab geometri. Dari primer Cuypers yang sudah terbaca penuh (AnIsl 34 §2 dan AnIsl 35 §10.2) hanya pusat 9–10 yang terkonfirmasi; pembagian luar model live bersumber pada AyahGuide. QS 91 tetap DRAF sampai MIDEO 22 terbaca (§9A butir 103).
 - **Catatan:** Tidak ditemukan salinan gratis (lead Gelombang 1, 2026-12-01). Judul + paginasi terkonfirmasi dari catatan kaki Cuypers sendiri: AnIsl 34 cat. 8 merujuk artikel ini, hlm. 111–115, sebagai analisis QS 91 yang sudah diterbitkan di tempat lain ("Une analyse rhétorique de la sourate 91 ayant déjà été publiée ailleurs"); AnIsl 35 cat. 1 merujuk artikel yang sama, hlm. 107–111, untuk bagian Yusuf. Jadi artikel mencakup Yusuf (107–111) dan QS 91 (111–115).
 
+## 13. Farrin, "Concentric Symmetry in the Qur'an" — Occasional Paper AUB 2014 (QS 114)
+
+- **Judul:** "Concentric Symmetry in the Qur'an: Suras al-Fatiha, al-Rahman, and al-Nas"
+- **Pengarang:** Raymond K. Farrin
+- **Penerbit/tahun:** Dalam Ramzi Baalbaki (ed.), *Margaret Weyerhaeuser Jewett Chair of Arabic Occasional Papers*, American University of Beirut, 2014, hlm. 1–24. (Makalah kuliah dari kuliah 21 Nov 2013, diselenggarakan bersama oleh Sheikh Zayid bin Sultan al Nahyan Chair in Islamic Studies dan Margaret Weyerhaeuser Jewett Chair of Arabic.)
+- **Bagian yang dibutuhkan:** Makalah lengkap hlm. 1–24; khususnya analisis al-Nas (QS 114) — petunjuk lama: hlm. 5 makalah merangkum komunikasi pribadi Omer Abid, 12 Sep 2013.
+- **Alasan:** Validasi primer klaim cincin internal QS 114 (al-Nas) untuk lab geometri. Klaim ini TETAP TERBLOKIR (§9A 137, disetujui pengguna 2026-12-02 08:48 PST); tanpa bacaan primer atas makalah ini, klaim tidak dapat dicatat maupun dinaikkan statusnya.
+- **Catatan:** Tautan PDF AUB (`https://www.aub.edu/fas/jewett-chair/papers/Documents/concentric-symmetry-in-the-quran-suras%20al-fatiha,%20al-rahman%20and%20al-nas.pdf`) 404, terverifikasi ulang 2026-12-02 lewat tombol "Download lecture" di halaman occasional papers AUB. Cek Wayback Gelombang 6 Tim B (2026-12-02) GAGAL/TIDAK DAPAT DITENTUKAN: Availability API dan CDX API tidak dapat dikueri (tool memotong parameter `url=`); timemap dan redirect snapshot `/web/2020id_/…` dijawab archive.org dengan HTTP 403; pencarian web tidak menemukan tautan snapshot terindeks. 12 rute alternatif sebelumnya nol berhasil (Gelombang 5 Tim C). **Jalur paling menjanjikan: Jafet Library, AUB** — penerbitnya AUB sendiri; perpustakaan induknya paling mungkin menyimpan salinan cetak/arsip occasional paper ini. (Ditambahkan atas persetujuan pengguna 2026-12-02, §9A 140.)
+
 ---
 
 ## Ringkasan prioritas
@@ -135,7 +146,7 @@
 | Prioritas | Butir | Mengapa |
 |---|---|---|
 | 1 | 1 (Banquet) + 8 (Abdel Haleem 2008) + 9 (Archer) | Banquet naik ke prioritas 1 [KOREKSI 2026-12-01]: berkas Arab ternyata PARSIAL, jadi ILL satu-satunya jalur ke Bab 5 + Bab 13 (celah lama QS 5); 8 + 9 penentu pusat QS 57, keduanya kecil/sempit (7 hlm. / 11 hlm.) |
-| 2 | 2 (Apocalypse) + 12 (MIDEO 22) | QS 91 — analisis buku (hlm. 144–153) + analisis rinci artikel MIDEO 22 (hlm. 111–115) |
+| 2 | 2 (Apocalypse) + 12 (MIDEO 22) + 13 (Farrin/Baalbaki 2014) | QS 91 — analisis buku (hlm. 144–153) + analisis rinci artikel MIDEO 22 (hlm. 111–115); QS 114 — makalah Farrin/Baalbaki 2014 (hlm. 1–24) |
 | 3 | 4 (Ernst) + 5 (Neuwirth) + 6 (Zahniser) + 7 (Alhassen) | Validasi primer QS 60 dan QS 19 |
 | 4 | 3 (Divine Speech) | Menyelesaikan sengketa atribusi QS 108 dan varian QS 85 |
 | 5 | 10 (MIDÉO 23) + 11 (MIDEO 25–26) | Validasi primer Cuypers QS 105–114 dan QS 112 (artikel AnIsl 33/34/35/37 sudah gratis; dua ini satu-satunya yang tersisa dari seri Cuypers) |

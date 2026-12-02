@@ -50,7 +50,7 @@ ringkasan isi DRAF); koroborasi *Luqmān* 26 (1997) hlm. 37–74 belum ditemukan
 
 ## 2. QS 96 Al-'Alaq — tiga sumber dibaca penuh; KASUS DIPERSELISIHKAN, tanpa model utama ⚠️
 
-**Status kini (live):** DRAF parsial + varian Zellentin ditahan (§9A butir 19) — **tidak berubah**.
+**Status kini (live):** dua varian DRAF masuk live (§9A 40); atribusi `alaqCuypers` TERVALIDASI, skema tetap DRAF (§9A 81); varian Zellentin ditahan (§9A 19); tanpa model utama — [diperbarui Gelombang 6 atas §9A 40/81].
 
 ### 2a. Zellentin 2021, Bab 3 — dibaca penuh
 **Sumber:** Holger M. Zellentin, "Beyond Ring Composition: A Comparison of Formal Features
@@ -90,17 +90,19 @@ teori umum, bukan analisis QS 96. Analisis QS 96 Cuypers yang benar: **bab Gorgi
 the Comforter*, hlm. 343–370 (analisis hlm. 348–362); juga *The Composition of the Qur'an*,
 hlm. 162–66 — dikonfirmasi bibliografi almuslih
 (`https://almuslih.org/studies-by-quranic-sura/`, bagian 96). Salinan ResearchGate
-ditemukan lewat pencarian, **tidak dibuka/dibaca**. Skema Cuypers QS 96 diketahui putaran
-ini hanya lewat dua ringkasan sekunder independen yang bersesuaian (Zellentin + Asnawi §3/
-Tabel 8); **primer tidak dibaca langsung**.
+**dibuka dan dibaca penuh 2.128/2.128 baris, 2026-12-02 (§9A 71)**. Skema Cuypers QS 96
+kini terverifikasi dari primer (tripartisi 1–5/6–8/9–19; poros ay. 14); ringkasan
+Zellentin + Asnawi §3/Tabel 8 tetap tercatat sebagai dua saksi sekunder yang bersesuaian.
+[Koreksi Gelombang 6 Tim A atas keadaan putaran 2026-12-01; teks lama tersimpan verbatim di laporan ini §4.]
 
 ### 2d. Verdict QS 96
 **Tidak ada payload untuk satu model cincin.** Rekomendasi (dossier lengkap di
 `validasi-menyeluruh-riset-qs96.md` §5): masukkan dua varian DRAF — `alaqAsnawi`
 (primer dibaca penuh; paralel 1–8/9–19, bukan cincin, `pivotIndex: -1`) dan
-`alaqCuypers` (konsentris 1–5/6–8/9–19, poros ay. 14; berlabel "primer tidak dibaca
-langsung putaran ini; skema via Zellentin + Asnawi") — **atau tahan keduanya** sampai
-bab Gorgias 2012 dibaca dan keputusan ambang SRA diambil. Blok JS kedua varian sudah
+`alaqCuypers` (konsentris 1–5/6–8/9–19, poros ay. 14; primer dibaca penuh 2026-12-02,
+§9A 71; atribusi TERVALIDASI, skema tetap DRAF, §9A 81) — [usulan putaran 2026-12-01
+ini sudah DIPUTUSKAN (§9A 40: kedua varian masuk live sebagai DRAF); syarat "tahan
+sampai dibaca" dan ambang SRA kini terpenuhi (§9A 71; P-01/§9A 39)]. Blok JS kedua varian sudah
 ditulis dan terverifikasi (`node --check` lolos; tiling 1–19; `ar` 4/4 dan 3/3
 byte-identik vs Tanzil). Arab formal terverifikasi vs Tanzil (iqra' 1, 3; kallā 6, 15, 19;
 ara'ayta 9, 11, 13; r-'-y 7, 9, 11, 13, 14; inklusio 1/19). Masih terbuka: mikro-cincin
@@ -230,7 +232,7 @@ tidak menggantikan tabel BAB IV (hlm. 64 dan 82).
 | Butir | Verdict | Payload / tindak lanjut |
 |---|---|---|
 | QS 74 Cuypers 2014 | ✅ Terverifikasi; AXA', pusat ay. 31 | Payload siap (`payload-prototipe-qs74-cuypers-2026-12-01.md`); DRAF; hero 112→113 (114 dgn QS 69) |
-| QS 96 | ⚠️ Diperselisihkan; tanpa model utama | Dossier + 2 blok JS usulan DRAF (`validasi-menyeluruh-riset-qs96.md`); **perlu keputusan pengguna**; koreksi sitasi StRBS 20 → bab Gorgias 2012 |
+| QS 96 | ⚠️ Diperselisihkan; tanpa model utama | Dossier + 2 blok JS usulan DRAF (`validasi-menyeluruh-riset-qs96.md`); keputusan pengguna sudah ada (§9A 40/81); koreksi sitasi StRBS 20 → bab Gorgias 2012 sudah diterapkan (§9A 135) |
 | QS 69 Cuypers 2024 | ✅ Terverifikasi kata-per-kata vs HTML terbuka | Payload siap (`payload-prototipe-qs69-cuypers-2026-12-01.md`); TERVALIDASI atribusi; PENAMBAHAN; hero 112→113 (114 dgn QS 74) |
 | Mu'minun A-10 | ✅ Terkonfirmasi sesuai A-10 | Tanpa payload; tanpa koreksi |
 | QS 77 BAB IV | ✅ Tidak tersedia gratis; kelas (c) | Hubungi penulis/pembimbing atau perpustakaan UIN Suka |
@@ -238,8 +240,10 @@ tidak menggantikan tabel BAB IV (hlm. 64 dan 82).
 **Pertanyaan terbuka untuk pengguna:**
 1. **QS 96:** masukkan varian DRAF `alaqAsnawi` dan/atau `alaqCuypers` (lihat dossier §5),
    atau tahan keduanya sampai bab Gorgias 2012 dibaca + keputusan ambang SRA diambil?
+   [DIPUTUSKAN: kedua varian masuk live sebagai DRAF (§9A 40); bab Gorgias 2012 dibaca penuh 2026-12-02 (§9A 71); ambang SRA terpenuhi (P-01/§9A 39).]
 2. **Kebijakan ambang SRA (B-06 / inventaris C §0.2):** apakah satu sumber primer / artikel
    SRA *peer-reviewed* yang dibaca penuh cukup untuk TERVALIDASI (atribusi)? Keputusan ini
    sekaligus menentukan nasib QS 74 (naik dari DRAF), QS 96 Asnawi, dan butir QS 75/15/51/68.
+   [DIPUTUSKAN: ya — satu artikel SRA peer-reviewed yang dibaca penuh cukup untuk TERVALIDASI (atribusi) (P-01/§9A 39).]
 3. **Koreksi inventaris C §19:** catat bahwa StRBS 20 bukan sumber QS 96 Cuypers
    (sumber benar: bab Gorgias 2012, hlm. 343–370; bibliografi almuslih menulis paginasi terpotong 348–370).
