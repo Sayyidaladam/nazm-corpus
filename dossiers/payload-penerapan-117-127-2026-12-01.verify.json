@@ -1,0 +1,368 @@
+{
+ "ops": [
+  {
+   "id": "117-qiyamahSRA-mapstatus",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-title-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-title-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-title-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-btn-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-btn-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-btn-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-btn-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "117-qiyamahSRA-modelnames",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-mapstatus",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-title-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-title-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-title-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-btn-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-btn-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-btn-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-btn-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "127-maryamGokkir-modelnames",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "119-muddaththirCuypers-note-tail-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "119-muddaththirCuypers-note-tail-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "119-muddaththirCuypers-note-tail-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-mapstatus",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-title-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-title-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-title-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-source-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-source-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-source-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-head-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-head-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-head-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-point1-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-point1-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-point1-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-tail-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-tail-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-note-tail-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-btn-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-btn-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-btn-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-btn-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "120-naziat-modelnames",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-insert",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-btn-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-btn-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-btn-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-btn-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "123-ikhlasCuypers-modelnames",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-stat1-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-stat1-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-stat1-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-stat1-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-num",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmSub-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmEsub-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-laySub-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-sec4-html",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-laySub-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-sec4-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmSub-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmEsub-id",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-laySub-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-sec4-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmSub-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmEsub-en",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-laySub-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-sec4-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmSub-ar",
+   "old_count_live": 1,
+   "ok": true
+  },
+  {
+   "id": "118-hero-mmEsub-ar",
+   "old_count_live": 1,
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "mirror_counts": {
+  "validated_unquoted": 44,
+  "validated_quoted": 5,
+  "validatedAttr": 4,
+  "mixed": 2,
+  "draft_explicit": 7,
+  "mapStatus_total": 62,
+  "top_keys": 118,
+  "ikhlasCuypers": 7,
+  "hero_118": 1,
+  "hero_117_left": 0
+ },
+ "notes": [
+  "Arab live ikhlas 112:1-4 == Tanzil mentah (byte-exact) — dipakai untuk blok ikhlasCuypers, BUKAN bentuk NFC draf tim.",
+  "stat1 lama: kepala QS 92/79-84 terkonfirmasi di 4 tempat (HTML + ID/EN/AR); '85–116' TIDAK ada di stat1 live — kepala gelombang 1 memang belum pernah diterapkan.",
+  "Butir 123: Arab blok baru = byte Tanzil (dari segmen live ikhlas); ID 112:3 'tiada'->'tidak', ID 112:4 'seorang pun'->'sesuatu pun' (cek Kemenag 2019 daring); EN cocok Saheeh; butir (7) AR-draf ditambahkan ke modelNote."
+ ],
+ "total_ops": 69
+}

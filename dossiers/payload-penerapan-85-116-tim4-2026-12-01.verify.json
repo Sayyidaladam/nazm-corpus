@@ -1,0 +1,29 @@
+{
+ "ops_total": 135,
+ "mapStatus_validated_live": 24,
+ "mapStatus_validated_mirror": 32,
+ "ring_keys": 117,
+ "hero117_mirror": 1,
+ "pivot_identical": true,
+ "pivotPair_identical": true,
+ "segments_identical": true,
+ "ring_for_surah_identical": true,
+ "node_check_live": true,
+ "node_check_mirror": true,
+ "changed_live_lines": 59,
+ "inserted_lines": 8,
+ "notes": [
+  "adiyat: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "takathur: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "asr: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "humazah: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "99-101: pernyataan BUKAN cincin SUDAH ADA di modelNote live (adiyat/takathur/asr); 102: konsentris + pusat ay. 5 + Neuwirth hlm. 233 SUDAH ADA — tanpa penggantian baru.",
+  "111: diskrepansi S15 89-96 vs 88-96, caveat paginasi naskah ≠ VoR, Table 1 SUDAH ADA di modelNote live — tanpa penggantian baru.",
+  "110: dissent Zellentin SUDAH ADA di modelNote live — tanpa penggantian baru.",
+  "114: klaim 'atribusi TERVALIDASI' ADA 2x per bahasa di maryamCZ (source + modelNote head) — dipersempit (Bagian C).",
+  "layBadge Lapisan Munasabah (5 TERVALIDASI · 2 DRAF, rantai al-Gharnathi + pasangan 19↔42) TIDAK disentuh: itu lencana lapisan munasabah, bukan model cincin; frasa '5 lapisan TERVALIDASI' di riwayat keputusan §9A 31 adalah catatan historis — tidak diubah.",
+  "115: source + modelNote muddaththirCuypers TIDAK diubah — keduanya sudah menyatakan atribusi TERVALIDASI (source: 'atribusi TERVALIDASI, skema DRAF'; modelNote: 'Atribusi TERVALIDASI (PDF StRBS 37 dibaca penuh); skema tetap DRAF'). CATATAN UNTUK KOORDINATOR (di luar cakupan): ekor modelNote masih berbunyi 'keputusan pengguna atas pertanyaan B-06 ... masih menunggu' — bertentangan dengan §9A 38 yang sudah memutuskan atribusi TERVALIDASI; perlu putusan terpisah, bukan payload ini.",
+  "116: modelNote buruj TIDAK diubah — sudah menyatakan atribusi TERVALIDASI ('Status pusat 10–11 TIDAK berubah: TERVALIDASI sebagai atribusi Cuypers ...').",
+  "114: TIDAK ada perubahan judul/tombol/MODEL_NAMES/mapStatus — tetap (DRAF). CATATAN ATRIBUSI PENTING di tengah modelNote (keputusan BUKU 2024 mengadopsi Blachère, bukan Zahniser 2021; bab analisis TIDAK termasuk pratinjau) sudah benar dan TIDAK diubah."
+ ]
+}

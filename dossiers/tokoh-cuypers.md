@@ -17,7 +17,7 @@
 | 6 | "Structures rhétoriques dans le Coran… sourate Joseph…", MIDÉO 22 (1995), hlm. 107–195; diperbarui "Structure et interprétation de la sourate Joseph", RBS XI (2017), hlm. 295–309 | QS 12 | Cermin (bukan konsentris berpivot): ABCDEF/F′E′D′C′B′A′ — menurut ringkasan Qureshi 2017 atas Cuypers | **b — butuh baca primer dulu** (rentang ayat per huruf belum terverifikasi dari primer; lab SUDAH memakai Qureshi 2017 7-bagian sebagai TERVALIDASI — Cuypers hanya varian, jangan ganti) |
 | 7 | "Une brève présentation de l'« Analyse rhétorique »… L'exemple de la Fâtiha" (IDEO, 5 hlm., tanpa tahun) + wawancara Alukah | QS 1 | Konsentris tunggal, pusat **1:5** ("Hanya Engkaulah yang kami sembah…"); A 1–4 / X 1:5 / A′ 1:6–7 (pembacaan Alukah) | **b — varian, jangan timpa** (lab SUDAH TERVALIDASI model Farrin 2014: dua cincin kecil + pivot 1:5 — Cuypers dicatat sebagai varian saja) |
 | 8 | "Une Lecture rhétorique et intertextuelle de la sourate al-Ikhlās", MIDÉO 25–26 (2004), hlm. 141–175 | QS 112 | Analisis retoris + intertekstual atas 4 ayat; skema rentang ayat belum diekstrak | **b — butuh baca primer dulu** |
-| 9 | "L'analyse rhétorique face à la critique historique… L'exemple de la sourate 96", Gorgias 2012, hlm. 371–398; dan "Une lecture de la sourate 96", Albin Michel 2011, hlm. 139–157 | QS 96 | Analisis retoris QS 96 sebagai jawaban atas Wansbrough & Lüling; tafsir *iqra'* sebagai seruan salat (bukan perintah membaca) — **diperdebatkan** (Asnawi 2021 menganalisis ulang; Zellentin 2019/2021) | **b — butuh baca primer dulu, dengan catatan sengketa** |
+| 9 | "L'analyse rhétorique face à la critique historique… L'exemple de la sourate 96", Gorgias 2012, hlm. 343–370; dan "Une lecture de la sourate 96", Albin Michel 2011, hlm. 139–157 | QS 96 | Analisis retoris QS 96 sebagai jawaban atas Wansbrough & Lüling; tafsir *iqra'* sebagai seruan salat (bukan perintah membaca) — **diperdebatkan** (Asnawi 2021 menganalisis ulang; Zellentin 2019/2021) | **a — siap (primer dibaca penuh 2026-12-02; atribusi TERVALIDASI, skema tetap DRAF, sengketa tetap dicatat; versi Albin Michel 2011 belum dibaca)** |
 | 10 | "Un guide avancé pour l'analyse rhétorique du Coran: L'énigmatique sourate 67 al-Mulk" — **BELUM TERBIT** (bibliografi 17.04.2026: "je ne sais pas encore où publier", Inggris & Prancis) | QS 67 | Tidak ada skema yang bisa dikutip | **c — hanya catatan penelitian** (PENTING: prototipe lab menandai QS 67 DISPUTED; Cuypers sendiri menyebutnya "énigmatique" — jangan pakai sebagai jalan pintas) |
 | 11 | Seri AnIsl 33 (QS 99–104, 1999), 34 (QS 92–98, 2000), 37 (QS 81–84, 2003) + MIDÉO 23 (QS 105–114, 1997) | QS 81–114 | Artikel asal yang kemudian direvisi menjadi *A Qur'anic Apocalypse*; AnIsl terbuka penuh di IFAO | **a (AnIsl) / b (MIDÉO 23)** — pakai *Apocalypse* sebagai kanonik, artikel sebagai primer terbuka |
 | 12 | "Une analyse rhétorique du début et de la fin du Coran", *Acta Orientalia Belgica* (2004), hlm. 233–272 | QS 1 & 113–114 | Perbandingan Fatihah dengan Mazmur (khususnya Mzm 1), dan awal–akhir Qur'an; bukan skema cincin surah tunggal | **c — hanya catatan penelitian** (relevan untuk kaitan awal–akhir, bukan model geometri) |
@@ -109,10 +109,10 @@ Dari *The Composition of the Qur'an* (2012; Inggris 2015) dan wawancara Alukah (
 ### 7.3 QS 112 al-Ikhlāṣ — MIDÉO 25–26 (2004) (peringkat b)
 - "Une Lecture rhétorique et intertextuelle de la sourate al-Ikhlās", hlm. 141–175. Analisis retoris + intertekstual atas 4 ayat (15 kata). Skema rentang ayat belum diekstrak — surah 4 ayat hampir pasti dianalisis pada tingkat anggota/segmen, bukan cincin surah-utuh; jangan klaim "cincin QS 112" sebelum baca primer. Akses MIDÉO/Peeters belum terverifikasi terbuka.
 
-### 7.4 QS 96 al-ʿAlaq — Gorgias 2012 & Albin Michel 2011 (peringkat b, sengketa)
-- "L'analyse rhétorique face à la critique historique de J. Wansbrough et de G. Lüling. L'exemple de la sourate 96", dalam *The Coming of the Comforter* (Gorgias, 2012), hlm. 371–398; versi pendek "Une lecture de la sourate 96" dalam *La lecture insistante. Autour de Jean Bollack* (Albin Michel, 2011), hlm. 139–157.
-- Isi yang terkonfirmasi: Cuypers memakai QS 96 untuk membantah rekonstruksi Lüling; ia menafsir *iqraʾ* (96:1) bukan sebagai perintah membaca dan bukan pula sebagai penanda wahyu pertama, melainkan seruan salat — tafsir yang didasarkan pada struktur konsentris surah (menurut ringkasan Al Quds 8.2, 2024, atas *A Qur'anic Apocalypse* hlm. 186, 196–197). Tafsir ini **diperdebatkan**: Asnawi (2021, *Quranica* 13.1) menganalisis ulang QS 96 dengan metode yang sama dan menemukan masalah ilmiah; Zellentin membandingkan QS 96 dengan Bavli Bava Batra 8a.
-- QS 96 juga tercakup dalam *Apocalypse* (Sequence 2, QS 95–96). Peringkat b; masuk prototipe hanya sebagai DRAF dengan catatan sengketa, setelah baca primer.
+### 7.4 QS 96 al-ʿAlaq — Gorgias 2012 & Albin Michel 2011 (peringkat a, sengketa — primer Gorgias dibaca penuh 2026-12-02; Albin Michel 2011 belum dibaca)
+- "L'analyse rhétorique face à la critique historique de J. Wansbrough et de G. Lüling. L'exemple de la sourate 96", dalam *The Coming of the Comforter* (Gorgias, 2012), hlm. 343–370; versi pendek "Une lecture de la sourate 96" dalam *La lecture insistante. Autour de Jean Bollack* (Albin Michel, 2011), hlm. 139–157.
+- Isi yang terkonfirmasi: Cuypers memakai QS 96 untuk membantah rekonstruksi Lüling; ia menafsir *iqraʾ* (96:1) bukan sebagai perintah membaca dan bukan pula sebagai penanda wahyu pertama, melainkan seruan salat — tafsir yang didasarkan pada struktur konsentris surah (kini terkonfirmasi dari primer Gorgias 2012, dibaca penuh 2026-12-02 — §9A 71: *iqra'* = "invoque/appelle"; sebelumnya hanya lewat ringkasan Al Quds 8.2, 2024, atas *A Qur'anic Apocalypse* hlm. 186, 196–197). Tafsir ini **diperdebatkan**: Asnawi (2021, *Quranica* 13.1) menganalisis ulang QS 96 dengan metode yang sama dan menemukan masalah ilmiah; Zellentin membandingkan QS 96 dengan Bavli Bava Batra 8a.
+- QS 96 juga tercakup dalam *Apocalypse* (Sequence 2, QS 95–96). Peringkat a (sengketa); SUDAH masuk prototipe sebagai varian DRAF `alaqCuypers` (§9A 40) dengan atribusi TERVALIDASI dan skema tetap DRAF (§9A 81); primer Gorgias 2012 dibaca penuh 2026-12-02.
 
 ### 7.5 QS 2:106 — satu ayat, bukan model geometri (peringkat c)
 - "Le verset de l'abrogation (2,106) dans son contexte rhétorique", dalam *Le Coran. Nouvelles approches* (CNRS Éditions, 2013), hlm. 307–328. Berguna untuk **dossier QS 2:106** (konteks retoris ayat naskh), bukan untuk Prototipe Geometri.
@@ -162,7 +162,8 @@ Struktur tingkat kelompok dalam *Apocalypse* (daftar isi Lockwood, dibaca dari P
 | MIDÉO / Peeters (MIDÉO 22, 23, 25–26, 39) | QS 12, 105–114, 112, 69 | **Belum terverifikasi terbuka** — MIDÉO 39 (QS 69) tersedia lewat draf Inggris di Academia.edu |
 | Routledge / Bloomsbury / Lockwood (berbayar) | QS 19 (2024), *Composition* (2015), *Apocalypse* (2018) | Berbayar; pratinjau *Apocalypse* (daftar isi + pengantar) terbuka di Lockwood |
 | *Luqmān* (luqman.iup.ac.ir) | QS 74 (1997), QS 55 (2002–03) | Terindeks; akses teks penuh belum terverifikasi |
-| Gorgias / Albin Michel / CNRS | QS 96, QS 2:106 | Berbayar / prosiding; belum dibaca primer |
+| Gorgias 2012 (QS 96) | QS 96 | **Dibaca penuh 2026-12-02** (ResearchGate, 2.128/2.128 baris; pengunggah tak terverifikasi — caveat provenans) |
+| Albin Michel 2011 (QS 96) / CNRS 2013 (QS 2:106) | QS 96, QS 2:106 | Berbayar / prosiding; belum dibaca primer |
 
 ## 10. Rekomendasi urutan masuk prototipe
 
@@ -173,7 +174,7 @@ Struktur tingkat kelompok dalam *Apocalypse* (daftar isi Lockwood, dibaca dari P
 5. **QS 19 (b)** — baca pratinjau Academia.edu / Routledge; masuk hanya setelah figur cincin per sekuens diekstrak dari primer.
 6. **QS 55 (b)** — verifikasi primer *Luqmān*; catat sebagai varian atas tripartit Farrin yang sudah TERVALIDASI, bukan pengganti.
 7. **QS 12 (b)** — baca MIDÉO 22/RBS XI; catat sebagai varian cermin atas Qureshi 2017 yang sudah TERVALIDASI.
-8. **QS 112, QS 96 (b)** — baca primer; QS 96 dengan catatan sengketa.
+8. **QS 112 (b)** — baca primer. **QS 96 (a, sengketa)** — primer Gorgias 2012 SUDAH dibaca penuh 2026-12-02; varian DRAF sudah masuk live dengan atribusi TERVALIDASI (§9A 81); Albin Michel 2011 belum dibaca.
 9. **QS 67 (c)** — **jangan disentuh** sampai panduan lanjutan Cuypers terbit dan bisa dibaca.
 
 ## 11. Yang TIDAK ditemukan / batas riset ini

@@ -87,7 +87,7 @@ La sourate 1, al-Fatiha, et la sourate 96, al-'Alaq") **tidak terkonfirmasi**.
 "La rhétorique sémitique dans le Coran" adalah **StRBS 27b (13.07.2016)** — survei
 teori umum, bukan analisis QS 96. Analisis QS 96 Cuypers yang benar: **bab Gorgias 2012**,
 "L'analyse rhétorique de la sourate 96", dalam Segovia & Lourié (eds.), *The Coming of
-the Comforter*, hlm. 343–367 (analisis hlm. 348–362); juga *The Composition of the Qur'an*,
+the Comforter*, hlm. 343–370 (analisis hlm. 348–362); juga *The Composition of the Qur'an*,
 hlm. 162–66 — dikonfirmasi bibliografi almuslih
 (`https://almuslih.org/studies-by-quranic-sura/`, bagian 96). Salinan ResearchGate
 ditemukan lewat pencarian, **tidak dibuka/dibaca**. Skema Cuypers QS 96 diketahui putaran
@@ -242,4 +242,4 @@ tidak menggantikan tabel BAB IV (hlm. 64 dan 82).
    SRA *peer-reviewed* yang dibaca penuh cukup untuk TERVALIDASI (atribusi)? Keputusan ini
    sekaligus menentukan nasib QS 74 (naik dari DRAF), QS 96 Asnawi, dan butir QS 75/15/51/68.
 3. **Koreksi inventaris C §19:** catat bahwa StRBS 20 bukan sumber QS 96 Cuypers
-   (sumber benar: bab Gorgias 2012, hlm. 348–370).
+   (sumber benar: bab Gorgias 2012, hlm. 343–370; bibliografi almuslih menulis paginasi terpotong 348–370).

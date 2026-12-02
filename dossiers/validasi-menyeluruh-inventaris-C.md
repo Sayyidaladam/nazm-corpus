@@ -36,12 +36,12 @@ Rincian tally live: `hidden_files/validasi-menyeluruh-inventaris-prototipe.md`.
    hanya di gambar). Tinggal dibaca penuh → masuk sebagai DRAF (atribusi
    TERVALIDASI) + catat dukungan Neuwirth atas pembagian 1–10/11–48/49–55 yang
    dikutip artikel itu (hlm. 3).
-2. **QS 96 (butir 19)** — tiga posisi, dua di antaranya gratis: StRBS 20 Cuypers
-   ("La rhétorique sémitique dans le Coran. La sourate 1, al-Fatiha, et la
-   sourate 96, al-'Alaq", gratis di situs StRBS yang sama) + Bab 3 Zellentin
+2. **QS 96 (butir 19)** — tiga posisi: Cuypers, bab Gorgias 2012 ("L'analyse
+   rhétorique de la sourate 96", hlm. 343–370, analisis 348–362; dibaca penuh
+   2026-12-02, §9A 81 — BUKAN "StRBS 20", koreksi §9A 135) + Bab 3 Zellentin
    (2021, open-access menurut dossier) + Asnawi, QURANICA 13/1 (2021), jurnal
-   Indonesia (gratis). Tinggal dibaca ketiganya → putusan pengguna atas kasus
-   diperdebatkan.
+   Indonesia (gratis). Ketiganya sudah dibaca penuh; kasus diperdebatkan —
+   putusan pengguna atas label tampilannya.
 3. **QS 23 Mu'minun (butir 3)** — subdivisi internal Part II (64–108) + pasangan
    mikro C/C' dapat dibaca dari PDF Robinson 2000 yang sama yang sudah dibaca
    penuh; teks penuh terindeks gratis di Academia.edu (terverifikasi lewat
@@ -531,25 +531,37 @@ Jangan diputuskan per surah secara diam-diam.
 
 ## 19. QS 96 Al-'Alaq — model parsial DRAF — kelas (a) ★
 
-- **Status kini (live):** DRAF (satu model; struktur diperdebatkan). Mikro-cincin
-  96:1–5 (simetri ritmis jumlah suku kata) menurut Robinson, *Discovering the
-  Qur'an* (2004) hlm. 10 — belum dibaca langsung. Skema makro: A 1–5 ↔ A′ 19
-  (sujud dan mendekatlah); tengah B/B′ = perilaku durhaka yang sombong (rentang
-  tidak terverifikasi).
+- **Status kini (live):** DRAF — DUA varian DRAF tanpa model utama (`alaqAsnawi`
+  + `alaqCuypers`, §9A 40); atribusi `alaqCuypers` TERVALIDASI (§9A 81), skema
+  tetap DRAF (diperselisihkan Zellentin + Asnawi). Mikro-cincin 96:1–5
+  (simetri ritmis jumlah suku kata) menurut Robinson, *Discovering the Qur'an*
+  (2004) hlm. 10 — belum dibaca langsung. Skema makro: A 1–5 ↔ A′ 19 (sujud
+  dan mendekatlah); tengah B/B′ = perilaku durhaka yang sombong (rentang tidak
+  terverifikasi).
 - **Jenis sumber:** TIGA posisi bersengketa — (i) Cuypers pro-ring (*A Qur'anic
-  Apocalypse*, 2018; juga StRBS 20, "La rhétorique sémitique dans le Coran.
-  La sourate 1, al-Fatiha, et la sourate 96, al-'Alaq"); (ii) Asnawi,
+  Apocalypse*, 2018; juga "L'analyse rhétorique de la sourate 96", dalam
+  Segovia & Lourié (eds.), *The Coming of the Comforter*, Gorgias, 2012,
+  hlm. 343–370, analisis 348–362 — BUKAN "StRBS 20"; koreksi §9A 135);
+  (ii) Asnawi,
   "Re-Analyzing the Structure of Surah al-'Alaq Using SRA…", *QURANICA* 13/1
   (2021): 165–194 — mengoreksi Cuypers; (iii) Zellentin, "Beyond Ring
   Composition… Sūrat al-'Alaq (Q 96)…", dalam Klar (ed.), *Structural Dividers*
   (Routledge, 2021), Bab 3 — skeptis terhadap ring (bab open-access menurut dossier).
-- **Bukti yang sudah ada:** posisi-posisi teridentifikasi; belum ada yang dibaca
-  penuh dalam putaran ini.
-- **Yang dibutuhkan:** (a) baca ketiganya — StRBS 20 gratis di situs StRBS yang
-  sama dengan butir 15 (terverifikasi ada di daftar isi situs); Bab 3 Zellentin
-  open-access; QURANICA 13/1 jurnal UM (gratis, OJS). Lalu ajukan sebagai kasus
-  diperdebatkan (bukan konsensus) — putusan pengguna atas label tampilannya.
-- **Gratis daring?** Ya, ketiganya (per dossier; StRBS 20 terverifikasi ada).
+- **Bukti yang sudah ada:** ketiganya dibaca penuh — bab Gorgias 2012 Cuypers
+  (2.128/2.128 baris, 2026-12-02; atribusi `alaqCuypers` TERVALIDASI, §9A 81;
+  skema tetap DRAF, diperselisihkan Zellentin + Asnawi); Bab 3 Zellentin 2021
+  dan Asnawi 2021 QURANICA 13/1 (keduanya dibaca penuh; keduanya menolak/
+  mengualifikasi cincin Cuypers). Dua varian DRAF (`alaqAsnawi`, `alaqCuypers`)
+  sudah masuk prototipe tanpa model utama (§9A 40).
+- **Yang dibutuhkan:** ajukan sebagai kasus diperdebatkan (bukan konsensus) —
+  putusan pengguna atas label tampilannya. [Klaim lama "StRBS 20 gratis di
+  situs StRBS" DICABUT: StRBS 20 bukan sumber QS 96 — "La rhétorique
+  sémitique dans le Coran" adalah StRBS 27b (13.07.2016), survei teori umum,
+  bukan analisis QS 96; koreksi §9A 135.]
+- **Gratis daring?** Ya, ketiganya dibaca dari sumber gratis — bab Gorgias 2012
+  via ResearchGate (akses gratis; caveat: pengunggah belum terverifikasi,
+  §9A 81); Bab 3 Zellentin open-access; QURANICA 13/1 OJS gratis. [Klaim
+  "StRBS 20 terverifikasi ada" DICABUT — koreksi §9A 135.]
 - **Kelas: (a)**.
 
 ## 20. QS 33 Al-Ahzab — varian Skema 1 + W–AK DRAF — kelas (a) + (b)
@@ -803,7 +815,7 @@ hasilnya negatif (tidak ada peningkatan), dicatat sebagai putusan tertutup.
 |---|---|---|
 | Robinson 2000, JQS (QS 23) | YA | Teks penuh terindeks Academia.edu (cuplikan hlm. 90–92 verbatim) |
 | Cuypers dkk. 2014, StRBS 37 (QS 74) | YA | PDF teks penuh diambil langsung (1.179 baris) |
-| StRBS 20 Cuypers (QS 1 + 96) | YA (terdaftar gratis di situs StRBS) | Daftar isi situs StRBS, butir 20 |
+| Cuypers, bab Gorgias 2012 (QS 96) | YA (dibaca penuh via ResearchGate, 2.128/2.128 baris) | Bab "L'analyse rhétorique de la sourate 96", hlm. 343–370, analisis 348–362; §9A 81; BUKAN "StRBS 20" — koreksi §9A 135 |
 | Zellentin 2021 Bab 3 (QS 96) | YA (open-access menurut dossier) | Dossier model-lain-2 §3.6 |
 | Asnawi 2021, QURANICA 13/1 (QS 96) | YA | Jurnal UM, OJS gratis |
 | Asnawi 2018, Mutawatir 8/1 (QS 75) | YA | OJS UINSA + ResearchGate, sudah dibaca |

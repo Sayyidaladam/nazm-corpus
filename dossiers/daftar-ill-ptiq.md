@@ -3,9 +3,13 @@
 **Untuk:** Perpustakaan PTIQ Jakarta (layanan ILL / pinjam antar-perpustakaan)
 **Dari:** Ahmad Sayyid Al-Adam, mahasiswa S2 Ilmu Tafsir PTIQ Jakarta (ahmadsayyidaladam@mhs.ptiq.ac.id)
 **Tanggal:** 1 Desember 2026
-**Tujuan:** Validasi primer skema geometri (ring composition) Al-Qur'an untuk proyek lab korpus — penelitian tesis S2 Ilmu Tafsir. Semua permintaan di bawah ini adalah untuk keperluan riset akademik non-komersial dengan atribusi penuh.
+**Tujuan:** Validasi primer skema geometri (ring composition) Al-Qur'an untuk proyek laboratorium korpus Al-Qur'an. Semua permintaan di bawah ini adalah untuk keperluan riset akademik non-komersial dengan atribusi penuh.
 
 > Catatan: daftar ini disusun setelah pencarian jalur gratis yang legal (unggahan penulis, open access, pratinjau resmi, perpustakaan digital) pada 1 Desember 2026. Dua sumber TIDAK masuk daftar ini karena sudah ditemukan gratis: Qureshi 2017 (Academia.edu, unggahan penulis) dan Abdel Haleem 2020 (repositori SOAS). Perlego tidak dipakai karena berbayar.
+
+**Pembaruan — sapu ulang 2026-12-02 (Tim B):** tidak ada butir yang gugur. Dua butir baru ditambah (10: MIDÉO 23; 11: MIDEO 25–26). Catatan sapu ulang ditambahkan pada butir 2, 6, 7, 8, 9. Rumusan Tujuan di atas dipertahankan sesuai koreksi 2026-12-01.
+
+**Pembaruan — 2026-12-02 (persetujuan pengguna):** butir 12 (MIDEO 22, QS 91) ditambah. Judul artikel dan paginasi terkonfirmasi dari catatan kaki Cuypers sendiri (AnIsl 34 cat. 8 → hlm. 111–115 untuk QS 91; AnIsl 35 cat. 1 → hlm. 107–111 untuk bagian Yusuf).
 
 ---
 
@@ -29,6 +33,7 @@
 - **ISBN:** 9781948488013 (hardcover, 354 hlm.) atau 9781948480994 (ebook, 370 hlm.)
 - **Bagian yang dibutuhkan:** hlm. 144–163, khususnya hlm. 144–153 (analisis Sūrat al-Shams, Sūrat al-Layl, dan tautan 91↔92).
 - **Alasan:** Validasi primer model QS 91 + revisi 2018 atas proposal Prancis. QS 91 adalah satu-satunya surah Juz 'Amma yang detail analisis Cuypers-nya tidak tercakup artikel AnIsl (AnIsl 33/34/35/37).
+- **Sapu ulang 2026-12-02:** ebook JSTOR terkonfirmasi lewat katalog USF (ISBN 9781948480994; Platform/Publisher: JSTOR / Lockwood Press; hak digital: pengguna tak terbatas, unduh per bab) — butuh langganan institusi, BUKAN akses terbuka; nomor stabil JSTOR tidak ditemukan (dua pencarian). PTIQ dapat menemukannya via ISBN/judul di JSTOR. Pratinjau Google Books 80 hlm. cakupannya tetap tak terverifikasi. Tetap ILL.
 - **Alternatif yang sama sahnya:** edisi Prancis *Une apocalypse coranique*, Gabalda, Pendé, 2014, 364 hlm.; atau edisi Arab, Tafsir Center, Riyadh, 2023, ISBN 9786039192336.
 
 ## 3. *Divine Speech* — Bab 12
@@ -67,12 +72,14 @@
 - **ISBN:** 978-0-367-53737-1 (paperback) / 978-1-003-01045-6 (ebook)
 - **Bagian yang dibutuhkan:** Bab 4, hlm. 92–140 — Zahniser, A. H. Mathias, "The Miraculous Birth Stories in the Interpretation of Sūrat Maryam (Q 19)".
 - **Alasan:** Verifikasi primer varian QS 19 Zahniser.
+- **Sapu ulang 2026-12-02:** Bab 4 tetap BUKAN akses terbuka — terkonfirmasi ulang di Routledge, VitalSource, Kinokuniya, dan Google Books bahwa hanya Bab 3 dan Bab 6 yang OA ("Chapters 3 and 6 … freely available as downloadable Open Access PDFs"). Almuslih menghosting PDF Bab 3 Zellentin (sudah OA). Tetap ILL.
 
 ## 7. Alhassen 2016 — QS 19 (artikel atau Bab 3 buku)
 
 - **Pilihan utama (artikel):** Alhassen, Leyla Ozgur. "A Structural Analysis of Sūrat Maryam, Verses 1–58." *Journal of Qur'anic Studies* 18, no. 1 (2016): 92–116. DOI: 10.3366/jqs.2016.0223. ISSN 1465-3591.
 - **Alternatif (bab buku revisi):** Alhassen, Leyla Ozgur. *Qur'ānic Stories: God, Revelation and the Audience*. Edinburgh: Edinburgh University Press, 2021. Bab 3, "God, Families and Secrets in the Story of Sūrat Maryam 19:1–58", hlm. 40–74. ISBN 9781474483179 (hardback) / 9781474483186 (paperback). DOI bab: 10.1515/9781474483209-005.
 - **Alasan:** Sumber primer struktur QS 19 untuk validasi model geometri lab.
+- **Sapu ulang 2026-12-02:** tidak ditemukan rute JSTOR gratis untuk artikel 2016; laman EUP berbayar ("Get full access … purchase options"); EBSCO hanya metadata. Alternatif Bab 3 buku *Qur'anic Stories* (hlm. 40–74) terkonfirmasi isinya via resensi JQS 24(3). Tetap ILL.
 
 ## 8. Abdel Haleem 2008 — QS 57 (hanya 7 halaman)
 
@@ -81,6 +88,7 @@
 - **Jurnal:** *Journal of Qur'anic Studies* 10, no. 2 (Oktober 2008): 124–130. DOI: 10.3366/E1465359109000485. ISSN 1465-3591.
 - **Bagian yang dibutuhkan:** Salinan artikel lengkap (hanya 7 halaman), bukan seluruh volume.
 - **Alasan:** Penentu pusat QS 57 al-Hadid untuk lab geometri.
+- **Sapu ulang 2026-12-02:** tidak ditemukan rekaman repositori SOAS untuk artikel ini. Tetap ILL.
 - **Catatan sitasi:** Bukan 2009 dan bukan vol. 11 — angka "2009" di dalam string DOI menyesatkan; Crossref mencatat terbit Oktober 2008, volume 10, issue 2.
 
 ## 9. Archer, disertasi 2014 — hlm. 220–230
@@ -91,6 +99,34 @@
 - **Bagian yang dibutuhkan:** Salinan lengkap, atau minimal hlm. 220–230 (bagian pembahasan QS 57 / hlm. 225).
 - **Alasan:** Penentu pusat QS 57 al-Hadid untuk lab geometri. Perpustakaan dapat memintanya via ProQuest Dissertations / pinjaman antar-perpustakaan dari Georgetown.
 - **Catatan:** Buku revisi 2017 (*A Place Between Two Places: The Qur'ānic Barzakh*, Gorgias Press) BUKAN pengganti — paginasi berbeda, jadi hlm. 225 disertasi ≠ hlm. 225 buku.
+- **Sapu ulang 2026-12-02:** repositori Georgetown tidak ditemukan lewat pencarian; tetap ILL via ProQuest Dissertations / pinjam antar-perpustakaan dari Georgetown.
+
+## 10. Cuypers, *MIDÉO* 23 (1997) — QS 105–114
+
+- **Judul:** "Structures rhétoriques des sourates 105 à 114"
+- **Pengarang:** Michel Cuypers
+- **Jurnal/tahun:** *Mélanges de l'Institut dominicain d'études orientales* (MIDÉO) 23 (1997): 157–196.
+- **Bagian yang dibutuhkan:** Artikel lengkap (QS 105–114).
+- **Alasan:** Validasi primer skema Cuypers QS 105–114 untuk lab geometri.
+- **Catatan:** Tidak ditemukan salinan gratis (ditambahkan dari sapu ulang 2026-12-02, Tim B): tidak ada koleksi MIDEO di Persée; OpenEdition MIDEO online sejak ~2016 (vol. 23 tahun 1997 tidak ada di sana); hanya sitasi bibliografi yang ditemukan.
+
+## 11. Cuypers, *MIDEO* 25–26 (2004) — QS 112
+
+- **Judul:** "Une lecture rhétorique et intertextuelle de la sourate al-Ikhlas"
+- **Pengarang:** Michel Cuypers
+- **Jurnal/tahun:** *Mélanges de l'Institut dominicain d'études orientales* (MIDEO) 25–26 (2004): 141–175.
+- **Bagian yang dibutuhkan:** Artikel lengkap, khususnya hlm. 160–170 (perbandingan dengan teks-teks biblikal).
+- **Alasan:** Validasi primer skema Cuypers QS 112 al-Ikhlas untuk lab geometri.
+- **Catatan:** Tidak ditemukan PDF gratis (ditambahkan dari sapu ulang 2026-12-02, Tim B). Artikel ini dirujuk Cuypers sendiri di Gorgias 2012, catatan kaki 43 (hlm. 160–70) — keberadaan + paginasi terkonfirmasi dari primer. Sitasi yang benar: MIDEO 25–26, bukan "Annales islamologiques (MIDÉO)".
+
+## 12. Cuypers, *MIDEO* 22 (1995) — QS 91
+
+- **Judul:** "Structures rhétoriques dans le Coran, une analyse structurelle de la sourate 'Joseph' et de quelques sourates brèves"
+- **Pengarang:** Michel Cuypers
+- **Jurnal/tahun:** *Mélanges de l'Institut dominicain d'études orientales* (MIDEO) 22 (1995).
+- **Bagian yang dibutuhkan:** Artikel lengkap (hlm. 107–115); khususnya hlm. 111–115 (analisis rinci QS 91 al-Shams).
+- **Alasan:** Validasi primer model QS 91 al-Shams untuk lab geometri. Dari primer Cuypers yang sudah terbaca penuh (AnIsl 34 §2 dan AnIsl 35 §10.2) hanya pusat 9–10 yang terkonfirmasi; pembagian luar model live bersumber pada AyahGuide. QS 91 tetap DRAF sampai MIDEO 22 terbaca (§9A butir 103).
+- **Catatan:** Tidak ditemukan salinan gratis (lead Gelombang 1, 2026-12-01). Judul + paginasi terkonfirmasi dari catatan kaki Cuypers sendiri: AnIsl 34 cat. 8 merujuk artikel ini, hlm. 111–115, sebagai analisis QS 91 yang sudah diterbitkan di tempat lain ("Une analyse rhétorique de la sourate 91 ayant déjà été publiée ailleurs"); AnIsl 35 cat. 1 merujuk artikel yang sama, hlm. 107–111, untuk bagian Yusuf. Jadi artikel mencakup Yusuf (107–111) dan QS 91 (111–115).
 
 ---
 
@@ -99,15 +135,16 @@
 | Prioritas | Butir | Mengapa |
 |---|---|---|
 | 1 | 1 (Banquet) + 8 (Abdel Haleem 2008) + 9 (Archer) | Banquet naik ke prioritas 1 [KOREKSI 2026-12-01]: berkas Arab ternyata PARSIAL, jadi ILL satu-satunya jalur ke Bab 5 + Bab 13 (celah lama QS 5); 8 + 9 penentu pusat QS 57, keduanya kecil/sempit (7 hlm. / 11 hlm.) |
-| 2 | 2 (Apocalypse) | QS 91 (hlm. 144–153) |
+| 2 | 2 (Apocalypse) + 12 (MIDEO 22) | QS 91 — analisis buku (hlm. 144–153) + analisis rinci artikel MIDEO 22 (hlm. 111–115) |
 | 3 | 4 (Ernst) + 5 (Neuwirth) + 6 (Zahniser) + 7 (Alhassen) | Validasi primer QS 60 dan QS 19 |
 | 4 | 3 (Divine Speech) | Menyelesaikan sengketa atribusi QS 108 dan varian QS 85 |
+| 5 | 10 (MIDÉO 23) + 11 (MIDEO 25–26) | Validasi primer Cuypers QS 105–114 dan QS 112 (artikel AnIsl 33/34/35/37 sudah gratis; dua ini satu-satunya yang tersisa dari seri Cuypers) |
 
 ## Opsi email penulis (gratis, legal — dilakukan pengguna sendiri, bukan oleh lab tanpa instruksi)
 
 | Penulis | Email / kontak | Yang diminta |
 |---|---|---|
-| Michel Cuypers | mcuyperspfj@gmail.com (IDEO) | Salinan Bab 13 + Bab 5 *The Banquet*; bab QS 91 (hlm. 144–153) *Apocalypse* atau daftar revisi 2018 |
+| Michel Cuypers | mcuyperspfj@gmail.com (IDEO) | Salinan Bab 13 + Bab 5 *The Banquet*; bab QS 91 (hlm. 144–153) *Apocalypse* atau daftar revisi 2018; artikel MIDÉO 23 (QS 105–114), MIDEO 25–26 (QS 112), dan MIDEO 22 (QS 91, hlm. 111–115) |
 | Carl W. Ernst | via situs UNC https://carlwernst.web.unc.edu/books-and-articles/ | Scan hlm. 163–166 *How to Read the Qur'an* |
 | A. H. Mathias Zahniser | Greenville University (Illinois), Scholar-in-Residence | PDF Bab 4, *Structural Dividers* (2021) |
 | George Archer | garcher@iastate.edu — **verifikasi afiliasi/alamat terbaru sebelum mengirim** (halaman Gorgias kini menyebutnya *professorial lecturer* di Georgetown) | PDF disertasi atau hlm. 220–230; konfirmasi apakah pembahasan QS 57 ada di buku 2017 dan di halaman/bab berapa |

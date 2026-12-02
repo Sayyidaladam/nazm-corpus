@@ -369,7 +369,7 @@ Nomor butir diisi parent saat pencatatan (nomor terakhir yang tercatat dalam dos
 | QS 29 (al-'Ankabūt), blok pembuka | **Absen dari set ini** | Tidak ada dalam 9 volume archive.org yang dipakai (Vol. 5 berakhir di QS 28; Vol. 6 mulai QS 30). Pasangan 29–30 bersaksi satu sisi. Perlu edisi Inggris lain atau Urdu. |
 | Vol. 1 lengkap (Kayani) — QS 2 penuh | **Parsial** | PDF set ini hanya sampai ~hlm. cetak 151. Teks QS 2 lengkap perlu sumber lain. |
 | Prakata Kelompok I | **Belum ditemukan** | Dirujuk sebagai "prelude/foreword"; kemungkinan di Vol. 1/2 lengkap. |
-| Penerjemah Vol. 2, 3, 6 | **Belum terverifikasi** | Halaman judul berupa citra tanpa lapisan teks; diduga Saleem (blog Australian Islamic Library) — DRAF. |
+| Penerjemah Vol. 2, 3, 6 | **Belum terverifikasi — tetap DRAF** | Halaman judul volume TIDAK ADA dalam ketiga berkas PDF ini (Tim D, 2026-12-01: Vol. 2 dimulai dari halaman judul surah QS 3; Vol. 3 dimulai dari isi, hlm. cetak 2; Vol. 6 dimulai dari isi QS 30; pencarian "Rendered into English"/nama penerjemah di seluruh lapisan teks nihil; OCR tesseract 5.3.4 `-l eng` atas hlm. awal ketiga volume mengonfirmasi — hanya judul surah/isi, tanpa baris penerjemah). Diduga Saleem (blog Australian Islamic Library) — DRAF. Verifikasi butuh salinan lain yang memuat front matter (Al-Mawrid / *Monthly Renaissance* / pindaian lain). |
 | QS 8 *"fourth chapter"* [sic] + slip OCR lain (§3.4) | **Perlu cek cetak** | Kemungkinan salah baca OCR; tidak memengaruhi klasifikasi, tetapi sitasi harus dibersihkan sebelum dikutip ke prototipe. |
 | Cross-check independen | **Dicatat kebutuhannya** | Via sesi Agent37 yang sudah login (lihat §10). Bukan pemblokir pencatatan draf §9A, tetapi disarankan sebelum final. |
 

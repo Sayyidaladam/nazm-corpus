@@ -1,0 +1,1233 @@
+{
+ "ops": [
+  {
+   "id": "99-adiyat-mapstatus",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      adiyat: {\n        \"pivotIndex\": -1,",
+   "new": "      adiyat: {\n        \"mapStatus\": \"validated\",\n        \"pivotIndex\": -1,"
+  },
+  {
+   "id": "99-adiyat-title-id",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "title",
+   "loc": "id",
+   "old": "Al-'Adiyat — Dua morceau: sumpah dan apodosis (Cuypers) (DRAF)",
+   "new": "Al-'Adiyat — Dua morceau: sumpah dan apodosis (Cuypers) (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "99-adiyat-title-en",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "title",
+   "loc": "en",
+   "old": "Al-'Adiyat — Two parts: oath and apodosis (Cuypers) (DRAFT)",
+   "new": "Al-'Adiyat — Two parts: oath and apodosis (Cuypers) (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "99-adiyat-title-ar",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "title",
+   "loc": "ar",
+   "old": "العاديات — جزآن: القسم وجوابه (كويبرس) (مسودة)",
+   "new": "العاديات — جزآن: القسم وجوابه (كويبرس) (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "99-adiyat-source-id",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "source",
+   "loc": "id",
+   "old": "Cuypers, AnIsl 33 (1999) §1.2, hlm. 38–41",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), hlm. 31–62 — §1.2 QS 100 (hlm. 38–41); dibaca penuh secara visual dari pindaian Persée (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF tanpa lapisan teks); atribusi TERVALIDASI (butir 99); skema DRAF"
+  },
+  {
+   "id": "99-adiyat-source-en",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "source",
+   "loc": "en",
+   "old": "Cuypers, AnIsl 33 (1999) §1.2, pp. 38–41",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), pp. 31–62 — §1.2 on QS 100 (pp. 38–41); read in full visually from the Persée scan (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF with no text layer); attribution VALIDATED (item 99); scheme DRAFT"
+  },
+  {
+   "id": "99-adiyat-source-ar",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "source",
+   "loc": "ar",
+   "old": "كويبرس، AnIsl 33 (1999) §1.2، ص 38–41",
+   "new": "ميشيل كويبرس، «Structures rhétoriques des sourates 99 à 104»، ‏Annales islamologiques ‏33 (1999)، ص 31–62 — §1.2 عن سورة 100 (ص 38–41)؛ مقروء كاملًا بصريًا من مسح ‏Persée (‏https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234؛ ‏IFAO: ‏https://www.ifao.egnet.net/anisl/33/2 — ملف PDF بلا طبقة نصية)؛ النسبة موثّقة (البند 99)؛ والمخطط مسودة"
+  },
+  {
+   "id": "99-adiyat-note-status-id",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "status-id",
+   "old": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 226) yang belum terbaca. Peringatan Sinai (2017) atas metode cincin berlaku. Status: DRAF.",
+   "new": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 226) yang belum terbaca. Peringatan Sinai (2017) atas metode cincin berlaku. Atribusi TERVALIDASI (butir 99); skema tetap DRAF."
+  },
+  {
+   "id": "99-adiyat-note-status-en",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "status-en",
+   "old": "This 1999 French article's scheme may have been revised in the 2018 book (p. 226), which has not been read. Sinai's (2017) caution on ring method applies. Status: DRAF.",
+   "new": "This 1999 French article's scheme may have been revised in the 2018 book (p. 226), which has not been read. Sinai's (2017) caution on ring method applies. Attribution VALIDATED (item 99); the scheme stays DRAFT."
+  },
+  {
+   "id": "99-adiyat-note-status-ar",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "status-ar",
+   "old": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 226) الذي لم يُقرأ. ينطبق تحذير سيناي (2017) على منهج الحلقات. الحالة: مسودة.",
+   "new": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 226) الذي لم يُقرأ. ينطبق تحذير سيناي (2017) على منهج الحلقات. النسبة موثّقة (البند 99)؛ والمخطط يبقى مسودة."
+  },
+  {
+   "id": "99-adiyat-note-tail-id",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": "de cincin berlaku. Atribusi TERVALIDASI (butir 99); skema tetap DRAF. Tingkat sekuensi (Cuypers §2, hlm. 52–61): QS 100 adalah pusat sub-sekuensi pertama 99–101 dalam skema dua sub-sekuensi paralel A-B-C / A′-B′-C′ = (99, 100, 101) / (102, 103, 104).",
+   "new": "de cincin berlaku. Atribusi TERVALIDASI (butir 99); skema tetap DRAF. Tingkat sekuensi (Cuypers §2, hlm. 52–61): QS 100 adalah pusat sub-sekuensi pertama 99–101 dalam skema dua sub-sekuensi paralel A-B-C / A′-B′-C′ = (99, 100, 101) / (102, 103, 104). ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 99): Cuypers, AnIsl 33 (1999) §1.2, dibaca penuh secara visual dari pindaian Persée/IFAO (PDF artikel berupa pindaian tanpa lapisan teks) — «deux morceaux nettement distincts»: sumpah (1–5) dan apodosisnya (6–11); surah ini BUKAN cincin menurut Cuypers; skema tetap DRAF sebagai struktur sekuensial. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "99-adiyat-note-tail-en",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": "s. Attribution VALIDATED (item 99); the scheme stays DRAFT. Sequence level (Cuypers §2, pp. 52–61): QS 100 is the centre of the first sub-sequence 99–101 in the scheme of two parallel sub-sequences A-B-C / A′-B′-C′ = (99, 100, 101) / (102, 103, 104).",
+   "new": "s. Attribution VALIDATED (item 99); the scheme stays DRAFT. Sequence level (Cuypers §2, pp. 52–61): QS 100 is the centre of the first sub-sequence 99–101 in the scheme of two parallel sub-sequences A-B-C / A′-B′-C′ = (99, 100, 101) / (102, 103, 104). ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 99): Cuypers, AnIsl 33 (1999) §1.2, read in full visually from the Persée/IFAO scan (the article PDF is a scan with no text layer) — “deux morceaux nettement distincts”: the oath (1–5) and its apodosis (6–11); this surah is NOT a ring according to Cuypers; the scheme stays DRAFT as a sequential structure. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "99-adiyat-note-tail-ar",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "ينطبق تحذير سيناي (2017) على منهج الحلقات. النسبة موثّقة (البند 99)؛ والمخطط يبقى مسودة. وعلى مستوى التسلسل (كويبرس §2، ص 52–61): سورة 100 مركز شبه التسلسل الأول 99–101 في مخطط شبهي تسلسل متوازيين A-B-C / A′-B′-C′ = ‏(99، 100، 101) / (102، 103، 104).",
+   "new": "ينطبق تحذير سيناي (2017) على منهج الحلقات. النسبة موثّقة (البند 99)؛ والمخطط يبقى مسودة. وعلى مستوى التسلسل (كويبرس §2، ص 52–61): سورة 100 مركز شبه التسلسل الأول 99–101 في مخطط شبهي تسلسل متوازيين A-B-C / A′-B′-C′ = ‏(99، 100، 101) / (102، 103، 104). رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 99): كويبرس، ‏AnIsl 33 (1999) ‏§1.2، مقروء كاملًا بصريًا من مسح ‏Persée/‏IFAO (ملف PDF للمقال مسح بلا طبقة نصية) — «deux morceaux nettement distincts»: القسم (1–5) وجوابه (6–11)؛ وهذه السورة ليست حلقة عند كويبرس؛ والمخطط يبقى مسودة بوصفه بنية متتابعة. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "99-adiyat-btn-html",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnAdiyat\">Al-'Adiyat (100) — dua morceau sekuensial Cuypers, BUKAN cincin (DRAF)</button>",
+   "new": "data-i18n=\"btnAdiyat\">Al-'Adiyat (100) — dua morceau sekuensial Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "99-adiyat-btn-id",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnAdiyat: \"Al-'Adiyat (100) — dua morceau sekuensial Cuypers, BUKAN cincin (DRAF)\"",
+   "new": "btnAdiyat: \"Al-'Adiyat (100) — dua morceau sekuensial Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "99-adiyat-btn-en",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnAdiyat: \"Al-'Adiyat (100) — two sequential parts, Cuypers, NOT a ring (DRAFT)\"",
+   "new": "btnAdiyat: \"Al-'Adiyat (100) — two sequential parts, Cuypers, NOT a ring (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "99-adiyat-btn-ar",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnAdiyat: \"العاديات (100) — جزآن متتابعان لكويبرس، ليست حلقة (مسودة)\"",
+   "new": "btnAdiyat: \"العاديات (100) — جزآن متتابعان لكويبرس، ليست حلقة (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "99-adiyat-modelnames",
+   "butir": 99,
+   "model": "adiyat",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "adiyat:\"Al-'Adiyat (100) — dua morceau Cuypers 1999 (DRAF)\"",
+   "new": "adiyat:\"Al-'Adiyat (100) — dua morceau Cuypers 1999 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "100-takathur-mapstatus",
+   "butir": 100,
+   "model": "takathur",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      takathur: {\n        \"pivotIndex\": -1,",
+   "new": "      takathur: {\n        \"mapStatus\": \"validated\",\n        \"pivotIndex\": -1,"
+  },
+  {
+   "id": "100-takathur-title-id",
+   "butir": 100,
+   "model": "takathur",
+   "field": "title",
+   "loc": "id",
+   "old": "At-Takasur — Tiga segmen linear: dakwaan, ancaman, ancaman dijelaskan (Cuypers) (DRAF)",
+   "new": "At-Takasur — Tiga segmen linear: dakwaan, ancaman, ancaman dijelaskan (Cuypers) (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "100-takathur-title-en",
+   "butir": 100,
+   "model": "takathur",
+   "field": "title",
+   "loc": "en",
+   "old": "At-Takathur — Three linear segments: charge, threat, threat made explicit (Cuypers) (DRAFT)",
+   "new": "At-Takathur — Three linear segments: charge, threat, threat made explicit (Cuypers) (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "100-takathur-title-ar",
+   "butir": 100,
+   "model": "takathur",
+   "field": "title",
+   "loc": "ar",
+   "old": "التكاثر — ثلاثة مقاطع خطية: الدعوى والوعيد وبيان الوعيد (كويبرس) (مسودة)",
+   "new": "التكاثر — ثلاثة مقاطع خطية: الدعوى والوعيد وبيان الوعيد (كويبرس) (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "100-takathur-source-id",
+   "butir": 100,
+   "model": "takathur",
+   "field": "source",
+   "loc": "id",
+   "old": "Cuypers, AnIsl 33 (1999) §1.4, hlm. 45–47",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), hlm. 31–62 — §1.4 QS 102 (hlm. 45–47); dibaca penuh secara visual dari pindaian Persée (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF tanpa lapisan teks); atribusi TERVALIDASI (butir 100); skema DRAF"
+  },
+  {
+   "id": "100-takathur-source-en",
+   "butir": 100,
+   "model": "takathur",
+   "field": "source",
+   "loc": "en",
+   "old": "Cuypers, AnIsl 33 (1999) §1.4, pp. 45–47",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), pp. 31–62 — §1.4 on QS 102 (pp. 45–47); read in full visually from the Persée scan (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF with no text layer); attribution VALIDATED (item 100); scheme DRAFT"
+  },
+  {
+   "id": "100-takathur-source-ar",
+   "butir": 100,
+   "model": "takathur",
+   "field": "source",
+   "loc": "ar",
+   "old": "كويبرس، AnIsl 33 (1999) §1.4، ص 45–47",
+   "new": "ميشيل كويبرس، «Structures rhétoriques des sourates 99 à 104»، ‏Annales islamologiques ‏33 (1999)، ص 31–62 — §1.4 عن سورة 102 (ص 45–47)؛ مقروء كاملًا بصريًا من مسح ‏Persée (‏https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234؛ ‏IFAO: ‏https://www.ifao.egnet.net/anisl/33/2 — ملف PDF بلا طبقة نصية)؛ النسبة موثّقة (البند 100)؛ والمخطط مسودة"
+  },
+  {
+   "id": "100-takathur-note-status-id",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "status-id",
+   "old": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 236) yang belum terbaca. Peringatan Sinai (2017) berlaku. Status: DRAF.",
+   "new": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 236) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 100); skema tetap DRAF."
+  },
+  {
+   "id": "100-takathur-note-status-en",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "status-en",
+   "old": "This 1999 French article's scheme may have been revised in the 2018 book (p. 236), which has not been read. Sinai's (2017) caution applies. Status: DRAF.",
+   "new": "This 1999 French article's scheme may have been revised in the 2018 book (p. 236), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 100); the scheme stays DRAFT."
+  },
+  {
+   "id": "100-takathur-note-status-ar",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "status-ar",
+   "old": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 236) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). الحالة: مسودة.",
+   "new": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 236) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 100)؛ والمخطط يبقى مسودة."
+  },
+  {
+   "id": "100-takathur-note-tail-id",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": " 'mata yakin' (ay. 7) adalah hukum keempat Lund — bukan pusat tingkat surah. Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 236) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 100); skema tetap DRAF.",
+   "new": " 'mata yakin' (ay. 7) adalah hukum keempat Lund — bukan pusat tingkat surah. Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 236) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 100); skema tetap DRAF. ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 100): Cuypers, AnIsl 33 (1999) §1.4, dibaca penuh secara visual dari pindaian Persée/IFAO (PDF artikel berupa pindaian tanpa lapisan teks) — tiga segmen linear: morceau bimembre tunggal (1–2, dakwaan) dan morceau dua trimembre (3–5 / 6–8, ancaman dan janji hukuman); Cuypers menolak pembagian empat pasang Neuwirth; surah ini BUKAN cincin; skema tetap DRAF sebagai struktur linear. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "100-takathur-note-tail-en",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": " 7) is Lund's fourth law — not a surah-level centre. This 1999 French article's scheme may have been revised in the 2018 book (p. 236), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 100); the scheme stays DRAFT.",
+   "new": " 7) is Lund's fourth law — not a surah-level centre. This 1999 French article's scheme may have been revised in the 2018 book (p. 236), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 100); the scheme stays DRAFT. ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 100): Cuypers, AnIsl 33 (1999) §1.4, read in full visually from the Persée/IFAO scan (the article PDF is a scan with no text layer) — three linear segments: a single bimember part (1–2, the charge) and a part of two trimembers (3–5 / 6–8, threat and promised punishment); Cuypers rejects Neuwirth's four verse-pairs; this surah is NOT a ring; the scheme stays DRAFT as a linear structure. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "100-takathur-note-tail-ar",
+   "butir": 100,
+   "model": "takathur",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "علم اليقين' (الآية 5) مع 'عين اليقين' (الآية 7) هو قانون لوند الرابع — وليس مركزًا على مستوى السورة. قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 236) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 100)؛ والمخطط يبقى مسودة.",
+   "new": "علم اليقين' (الآية 5) مع 'عين اليقين' (الآية 7) هو قانون لوند الرابع — وليس مركزًا على مستوى السورة. قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 236) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 100)؛ والمخطط يبقى مسودة. رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 100): كويبرس، ‏AnIsl 33 (1999) ‏§1.4، مقروء كاملًا بصريًا من مسح ‏Persée/‏IFAO (ملف PDF للمقال مسح بلا طبقة نصية) — ثلاثة مقاطع خطية: مقطع ثنائي مفرد (1–2، الدعوى) ومقطعان ثلاثيان (3–5 / 6–8، الوعيد ووعد العقاب)؛ ويرفض كويبرس تقسيم نويرث إلى أربعة أزواج؛ وهذه السورة ليست حلقة؛ والمخطط يبقى مسودة بوصفه بنية خطية. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "100-takathur-btn-html",
+   "butir": 100,
+   "model": "takathur",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnTakathur\">At-Takasur (102) — tiga segmen linear Cuypers, BUKAN cincin (DRAF)</button>",
+   "new": "data-i18n=\"btnTakathur\">At-Takasur (102) — tiga segmen linear Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "100-takathur-btn-id",
+   "butir": 100,
+   "model": "takathur",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnTakathur: \"At-Takasur (102) — tiga segmen linear Cuypers, BUKAN cincin (DRAF)\"",
+   "new": "btnTakathur: \"At-Takasur (102) — tiga segmen linear Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "100-takathur-btn-en",
+   "butir": 100,
+   "model": "takathur",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnTakathur: \"At-Takathur (102) — three linear segments, Cuypers, NOT a ring (DRAFT)\"",
+   "new": "btnTakathur: \"At-Takathur (102) — three linear segments, Cuypers, NOT a ring (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "100-takathur-btn-ar",
+   "butir": 100,
+   "model": "takathur",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnTakathur: \"التكاثر (102) — ثلاثة مقاطع خطية لكويبرس، ليست حلقة (مسودة)\"",
+   "new": "btnTakathur: \"التكاثر (102) — ثلاثة مقاطع خطية لكويبرس، ليست حلقة (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "100-takathur-modelnames",
+   "butir": 100,
+   "model": "takathur",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "takathur:\"At-Takasur (102) — tiga segmen linear Cuypers 1999 (DRAF)\"",
+   "new": "takathur:\"At-Takasur (102) — tiga segmen linear Cuypers 1999 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "101-asr-mapstatus",
+   "butir": 101,
+   "model": "asr",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      asr: {\n        \"pivotIndex\": -1,",
+   "new": "      asr: {\n        \"mapStatus\": \"validated\",\n        \"pivotIndex\": -1,"
+  },
+  {
+   "id": "101-asr-title-id",
+   "butir": 101,
+   "model": "asr",
+   "field": "title",
+   "loc": "id",
+   "old": "Al-'Asr — Dua unit antithetis: kerugian umum dan pengecualian (Cuypers) (DRAF)",
+   "new": "Al-'Asr — Dua unit antithetis: kerugian umum dan pengecualian (Cuypers) (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "101-asr-title-en",
+   "butir": 101,
+   "model": "asr",
+   "field": "title",
+   "loc": "en",
+   "old": "Al-'Asr — Two antithetical units: general loss and the exception (Cuypers) (DRAFT)",
+   "new": "Al-'Asr — Two antithetical units: general loss and the exception (Cuypers) (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "101-asr-title-ar",
+   "butir": 101,
+   "model": "asr",
+   "field": "title",
+   "loc": "ar",
+   "old": "العصر — وحدتان متضادتان: الخسران العام والاستثناء (كويبرس) (مسودة)",
+   "new": "العصر — وحدتان متضادتان: الخسران العام والاستثناء (كويبرس) (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "101-asr-source-id",
+   "butir": 101,
+   "model": "asr",
+   "field": "source",
+   "loc": "id",
+   "old": "Cuypers, AnIsl 33 (1999) §1.5, hlm. 47–48",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), hlm. 31–62 — §1.5 QS 103 (hlm. 47–48); dibaca penuh secara visual dari pindaian Persée (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF tanpa lapisan teks); atribusi TERVALIDASI (butir 101); skema DRAF"
+  },
+  {
+   "id": "101-asr-source-en",
+   "butir": 101,
+   "model": "asr",
+   "field": "source",
+   "loc": "en",
+   "old": "Cuypers, AnIsl 33 (1999) §1.5, pp. 47–48",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), pp. 31–62 — §1.5 on QS 103 (pp. 47–48); read in full visually from the Persée scan (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF with no text layer); attribution VALIDATED (item 101); scheme DRAFT"
+  },
+  {
+   "id": "101-asr-source-ar",
+   "butir": 101,
+   "model": "asr",
+   "field": "source",
+   "loc": "ar",
+   "old": "كويبرس، AnIsl 33 (1999) §1.5، ص 47–48",
+   "new": "ميشيل كويبرس، «Structures rhétoriques des sourates 99 à 104»، ‏Annales islamologiques ‏33 (1999)، ص 31–62 — §1.5 عن سورة 103 (ص 47–48)؛ مقروء كاملًا بصريًا من مسح ‏Persée (‏https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234؛ ‏IFAO: ‏https://www.ifao.egnet.net/anisl/33/2 — ملف PDF بلا طبقة نصية)؛ النسبة موثّقة (البند 101)؛ والمخطط مسودة"
+  },
+  {
+   "id": "101-asr-note-status-id",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "status-id",
+   "old": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 239) yang belum terbaca. Peringatan Sinai (2017) berlaku. Status: DRAF.",
+   "new": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 239) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 101); skema tetap DRAF."
+  },
+  {
+   "id": "101-asr-note-status-en",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "status-en",
+   "old": "This 1999 French article's scheme may have been revised in the 2018 book (p. 239), which has not been read. Sinai's (2017) caution applies. Status: DRAF.",
+   "new": "This 1999 French article's scheme may have been revised in the 2018 book (p. 239), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 101); the scheme stays DRAFT."
+  },
+  {
+   "id": "101-asr-note-status-ar",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "status-ar",
+   "old": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 239) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). الحالة: مسودة.",
+   "new": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 239) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 101)؛ والمخطط يبقى مسودة."
+  },
+  {
+   "id": "101-asr-note-tail-id",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": "ERVALIDASI (butir 101); skema tetap DRAF. Tingkat sekuensi (Cuypers §2, hlm. 57–58): QS 103 adalah pusat sub-sekuensi kedua 102–104 — kerugian manusia dinyatakan sangat umum di pusat, lalu dikhususkan kedua surah pengapitnya pada orang kaya ambisius.",
+   "new": "ERVALIDASI (butir 101); skema tetap DRAF. Tingkat sekuensi (Cuypers §2, hlm. 57–58): QS 103 adalah pusat sub-sekuensi kedua 102–104 — kerugian manusia dinyatakan sangat umum di pusat, lalu dikhususkan kedua surah pengapitnya pada orang kaya ambisius. ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 101): Cuypers, AnIsl 33 (1999) §1.5, dibaca penuh secara visual dari pindaian Persée/IFAO (PDF artikel berupa pindaian tanpa lapisan teks) — «deux unités antithétiques»: perdition umum (1–2) dan pengecualian empat kebajikan (3); surah ini BUKAN cincin menurut Cuypers; hipotesis Blachère bahwa ay. 3 diduga tambahan belakangan beserta pembacaan gaya Cuypers sebagai alternatif tetap dicatat di atas; skema tetap DRAF. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "101-asr-note-tail-en",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": "01); the scheme stays DRAFT. Sequence level (Cuypers §2, pp. 57–58): QS 103 is the centre of the second sub-sequence 102–104 — man's loss is stated in full generality at the centre, then specified by the two flanking surahs to the ambitious rich man.",
+   "new": "01); the scheme stays DRAFT. Sequence level (Cuypers §2, pp. 57–58): QS 103 is the centre of the second sub-sequence 102–104 — man's loss is stated in full generality at the centre, then specified by the two flanking surahs to the ambitious rich man. ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 101): Cuypers, AnIsl 33 (1999) §1.5, read in full visually from the Persée/IFAO scan (the article PDF is a scan with no text layer) — “deux unités antithétiques”: general perdition (1–2) and the exception of the four virtues (3); this surah is NOT a ring according to Cuypers; Blachère's hypothesis that v. 3 is a later addition, together with Cuypers's stylistic reading as an alternative, remains recorded above; the scheme stays DRAFT. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "101-asr-note-tail-ar",
+   "butir": 101,
+   "model": "asr",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "م يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 101)؛ والمخطط يبقى مسودة. وعلى مستوى التسلسل (كويبرس §2، ص 57–58): سورة 103 مركز شبه التسلسل الثاني 102–104 — فخسران الإنسان مذكور بعموم تام في المركز، ثم يخصصه السورتان المحيطتان بالغني الطموح.",
+   "new": "م يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 101)؛ والمخطط يبقى مسودة. وعلى مستوى التسلسل (كويبرس §2، ص 57–58): سورة 103 مركز شبه التسلسل الثاني 102–104 — فخسران الإنسان مذكور بعموم تام في المركز، ثم يخصصه السورتان المحيطتان بالغني الطموح. رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 101): كويبرس، ‏AnIsl 33 (1999) ‏§1.5، مقروء كاملًا بصريًا من مسح ‏Persée/‏IFAO (ملف PDF للمقال مسح بلا طبقة نصية) — «وحدتان متضادتان»: الخسران العام (1–2) واستثناء الفضائل الأربع (3)؛ وهذه السورة ليست حلقة عند كويبرس؛ وفرضية بلاشير بأن الآية 3 إضافة متأخرة محتملة مع قراءة كويبرس الأسلوبية بديلًا تبقيان مدونتين أعلاه؛ والمخطط يبقى مسودة. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "101-asr-btn-html",
+   "butir": 101,
+   "model": "asr",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnAsr\">Al-'Asr (103) — dua unit antithetis Cuypers, BUKAN cincin (DRAF)</button>",
+   "new": "data-i18n=\"btnAsr\">Al-'Asr (103) — dua unit antithetis Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "101-asr-btn-id",
+   "butir": 101,
+   "model": "asr",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnAsr: \"Al-'Asr (103) — dua unit antithetis Cuypers, BUKAN cincin (DRAF)\"",
+   "new": "btnAsr: \"Al-'Asr (103) — dua unit antithetis Cuypers, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "101-asr-btn-en",
+   "butir": 101,
+   "model": "asr",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnAsr: \"Al-'Asr (103) — two antithetical units, Cuypers, NOT a ring (DRAFT)\"",
+   "new": "btnAsr: \"Al-'Asr (103) — two antithetical units, Cuypers, NOT a ring (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "101-asr-btn-ar",
+   "butir": 101,
+   "model": "asr",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnAsr: \"العصر (103) — وحدتان متضادتان لكويبرس، ليست حلقة (مسودة)\"",
+   "new": "btnAsr: \"العصر (103) — وحدتان متضادتان لكويبرس، ليست حلقة (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "101-asr-modelnames",
+   "butir": 101,
+   "model": "asr",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "asr:\"Al-'Asr (103) — dua unit antithetis Cuypers 1999 (DRAF)\"",
+   "new": "asr:\"Al-'Asr (103) — dua unit antithetis Cuypers 1999 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "102-humazah-mapstatus",
+   "butir": 102,
+   "model": "humazah",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      humazah: {\n        \"pivotIndex\": 1,",
+   "new": "      humazah: {\n        \"mapStatus\": \"validated\",\n        \"pivotIndex\": 1,"
+  },
+  {
+   "id": "102-humazah-title-id",
+   "butir": 102,
+   "model": "humazah",
+   "field": "title",
+   "loc": "id",
+   "old": "Al-Humazah — Konsentris: ancaman, pertanyaan pusat, Hutamah (Cuypers) (DRAF)",
+   "new": "Al-Humazah — Konsentris: ancaman, pertanyaan pusat, Hutamah (Cuypers) (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "102-humazah-title-en",
+   "butir": 102,
+   "model": "humazah",
+   "field": "title",
+   "loc": "en",
+   "old": "Al-Humazah — Concentric: threat, central question, the Crusher (Cuypers) (DRAFT)",
+   "new": "Al-Humazah — Concentric: threat, central question, the Crusher (Cuypers) (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "102-humazah-title-ar",
+   "butir": 102,
+   "model": "humazah",
+   "field": "title",
+   "loc": "ar",
+   "old": "الهمزة — تركيز حلقي: الوعيد والسؤال المركزي والحطمة (كويبرس) (مسودة)",
+   "new": "الهمزة — تركيز حلقي: الوعيد والسؤال المركزي والحطمة (كويبرس) (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "102-humazah-source-id",
+   "butir": 102,
+   "model": "humazah",
+   "field": "source",
+   "loc": "id",
+   "old": "Cuypers, AnIsl 33 (1999) §1.6, hlm. 49–51",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), hlm. 31–62 — §1.6 QS 104 (hlm. 49–51); dibaca penuh secara visual dari pindaian Persée (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF tanpa lapisan teks); atribusi TERVALIDASI (butir 102); skema DRAF"
+  },
+  {
+   "id": "102-humazah-source-en",
+   "butir": 102,
+   "model": "humazah",
+   "field": "source",
+   "loc": "en",
+   "old": "Cuypers, AnIsl 33 (1999) §1.6, pp. 49–51",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 99 à 104», Annales islamologiques 33 (1999), pp. 31–62 — §1.6 on QS 104 (pp. 49–51); read in full visually from the Persée scan (https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234; IFAO: https://www.ifao.egnet.net/anisl/33/2 — PDF with no text layer); attribution VALIDATED (item 102); scheme DRAFT"
+  },
+  {
+   "id": "102-humazah-source-ar",
+   "butir": 102,
+   "model": "humazah",
+   "field": "source",
+   "loc": "ar",
+   "old": "كويبرس، AnIsl 33 (1999) §1.6، ص 49–51",
+   "new": "ميشيل كويبرس، «Structures rhétoriques des sourates 99 à 104»، ‏Annales islamologiques ‏33 (1999)، ص 31–62 — §1.6 عن سورة 104 (ص 49–51)؛ مقروء كاملًا بصريًا من مسح ‏Persée (‏https://www.persee.fr/doc/anisl_0570-1716_1999_num_33_1_1234؛ ‏IFAO: ‏https://www.ifao.egnet.net/anisl/33/2 — ملف PDF بلا طبقة نصية)؛ النسبة موثّقة (البند 102)؛ والمخطط مسودة"
+  },
+  {
+   "id": "102-humazah-note-status-id",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "status-id",
+   "old": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 240) yang belum terbaca. Peringatan Sinai (2017) berlaku. Status: DRAF.",
+   "new": "Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 240) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 102); skema tetap DRAF."
+  },
+  {
+   "id": "102-humazah-note-status-en",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "status-en",
+   "old": "This 1999 French article's scheme may have been revised in the 2018 book (p. 240), which has not been read. Sinai's (2017) caution applies. Status: DRAF.",
+   "new": "This 1999 French article's scheme may have been revised in the 2018 book (p. 240), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 102); the scheme stays DRAFT."
+  },
+  {
+   "id": "102-humazah-note-status-ar",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "status-ar",
+   "old": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 240) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). الحالة: مسودة.",
+   "new": "قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 240) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 102)؛ والمخطط يبقى مسودة."
+  },
+  {
+   "id": "102-humazah-note-tail-id",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": "inklusi ujung ay. 1↔9. Pembagian ini sama persis dengan Neuwirth (hlm. 233). Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 240) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 102); skema tetap DRAF.",
+   "new": "inklusi ujung ay. 1↔9. Pembagian ini sama persis dengan Neuwirth (hlm. 233). Skema artikel Prancis 1999 ini mungkin direvisi buku 2018 (hlm. 240) yang belum terbaca. Peringatan Sinai (2017) berlaku. Atribusi TERVALIDASI (butir 102); skema tetap DRAF. ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 102): Cuypers, AnIsl 33 (1999) §1.6, hlm. 49–51, dibaca penuh secara visual dari pindaian Persée/IFAO (PDF artikel berupa pindaian tanpa lapisan teks) — «Cette sourate, concentrique, est composée de deux morceaux séparés par un membre de transition», anggota pusat ay. 5 (pertanyaan retoris stereotip); pembagian ini sejalan dengan Neuwirth (hlm. 233); varian HO tetap DRAF; skema tetap DRAF. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "102-humazah-note-tail-en",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": ". 1↔9. This division is exactly Neuwirth's (p. 233). This 1999 French article's scheme may have been revised in the 2018 book (p. 240), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 102); the scheme stays DRAFT.",
+   "new": ". 1↔9. This division is exactly Neuwirth's (p. 233). This 1999 French article's scheme may have been revised in the 2018 book (p. 240), which has not been read. Sinai's (2017) caution applies. Attribution VALIDATED (item 102); the scheme stays DRAFT. ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 102): Cuypers, AnIsl 33 (1999) §1.6, pp. 49–51, read in full visually from the Persée/IFAO scan (the article PDF is a scan with no text layer) — “Cette sourate, concentrique, est composée de deux morceaux séparés par un membre de transition”, the central member v. 5 (a stereotyped rhetorical question); this division is exactly Neuwirth's (p. 233); the HO variant stays DRAFT; the scheme stays DRAFT. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "102-humazah-note-tail-ar",
+   "butir": 102,
+   "model": "humazah",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "الأخير من كليهما (الآيتان 4↔9)، وتضمين الطرفين الآيتين 1↔9. هذا التقسيم هو تقسيم نويرث نفسه (ص 233). قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 240) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 102)؛ والمخطط يبقى مسودة.",
+   "new": "الأخير من كليهما (الآيتان 4↔9)، وتضمين الطرفين الآيتين 1↔9. هذا التقسيم هو تقسيم نويرث نفسه (ص 233). قد يكون مخطط المقال الفرنسي 1999 قد راجعه الكتاب 2018 (ص 240) الذي لم يُقرأ. ينطبق تحذير سيناي (2017). النسبة موثّقة (البند 102)؛ والمخطط يبقى مسودة. رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 102): كويبرس، ‏AnIsl 33 (1999) ‏§1.6، ص 49–51، مقروء كاملًا بصريًا من مسح ‏Persée/‏IFAO (ملف PDF للمقال مسح بلا طبقة نصية) — «هذه السورة، مركّزة، تتكون من جزأين يفصل بينهما عضو انتقالي»، والعضو المركزي الآية 5 (سؤال بلاغي نمطي)؛ وهذا التقسيم هو تقسيم نويرث نفسه (ص 233)؛ وصيغة ‏Heavenly Order تبقى مسودة؛ والمخطط يبقى مسودة. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "102-humazah-btn-html",
+   "butir": 102,
+   "model": "humazah",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnHumazah\">Al-Humazah (104) — konsentris Cuypers, pusat ay. 5 (DRAF)</button>",
+   "new": "data-i18n=\"btnHumazah\">Al-Humazah (104) — konsentris Cuypers, pusat ay. 5 (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "102-humazah-btn-id",
+   "butir": 102,
+   "model": "humazah",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnHumazah: \"Al-Humazah (104) — konsentris Cuypers, pusat ay. 5 (DRAF)\"",
+   "new": "btnHumazah: \"Al-Humazah (104) — konsentris Cuypers, pusat ay. 5 (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "102-humazah-btn-en",
+   "butir": 102,
+   "model": "humazah",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnHumazah: \"Al-Humazah (104) — concentric, Cuypers, centre v. 5 (DRAFT)\"",
+   "new": "btnHumazah: \"Al-Humazah (104) — concentric, Cuypers, centre v. 5 (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "102-humazah-btn-ar",
+   "butir": 102,
+   "model": "humazah",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnHumazah: \"الهمزة (104) — تركيز حلقي لكويبرس، المركز الآية 5 (مسودة)\"",
+   "new": "btnHumazah: \"الهمزة (104) — تركيز حلقي لكويبرس، المركز الآية 5 (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "102-humazah-modelnames",
+   "butir": 102,
+   "model": "humazah",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "humazah:\"Al-Humazah (104) — konsentris Cuypers 1999 (DRAF)\"",
+   "new": "humazah:\"Al-Humazah (104) — konsentris Cuypers 1999 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "110-alaqAsnawi-mapstatus",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      alaqAsnawi: {\n        pivotIndex: -1,",
+   "new": "      alaqAsnawi: {\n        mapStatus: \"validated\",\n        pivotIndex: -1,"
+  },
+  {
+   "id": "110-alaqAsnawi-title-id",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "title",
+   "loc": "id",
+   "old": "Al-'Alaq (QS 96) — varian Asnawi 2021: dua bagian paralel 1–8 / 9–19, BUKAN cincin, tanpa pusat (DRAF)",
+   "new": "Al-'Alaq (QS 96) — varian Asnawi 2021: dua bagian paralel 1–8 / 9–19, BUKAN cincin, tanpa pusat (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "110-alaqAsnawi-title-en",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "title",
+   "loc": "en",
+   "old": "Al-'Alaq (QS 96) — Asnawi 2021 variant: two parallel parts 1–8 / 9–19, NOT a ring, no centre (DRAFT)",
+   "new": "Al-'Alaq (QS 96) — Asnawi 2021 variant: two parallel parts 1–8 / 9–19, NOT a ring, no centre (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "110-alaqAsnawi-title-ar",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "title",
+   "loc": "ar",
+   "old": "العلق (96) — صيغة أشناوي 2021: جزءان متوازيان 1–8 / 9–19، ليست حلقة، بلا مركز (مسودة)",
+   "new": "العلق (96) — صيغة أشناوي 2021: جزءان متوازيان 1–8 / 9–19، ليست حلقة، بلا مركز (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "110-alaqAsnawi-source-id",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "source",
+   "loc": "id",
+   "old": "Aqdi Rofiq Asnawi, «Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology», QURANICA 13/1 (2021), hlm. 165–194, DOI 10.22452/quranica.vol13no1.7 — PDF OJS dibaca penuh; skema DRAF",
+   "new": "Aqdi Rofiq Asnawi, «Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology», QURANICA 13/1 (2021), hlm. 165–194, DOI 10.22452/quranica.vol13no1.7 — PDF OJS dibaca penuh; skema DRAF; atribusi TERVALIDASI (butir 110)"
+  },
+  {
+   "id": "110-alaqAsnawi-source-en",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "source",
+   "loc": "en",
+   "old": "Aqdi Rofiq Asnawi, “Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology”, QURANICA 13/1 (2021), pp. 165–194, DOI 10.22452/quranica.vol13no1.7 — OJS PDF read in full; scheme DRAFT",
+   "new": "Aqdi Rofiq Asnawi, “Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology”, QURANICA 13/1 (2021), pp. 165–194, DOI 10.22452/quranica.vol13no1.7 — OJS PDF read in full; scheme DRAFT; attribution VALIDATED (item 110)"
+  },
+  {
+   "id": "110-alaqAsnawi-source-ar",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "source",
+   "loc": "ar",
+   "old": "عقدي رفيق أشناوي، «Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology»، ‏QURANICA ‏13/1 (2021)، ص 165–194، ‏DOI ‏10.22452/quranica.vol13no1.7 — ملف OJS مقروء كاملًا؛ المخطط مسودة",
+   "new": "عقدي رفيق أشناوي، «Re-analyzing the Structure of Surah al-'Alaq Using SRA: A Critical Study on Cuypers' Methodology»، ‏QURANICA ‏13/1 (2021)، ص 165–194، ‏DOI ‏10.22452/quranica.vol13no1.7 — ملف OJS مقروء كاملًا؛ المخطط مسودة؛ النسبة موثّقة (البند 110)"
+  },
+  {
+   "id": "110-alaqAsnawi-note-head-id",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "head-id",
+   "old": "MASUK PROTOTIPE sebagai varian DRAF — keputusan pengguna 2026-12-01 (P-02).",
+   "new": "MASUK PROTOTIPE sebagai varian DRAF — keputusan pengguna 2026-12-01 (P-02); ATRIBUSI TERVALIDASI 2026-12-01 (butir 110)."
+  },
+  {
+   "id": "110-alaqAsnawi-note-head-en",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "head-en",
+   "old": "ENTERS THE PROTOTYPE as a DRAFT variant — user decision 2026-12-01 (P-02).",
+   "new": "ENTERS THE PROTOTYPE as a DRAFT variant — user decision 2026-12-01 (P-02); ATTRIBUTION VALIDATED 2026-12-01 (item 110)."
+  },
+  {
+   "id": "110-alaqAsnawi-note-head-ar",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "head-ar",
+   "old": "تدخل النموذج صيغةَ مسودة — قرار المستخدم 2026-12-01 (P-02).",
+   "new": "تدخل النموذج صيغةَ مسودة — قرار المستخدم 2026-12-01 (P-02)؛ والنسبة موثّقة 2026-12-01 (البند 110)."
+  },
+  {
+   "id": "110-alaqAsnawi-note-tail-id",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": "Skema tetap DRAF; bila keputusan ambang SRA (inventaris C §0.2) menyatakan artikel SRA peer-reviewed yang dibaca penuh cukup untuk TERVALIDASI atribusi, varian ini dapat naik ke mapStatus: \\\"validated\\\" (atribusi) tanpa mengubah isi.",
+   "new": "ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 110): Asnawi 2021, QURANICA 13/1, hlm. 165–194, DOI 10.22452/quranica.vol13no1.7, dibaca penuh (PDF OJS, 2.050 baris) — dua bagian paralel 1–8 / 9–19, BUKAN cincin; QURANICA terbitan University of Malaya (Malaysia), bukan jurnal Indonesia — kenaikan bersandar ambang umum §9A 39; QS 96 tetap diperselisihkan tanpa model utama; dissent Zellentin tetap dicatat di atas; skema tetap DRAF. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "110-alaqAsnawi-note-tail-en",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": "The scheme remains DRAFT; if the SRA-threshold decision (inventory C §0.2) holds that a peer-reviewed SRA article read in full suffices for VALIDATED attribution, this variant may rise to mapStatus: “validated” (attribution) without changing its content.",
+   "new": "ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 110): Asnawi 2021, QURANICA 13/1, pp. 165–194, DOI 10.22452/quranica.vol13no1.7, read in full (OJS PDF, 2,050 lines) — two parallel parts 1–8 / 9–19, NOT a ring; QURANICA is published by the University of Malaya (Malaysia), not an Indonesian journal — the rise rests on the general §9A 39 threshold; QS 96 remains disputed with no main model; the Zellentin dissent remains recorded above; the scheme stays DRAFT. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "110-alaqAsnawi-note-tail-ar",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "والمخطط يبقى مسودة؛ وإن قرر قرار عتبة التحليل البلاغي (الجرد C §0.2) أن مقالًا محكّمًا في التحليل البلاغي مقروءًا كاملًا يكفي للنسبة الموثّقة، جاز رفع هذه الصيغة إلى ‏mapStatus: \\\"validated\\\" ‏(نسبة) دون تغيير مضمونها.",
+   "new": "رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 110): أشناوي 2021، ‏QURANICA ‏13/1، ص 165–194، ‏DOI ‏10.22452/quranica.vol13no1.7، مقروء كاملًا (ملف OJS، 2.050 سطرًا) — جزءان متوازيان 1–8 / 9–19، ليست حلقة؛ ‏QURANICA تصدر عن جامعة ملايا (ماليزيا)، لا عن مجلة إندونيسية — والرفع يستند إلى عتبة ‏§9A 39 العامة؛ وسورة 96 تبقى متنازعًا عليها بلا نموذج رئيسي؛ واعتراض زيلنتين يبقى مدونًا أعلاه؛ والمخطط يبقى مسودة. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "110-alaqAsnawi-btn-html",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnAlaqAsnawi\">Al-'Alaq (96) — varian Asnawi 2021, dua bagian paralel 1–8 / 9–19, BUKAN cincin (DRAF)</button>",
+   "new": "data-i18n=\"btnAlaqAsnawi\">Al-'Alaq (96) — varian Asnawi 2021, dua bagian paralel 1–8 / 9–19, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "110-alaqAsnawi-btn-id",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnAlaqAsnawi: \"Al-'Alaq (96) — varian Asnawi 2021, dua bagian paralel 1–8 / 9–19, BUKAN cincin (DRAF)\"",
+   "new": "btnAlaqAsnawi: \"Al-'Alaq (96) — varian Asnawi 2021, dua bagian paralel 1–8 / 9–19, BUKAN cincin (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "110-alaqAsnawi-btn-en",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnAlaqAsnawi: \"Al-'Alaq (96) — Asnawi 2021 variant, two parallel parts 1–8 / 9–19, NOT a ring (DRAFT)\"",
+   "new": "btnAlaqAsnawi: \"Al-'Alaq (96) — Asnawi 2021 variant, two parallel parts 1–8 / 9–19, NOT a ring (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "110-alaqAsnawi-btn-ar",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnAlaqAsnawi: \"العلق (96) — صيغة أشناوي 2021، جزءان متوازيان 1–8 / 9–19، ليست حلقة (مسودة)\"",
+   "new": "btnAlaqAsnawi: \"العلق (96) — صيغة أشناوي 2021، جزءان متوازيان 1–8 / 9–19، ليست حلقة (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "110-alaqAsnawi-modelnames",
+   "butir": 110,
+   "model": "alaqAsnawi",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "alaqAsnawi:\"Al-'Alaq (96) — varian Asnawi 2021 (DRAF)\"",
+   "new": "alaqAsnawi:\"Al-'Alaq (96) — varian Asnawi 2021 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "111-maryamAbdelHaleem-mapstatus",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      maryamAbdelHaleem: {\n        pivotIndex: -1,",
+   "new": "      maryamAbdelHaleem: {\n        mapStatus: \"validated\",\n        pivotIndex: -1,"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-title-id",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "title",
+   "loc": "id",
+   "old": "Maryam (QS 19) — varian Abdel Haleem 2020: 16 seksi dalam 2 bagian 1–65 / 66–98, bukan cincin, tanpa pusat (DRAF)",
+   "new": "Maryam (QS 19) — varian Abdel Haleem 2020: 16 seksi dalam 2 bagian 1–65 / 66–98, bukan cincin, tanpa pusat (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-title-en",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "title",
+   "loc": "en",
+   "old": "Maryam (QS 19) — Abdel Haleem 2020 variant: 16 sections in 2 parts 1–65 / 66–98, not a ring, no centre (DRAFT)",
+   "new": "Maryam (QS 19) — Abdel Haleem 2020 variant: 16 sections in 2 parts 1–65 / 66–98, not a ring, no centre (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-title-ar",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "title",
+   "loc": "ar",
+   "old": "مريم (19) — صيغة عبد الحليم 2020: 16 قسمًا في جزأين 1–65 / 66–98، ليست حلقة، بلا مركز (مسودة)",
+   "new": "مريم (19) — صيغة عبد الحليم 2020: 16 قسمًا في جزأين 1–65 / 66–98، ليست حلقة، بلا مركز (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-source-id",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "source",
+   "loc": "id",
+   "old": "M. A. S. Abdel Haleem, “Sūrat Maryam (Q. 19): Comforting Muḥammad”, Journal of Qur'anic Studies 22.2 (2020), hlm. 60–85, DOI 10.3366/jqs.2020.0425 — naskah diterima (accepted manuscript) dari Repositori SOAS dibaca penuh (dossier abdel-haleem-2020-qs19.md); atribusi TERVALIDASI, skema DRAF",
+   "new": "M. A. S. Abdel Haleem, “Sūrat Maryam (Q. 19): Comforting Muḥammad”, Journal of Qur'anic Studies 22.2 (2020), hlm. 60–85, DOI 10.3366/jqs.2020.0425 — naskah diterima (accepted manuscript) dari Repositori SOAS dibaca penuh (dossier abdel-haleem-2020-qs19.md); atribusi TERVALIDASI (butir 111), skema DRAF"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-source-en",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "source",
+   "loc": "en",
+   "old": "M. A. S. Abdel Haleem, “Sūrat Maryam (Q. 19): Comforting Muḥammad”, Journal of Qur'anic Studies 22.2 (2020), pp. 60–85, DOI 10.3366/jqs.2020.0425 — the accepted manuscript from the SOAS Repository read in full (dossier abdel-haleem-2020-qs19.md); attribution VALIDATED, scheme DRAFT",
+   "new": "M. A. S. Abdel Haleem, “Sūrat Maryam (Q. 19): Comforting Muḥammad”, Journal of Qur'anic Studies 22.2 (2020), pp. 60–85, DOI 10.3366/jqs.2020.0425 — the accepted manuscript from the SOAS Repository read in full (dossier abdel-haleem-2020-qs19.md); attribution VALIDATED (item 111), scheme DRAFT"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-source-ar",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "source",
+   "loc": "ar",
+   "old": "م. أ. س. عبد الحليم، «Sūrat Maryam (Q. 19): Comforting Muḥammad»، ‏Journal of Qur'anic Studies ‏22.2 (2020)، ص 60–85، ‏DOI ‏10.3366/jqs.2020.0425 — المخطوط المقبول من مستودع SOAS مقروء كاملًا (الملف abdel-haleem-2020-qs19.md)؛ النسبة موثّقة، والمخطط مسودة",
+   "new": "م. أ. س. عبد الحليم، «Sūrat Maryam (Q. 19): Comforting Muḥammad»، ‏Journal of Qur'anic Studies ‏22.2 (2020)، ص 60–85، ‏DOI ‏10.3366/jqs.2020.0425 — المخطوط المقبول من مستودع SOAS مقروء كاملًا (الملف abdel-haleem-2020-qs19.md)؛ النسبة موثّقة (البند 111)، والمخطط مسودة"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-head-id",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "head-id",
+   "old": "MASUK PROTOTIPE sebagai DRAF — VARIAN 4 QS 19.",
+   "new": "MASUK PROTOTIPE sebagai DRAF — VARIAN 4 QS 19; ATRIBUSI TERVALIDASI 2026-12-01 (butir 111)."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-head-en",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "head-en",
+   "old": "ENTERS THE PROTOTYPE as DRAFT — VARIANT 4 for QS 19.",
+   "new": "ENTERS THE PROTOTYPE as DRAFT — VARIANT 4 for QS 19; ATTRIBUTION VALIDATED 2026-12-01 (item 111)."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-head-ar",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "head-ar",
+   "old": "يدخل النموذج مسودةً — الصيغة 4 لسورة 19.",
+   "new": "يدخل النموذج مسودةً — الصيغة 4 لسورة 19؛ والنسبة موثّقة 2026-12-01 (البند 111)."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-tail-id",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "tail-id",
+   "old": "si. Atribusi TERVALIDASI (naskah diterima SOAS dibaca penuh — dossier abdel-haleem-2020-qs19.md); skema tetap DRAF. Terjemahan ID/EN tiap segmen mengikuti pola ringkas + rujukan ke model utama Neuwirth dan masih DRAF. Peringatan Sinai (2017) berlaku.",
+   "new": "si. Atribusi TERVALIDASI (naskah diterima SOAS dibaca penuh — dossier abdel-haleem-2020-qs19.md); skema tetap DRAF. Terjemahan ID/EN tiap segmen mengikuti pola ringkas + rujukan ke model utama Neuwirth dan masih DRAF. Peringatan Sinai (2017) berlaku. ATRIBUSI NAIK KE TERVALIDASI — keputusan pengguna 2026-12-01 (butir 111): Abdel Haleem 2020, JQS 22.2, hlm. 60–85, DOI 10.3366/jqs.2020.0425, naskah diterima SOAS dibaca penuh (1.736 baris; VoR tidak dibaca) — 16 seksi dalam 2 bagian 1–65 / 66–98, BUKAN cincin; S15 = 88–96 dengan diskrepansi “89–96” (daftar isi) vs “88–96” (judul + pembahasan) tetap dicatat di atas; caveat paginasi naskah ≠ VoR dan Table 1 yang tidak muncul dalam ekstraksi tetap dicatat di atas; skema tetap DRAF. TERVALIDASI di sini berarti atribusi terverifikasi dari bukti primer, bukan kebenaran skema."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-tail-en",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "tail-en",
+   "old": " manuscript read in full — dossier abdel-haleem-2020-qs19.md); the scheme remains DRAFT. The ID/EN translation of each segment follows the summary + cross-reference pattern to the main Neuwirth model and remains DRAFT. Sinai's (2017) caution applies.",
+   "new": " manuscript read in full — dossier abdel-haleem-2020-qs19.md); the scheme remains DRAFT. The ID/EN translation of each segment follows the summary + cross-reference pattern to the main Neuwirth model and remains DRAFT. Sinai's (2017) caution applies. ATTRIBUTION RAISED TO VALIDATED — user decision 2026-12-01 (item 111): Abdel Haleem 2020, JQS 22.2, pp. 60–85, DOI 10.3366/jqs.2020.0425, the SOAS accepted manuscript read in full (1,736 lines; the VoR not read) — 16 sections in 2 parts 1–65 / 66–98, NOT a ring; S15 = 88–96 with the “89–96” (contents) vs “88–96” (heading + discussion) discrepancy still recorded above; the manuscript-pagination ≠ VoR caveat and the Table 1 absent from the extraction remain recorded above; the scheme stays DRAFT. VALIDATED here means attribution verified from primary evidence, not the truth of the scheme."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-note-tail-ar",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "modelNote",
+   "loc": "tail-ar",
+   "old": "الاستخراج ولا يُعاد بناؤه. والنسبة موثّقة (المخطوط المقبول من SOAS مقروء كاملًا — الملف abdel-haleem-2020-qs19.md)؛ والمخطط يبقى مسودة. وترجمتا ID/EN لكل مقطع على نمط الخلاصة + الإحالة إلى نموذج نويفيرت الرئيس وتبقيان مسودة. وتحذير سيناي (2017) سارٍ.",
+   "new": "الاستخراج ولا يُعاد بناؤه. والنسبة موثّقة (المخطوط المقبول من SOAS مقروء كاملًا — الملف abdel-haleem-2020-qs19.md)؛ والمخطط يبقى مسودة. وترجمتا ID/EN لكل مقطع على نمط الخلاصة + الإحالة إلى نموذج نويفيرت الرئيس وتبقيان مسودة. وتحذير سيناي (2017) سارٍ. رُفعت النسبة إلى موثّقة — قرار المستخدم 2026-12-01 (البند 111): عبد الحليم 2020، ‏JQS ‏22.2، ص 60–85، ‏DOI ‏10.3366/jqs.2020.0425، المخطوط المقبول من ‏SOAS مقروء كاملًا (1.736 سطرًا؛ والنسخة المنشورة لم تُقرأ) — 16 قسمًا في جزأين 1–65 / 66–98، ليست حلقة؛ والقسم 15 = 88–96 مع التباين “89–96” (الفهرس) مقابل “88–96” (العنوان والمناقشة) مدون أعلاه؛ وتحفظ ترقيم المخطوط مقابل النسخة المنشورة والجدول 1 الغائب عن الاستخراج مدونان أعلاه؛ والمخطط يبقى مسودة. و«موثّقة» هنا تعني أن النسبة موثقة بدليل أولي، لا صحة المخطط."
+  },
+  {
+   "id": "111-maryamAbdelHaleem-btn-html",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnMaryamAbdelHaleem\">Maryam (19) — varian Abdel Haleem 2020, 16 seksi 2 bagian, bukan cincin (DRAF)</button>",
+   "new": "data-i18n=\"btnMaryamAbdelHaleem\">Maryam (19) — varian Abdel Haleem 2020, 16 seksi 2 bagian, bukan cincin (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "111-maryamAbdelHaleem-btn-id",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnMaryamAbdelHaleem: \"Maryam (19) — varian Abdel Haleem 2020, 16 seksi 2 bagian, bukan cincin (DRAF)\"",
+   "new": "btnMaryamAbdelHaleem: \"Maryam (19) — varian Abdel Haleem 2020, 16 seksi 2 bagian, bukan cincin (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "111-maryamAbdelHaleem-btn-en",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnMaryamAbdelHaleem: \"Maryam (19) — Abdel Haleem 2020 variant, 16 sections in 2 parts, not a ring (DRAFT)\"",
+   "new": "btnMaryamAbdelHaleem: \"Maryam (19) — Abdel Haleem 2020 variant, 16 sections in 2 parts, not a ring (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "111-maryamAbdelHaleem-btn-ar",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnMaryamAbdelHaleem: \"مريم (19) — صيغة عبد الحليم 2020، 16 قسمًا في جزأين، ليست حلقة (مسودة)\"",
+   "new": "btnMaryamAbdelHaleem: \"مريم (19) — صيغة عبد الحليم 2020، 16 قسمًا في جزأين، ليست حلقة (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "111-maryamAbdelHaleem-modelnames",
+   "butir": 111,
+   "model": "maryamAbdelHaleem",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "maryamAbdelHaleem:\"Maryam (19) — varian Abdel Haleem 2020 (DRAF)\"",
+   "new": "maryamAbdelHaleem:\"Maryam (19) — varian Abdel Haleem 2020 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "115-muddaththirCuypers-mapstatus",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      muddaththirCuypers: {\n        pivotIndex: 6,",
+   "new": "      muddaththirCuypers: {\n        mapStatus: \"validated\",\n        pivotIndex: 6,"
+  },
+  {
+   "id": "115-muddaththirCuypers-title-id",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "title",
+   "loc": "id",
+   "old": "Al-Muddaththir (QS 74) — Cuypers dkk. 2014: cincin AXA', pusat ayat 31 (DRAF)",
+   "new": "Al-Muddaththir (QS 74) — Cuypers dkk. 2014: cincin AXA', pusat ayat 31 (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "115-muddaththirCuypers-title-en",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "title",
+   "loc": "en",
+   "old": "Al-Muddaththir (QS 74) — Cuypers et al. 2014: AXA' ring, centre verse 31 (DRAFT)",
+   "new": "Al-Muddaththir (QS 74) — Cuypers et al. 2014: AXA' ring, centre verse 31 (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "115-muddaththirCuypers-title-ar",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "title",
+   "loc": "ar",
+   "old": "المدثر (74) — كويبرس وآخرون 2014: حلقة AXA'، المركز الآية 31 (مسودة)",
+   "new": "المدثر (74) — كويبرس وآخرون 2014: حلقة AXA'، المركز الآية 31 (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "115-muddaththirCuypers-btn-html",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnMuddaththirCuypers\">Al-Muddaththir (74) — Cuypers dkk. 2014, cincin AXA', pusat ay. 31 (DRAF)</button>",
+   "new": "data-i18n=\"btnMuddaththirCuypers\">Al-Muddaththir (74) — Cuypers dkk. 2014, cincin AXA', pusat ay. 31 (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "115-muddaththirCuypers-btn-id",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnMuddaththirCuypers: \"Al-Muddaththir (74) — Cuypers dkk. 2014, cincin AXA', pusat ay. 31 (DRAF)\"",
+   "new": "btnMuddaththirCuypers: \"Al-Muddaththir (74) — Cuypers dkk. 2014, cincin AXA', pusat ay. 31 (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "115-muddaththirCuypers-btn-en",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnMuddaththirCuypers: \"Al-Muddaththir (74) — Cuypers et al. 2014, AXA' ring, centre v. 31 (DRAFT)\"",
+   "new": "btnMuddaththirCuypers: \"Al-Muddaththir (74) — Cuypers et al. 2014, AXA' ring, centre v. 31 (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "115-muddaththirCuypers-btn-ar",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnMuddaththirCuypers: \"المدثر (74) — كويبرس وآخرون 2014، حلقة AXA'، المركز الآية 31 (مسودة)\"",
+   "new": "btnMuddaththirCuypers: \"المدثر (74) — كويبرس وآخرون 2014، حلقة AXA'، المركز الآية 31 (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "115-muddaththirCuypers-modelnames",
+   "butir": 115,
+   "model": "muddaththirCuypers",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "muddaththirCuypers:\"Al-Muddaththir (74) — Cuypers dkk. 2014 (DRAF)\"",
+   "new": "muddaththirCuypers:\"Al-Muddaththir (74) — Cuypers dkk. 2014 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "116-buruj-mapstatus",
+   "butir": 116,
+   "model": "buruj",
+   "field": "mapStatus",
+   "loc": "RING_MODELS",
+   "old": "      buruj: {\n        pivotIndex: 3,",
+   "new": "      buruj: {\n        mapStatus: \"validated\",\n        pivotIndex: 3,"
+  },
+  {
+   "id": "116-buruj-title-id",
+   "butir": 116,
+   "model": "buruj",
+   "field": "title",
+   "loc": "id",
+   "old": "Struktur cermin — Al-Buruj (QS 85), Cuypers 2001: ABC / x / C′B′A′ — pusat x 10–11 (DRAF sebagai model; atribusi TERVALIDASI)",
+   "new": "Struktur cermin — Al-Buruj (QS 85), Cuypers 2001: ABC / x / C′B′A′ — pusat x 10–11 (TERVALIDASI atribusi; skema tetap DRAF)"
+  },
+  {
+   "id": "116-buruj-title-en",
+   "butir": 116,
+   "model": "buruj",
+   "field": "title",
+   "loc": "en",
+   "old": "Mirror structure — Al-Buruj (QS 85), Cuypers 2001: ABC / x / C′B′A′ — centre x 10–11 (DRAFT as a model; attribution VALIDATED)",
+   "new": "Mirror structure — Al-Buruj (QS 85), Cuypers 2001: ABC / x / C′B′A′ — centre x 10–11 (VALIDATED attribution; scheme stays DRAFT)"
+  },
+  {
+   "id": "116-buruj-title-ar",
+   "butir": 116,
+   "model": "buruj",
+   "field": "title",
+   "loc": "ar",
+   "old": "البنية المرآتية — البروج (85)، كويبرس 2001: ABC / x / C′B′A′ — المركز x ‏10–11 (مسودة بوصفه نموذجًا؛ النسبة موثّقة)",
+   "new": "البنية المرآتية — البروج (85)، كويبرس 2001: ABC / x / C′B′A′ — المركز x ‏10–11 (موثّقة النسبة؛ المخطط يبقى مسودة)"
+  },
+  {
+   "id": "116-buruj-source-id",
+   "butir": 116,
+   "model": "buruj",
+   "field": "source",
+   "loc": "id",
+   "old": "Michel Cuypers, «Structures rhétoriques des sourates 85 à 90», Annales islamologiques 35 (2001), hlm. 27–99, IFAO — §1 QS 85 di hlm. 27–39, teks primer PDF IFAO dibaca langsung (http://www.ifao.egnet.net/anisl/35/3); status model DRAF",
+   "new": "Michel Cuypers, «Structures rhétoriques des sourates 85 à 90», Annales islamologiques 35 (2001), hlm. 27–99, IFAO — §1 QS 85 di hlm. 27–39, teks primer PDF IFAO dibaca langsung (http://www.ifao.egnet.net/anisl/35/3); status model: atribusi TERVALIDASI; skema DRAF"
+  },
+  {
+   "id": "116-buruj-source-en",
+   "butir": 116,
+   "model": "buruj",
+   "field": "source",
+   "loc": "en",
+   "old": "Michel Cuypers, 'Structures rhétoriques des sourates 85 à 90', Annales islamologiques 35 (2001), pp. 27–99, IFAO — §1 on QS 85 at pp. 27–39, the IFAO PDF primary text read directly (http://www.ifao.egnet.net/anisl/35/3); DRAFT model status",
+   "new": "Michel Cuypers, 'Structures rhétoriques des sourates 85 à 90', Annales islamologiques 35 (2001), pp. 27–99, IFAO — §1 on QS 85 at pp. 27–39, the IFAO PDF primary text read directly (http://www.ifao.egnet.net/anisl/35/3); model status: attribution VALIDATED; scheme DRAFT"
+  },
+  {
+   "id": "116-buruj-source-ar",
+   "butir": 116,
+   "model": "buruj",
+   "field": "source",
+   "loc": "ar",
+   "old": "ميشيل كويبرس، «Structures rhétoriques des sourates 85 à 90»، Annales islamologiques ‏35 (2001)، ص 27–99، IFAO — الفقرة 1 عن سورة 85 في ص 27–39، والنص الأولي من ملف IFAO مقروء مباشرة (http://www.ifao.egnet.net/anisl/35/3)؛ حالة النموذج مسودة",
+   "new": "ميشيل كويبرس، «Structures rhétoriques des sourates 85 à 90»، Annales islamologiques ‏35 (2001)، ص 27–99، IFAO — الفقرة 1 عن سورة 85 في ص 27–39، والنص الأولي من ملف IFAO مقروء مباشرة (http://www.ifao.egnet.net/anisl/35/3)؛ حالة النموذج: النسبة موثّقة؛ المخطط مسودة"
+  },
+  {
+   "id": "116-buruj-btn-html",
+   "butir": 116,
+   "model": "buruj",
+   "field": "button",
+   "loc": "html",
+   "old": "data-i18n=\"btnBuruj\">Al-Buruj (85) — ABC/x/C′B′A′ Cuypers 2001 (DRAF sebagai model; atribusi TERVALIDASI)</button>",
+   "new": "data-i18n=\"btnBuruj\">Al-Buruj (85) — ABC/x/C′B′A′ Cuypers 2001 (TERVALIDASI atribusi; skema tetap DRAF)</button>"
+  },
+  {
+   "id": "116-buruj-btn-id",
+   "butir": 116,
+   "model": "buruj",
+   "field": "button",
+   "loc": "i18n-id",
+   "old": "btnBuruj: \"Al-Buruj (85) — ABC/x/C′B′A′ Cuypers 2001 (DRAF sebagai model; atribusi TERVALIDASI)\"",
+   "new": "btnBuruj: \"Al-Buruj (85) — ABC/x/C′B′A′ Cuypers 2001 (TERVALIDASI atribusi; skema tetap DRAF)\""
+  },
+  {
+   "id": "116-buruj-btn-en",
+   "butir": 116,
+   "model": "buruj",
+   "field": "button",
+   "loc": "i18n-en",
+   "old": "btnBuruj: \"Al-Buruj (85) — ABC/x/C′B′A′, Cuypers 2001 (DRAFT as a model; attribution VALIDATED)\"",
+   "new": "btnBuruj: \"Al-Buruj (85) — ABC/x/C′B′A′, Cuypers 2001 (VALIDATED attribution; scheme stays DRAFT)\""
+  },
+  {
+   "id": "116-buruj-btn-ar",
+   "butir": 116,
+   "model": "buruj",
+   "field": "button",
+   "loc": "i18n-ar",
+   "old": "btnBuruj: \"البروج (85) — ABC/x/C′B′A′، كويبرس 2001 (مسودة بوصفه نموذجًا؛ النسبة موثّقة)\"",
+   "new": "btnBuruj: \"البروج (85) — ABC/x/C′B′A′، كويبرس 2001 (موثّقة النسبة؛ المخطط يبقى مسودة)\""
+  },
+  {
+   "id": "116-buruj-modelnames",
+   "butir": 116,
+   "model": "buruj",
+   "field": "MODEL_NAMES",
+   "loc": "MODEL_NAMES",
+   "old": "buruj:\"Al-Buruj (85) — Cuypers 2001 (DRAF)\"",
+   "new": "buruj:\"Al-Buruj (85) — Cuypers 2001 (TERVALIDASI atribusi)\""
+  },
+  {
+   "id": "114-maryamCZ-source-id",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "source",
+   "loc": "id",
+   "old": "; atribusi TERVALIDASI untuk yang terbaca itu, skema DRAF",
+   "new": "; atribusi DRAF — yang terbaca hanya pratinjau (Pendahuluan + General Outline + General Conclusion); bab analisis belum dibaca; tiga sekuens adopsi Blachère, bukan analisis penulis sendiri; skema DRAF"
+  },
+  {
+   "id": "114-maryamCZ-source-en",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "source",
+   "loc": "en",
+   "old": "; attribution VALIDATED for what was read, scheme DRAFT",
+   "new": "; attribution DRAFT — only the preview was read (Introduction + General Outline + General Conclusion); the analysis chapters have not been read; the three sequences adopt Blachère, they are not the authors' own analysis; scheme DRAFT"
+  },
+  {
+   "id": "114-maryamCZ-source-ar",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "source",
+   "loc": "ar",
+   "old": "؛ النسبة موثّقة لما قُرئ، والمخطط مسودة",
+   "new": "؛ النسبة مسودة — المقروء معاينة فقط (المقدمة و«General Outline» و«General Conclusion»)؛ وفصول التحليل لم تُقرأ؛ والتسلسلات الثلاثة اعتماد على بلاشير لا تحليل خاص بالمؤلفين؛ والمخطط مسودة"
+  },
+  {
+   "id": "114-maryamCZ-note-head-id",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "modelNote",
+   "loc": "head-id",
+   "old": "Atribusi TERVALIDASI (Pendahuluan + Kesimpulan Umum dibaca langsung); skema tetap DRAF.",
+   "new": "Atribusi DRAF — yang terbaca hanya pratinjau (Pendahuluan + General Outline + General Conclusion); bab analisis belum dibaca; sekuens adopsi Blachère; skema tetap DRAF."
+  },
+  {
+   "id": "114-maryamCZ-note-head-en",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "modelNote",
+   "loc": "head-en",
+   "old": "Attribution VALIDATED (the Introduction + General Conclusion read directly); the scheme remains DRAFT.",
+   "new": "Attribution DRAFT — only the preview was read (the Introduction + General Outline + General Conclusion); the analysis chapters have not been read; the sequences adopt Blachère; the scheme remains DRAFT."
+  },
+  {
+   "id": "114-maryamCZ-note-head-ar",
+   "butir": 114,
+   "model": "maryamCZ",
+   "field": "modelNote",
+   "loc": "head-ar",
+   "old": "النسبة موثّقة ‏(المقدمة والخاتمة العامة مقروءتان مباشرة)؛ والمخطط يبقى مسودة.",
+   "new": "النسبة مسودة — المقروء معاينة فقط ‏(المقدمة والخاتمة العامة)؛ وفصول التحليل لم تُقرأ؛ والتسلسلات اعتماد على بلاشير؛ والمخطط يبقى مسودة."
+  }
+ ],
+ "notes": [
+  "adiyat: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "takathur: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "asr: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "humazah: caveat revisi buku Inggris 2018 SUDAH ADA di modelNote live ID/EN/AR (hlm. 226/236/239/240 per model) — tanpa penggantian baru.",
+  "99-101: pernyataan BUKAN cincin SUDAH ADA di modelNote live (adiyat/takathur/asr); 102: konsentris + pusat ay. 5 + Neuwirth hlm. 233 SUDAH ADA — tanpa penggantian baru.",
+  "111: diskrepansi S15 89-96 vs 88-96, caveat paginasi naskah ≠ VoR, Table 1 SUDAH ADA di modelNote live — tanpa penggantian baru.",
+  "110: dissent Zellentin SUDAH ADA di modelNote live — tanpa penggantian baru.",
+  "114: klaim 'atribusi TERVALIDASI' ADA 2x per bahasa di maryamCZ (source + modelNote head) — dipersempit (Bagian C).",
+  "layBadge Lapisan Munasabah (5 TERVALIDASI · 2 DRAF, rantai al-Gharnathi + pasangan 19↔42) TIDAK disentuh: itu lencana lapisan munasabah, bukan model cincin; frasa '5 lapisan TERVALIDASI' di riwayat keputusan §9A 31 adalah catatan historis — tidak diubah.",
+  "115: source + modelNote muddaththirCuypers TIDAK diubah — keduanya sudah menyatakan atribusi TERVALIDASI (source: 'atribusi TERVALIDASI, skema DRAF'; modelNote: 'Atribusi TERVALIDASI (PDF StRBS 37 dibaca penuh); skema tetap DRAF'). CATATAN UNTUK KOORDINATOR (di luar cakupan): ekor modelNote masih berbunyi 'keputusan pengguna atas pertanyaan B-06 ... masih menunggu' — bertentangan dengan §9A 38 yang sudah memutuskan atribusi TERVALIDASI; perlu putusan terpisah, bukan payload ini.",
+  "116: modelNote buruj TIDAK diubah — sudah menyatakan atribusi TERVALIDASI ('Status pusat 10–11 TIDAK berubah: TERVALIDASI sebagai atribusi Cuypers ...').",
+  "114: TIDAK ada perubahan judul/tombol/MODEL_NAMES/mapStatus — tetap (DRAF). CATATAN ATRIBUSI PENTING di tengah modelNote (keputusan BUKU 2024 mengadopsi Blachère, bukan Zahniser 2021; bab analisis TIDAK termasuk pratinjau) sudah benar dan TIDAK diubah."
+ ]
+}
