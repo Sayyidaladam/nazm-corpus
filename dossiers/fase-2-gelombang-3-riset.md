@@ -5,7 +5,7 @@ Prototipe tidak disentuh sama sekali (antrean edit penuh: entri QS 77 + model Ge
 
 ## Jalur 1 — Audit al-Gharnathi / Ibn al-Zubayr (w. 708 H), *al-Burhan fi Tanasub Suwar al-Qur'an*
 
-Dossier: [gharnathi-audit-qs1-10.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/gharnathi-audit-qs1-10.md) (~47 KB)
+Dossier: [gharnathi-audit-qs1-10.md](gharnathi-audit-qs1-10.md) (~47 KB)
 
 ### Terverifikasi dari primer (TERVALIDASI)
 - Sumber: teks Shamela ed. Muhammad Sha'bani (Wizarah al-Awqaf Maroko, 1410 H/1990 M, 386 hlm.) — Muqaddimah, Bab al-Ta'rif, dan bab QS 1–10 dibaca lengkap; daftar isi lengkap dibaca dari cermin alsunniah.com (keduanya cocok soal edisi). Edisi Dar Ibn al-Jawzi (tahqiq Sa'id b. Jum'ah al-Fallah, cet. 2) ditemukan di archive.org, tapi OCR isinya rusak berat — tidak dipakai verifikasi. Nomor ayat dicek satu per satu ke Tanzil v1.1 (hash SHA-256 cocok).
@@ -41,7 +41,7 @@ Teks Shamela memuat **10 nomor ayat yang salah** (lafaz ayatnya cocok dengan Tan
 
 ## Jalur 2 — QS 19 Maryam (Neuwirth + Zahniser)
 
-Dossier: [qs19-maryam-neuwirth-zahniser.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/qs19-maryam-neuwirth-zahniser.md) (921 baris, ~60 KB, 12 bagian)
+Dossier: [qs19-maryam-neuwirth-zahniser.md](qs19-maryam-neuwirth-zahniser.md) (921 baris, ~60 KB, 12 bagian)
 
 ### Neuwirth — pembagian I 1–65 / II 66–98: isinya terkonfirmasi, tapi BUKAN dari teks Neuwirth langsung
 - Tabel lengkap Neuwirth direproduksi verbatim oleh Toorawa (*JQS* 13.1, 2011, hlm. 27–29 — dibaca penuh) dengan sitasi eksplisit "Neuwirth, *Studien*, ed. ke-2 2007, **hlm. 269**" (cat. kaki 24). Isinya: **I *Accounts* 1–65** (A Zakaria 1–15; B Maryam 16–40; C Ibrahim dkk. 41–65) dan **II *Polemic* 66–98** (a 66–74; b 75–95; c 96–98).
@@ -72,7 +72,7 @@ Neuwirth 2007 hlm. 269 (jalur: ILL/pembelian De Gruyter); Zahniser Bab 4 hlm. 92
 
 ## Jalur 3 — QS 15 al-Hijr (*Reflektika* 2022)
 
-Dossier: [qs15-hijr-reflektika-2022.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/qs15-hijr-reflektika-2022.md)
+Dossier: [qs15-hijr-reflektika-2022.md](qs15-hijr-reflektika-2022.md)
 
 ### Terverifikasi dari primer (TERVALIDASI)
 - Artikel **berhasil diakses legal dan dibaca lengkap** (PDF 47 hlm., gratis dari OJS UNIA): **Muhammady, Abu Bakar, Musafa'ah & Asnawi**, "Struktur Surat al-Hijr Perspektif Semitic Rhetorical Analysis (SRA)", *Reflektika* Vol. 17 No. 2, Juli–Desember 2022, **hlm. 295–341**, DOI 10.28944/reflektika.v17i2.816. Koreksi: penulisnya **empat orang** (Asnawi penulis keempat), bukan penulis tunggal.

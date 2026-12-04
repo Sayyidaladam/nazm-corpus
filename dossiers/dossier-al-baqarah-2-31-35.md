@@ -125,8 +125,8 @@ Pemetaan D-01 s.d. D-13 mengikuti dossier 2:1–5 (D-09 diganti topik, karena hu
 DRAF tambahan: Hamka 2:31–32 (hanya kutipan sekunder, Juz I hlm. 204–205 DRAF); Hamka 2:34 (rincian "Iblis pada mulanya sangat taat" dan "musuh manusia berupa roh jahat" hanya dari kajian jurnal sekunder — DRAF; kutipan jin/Iblis dari *Al-Azhar* Juz 29–30 adalah rujukan silang, bukan uraian 2:34); Quraish Shihab 2:33 (pendapat Ibn Abbas tentang yang disembunyikan hanya dari artikel sekunder — DRAF; yang terverifikasi dari *Al-Mishbah* adalah pendapat yang dikutip dari *Al-Jalalain*); Quraish Shihab 2:34 (nama *Azazil* disampaikan dengan kata "konon" — DRAF); Kemenag (tahlili) 2:31–33 (lengkap terverifikasi via cermin sekunder, bukan portal resmi — perlu cek langsung ke cetakan/portal resmi Kemenag); etimologi "Iblis" (pluralitas, DRAF); semua nomor halaman cetak DRAF.
 
 ## 8. Berkas kerja subagen
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-31-35.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-31-35.md)
-- Validasi: [validasi-al-baqarah-2-31-35.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-31-35.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-31-35.md`
+- Validasi: `validasi-al-baqarah-2-31-35.md`
 - Anotasi dan perbandingan tafsir: diserahkan sebagai laporan agen (digabungkan di atas).
 
 ## 9. Catatan rekonsiliasi koordinator

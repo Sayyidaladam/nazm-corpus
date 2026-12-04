@@ -98,7 +98,7 @@ DRAF tambahan: uraian Hamka QS 2:13 dan 2:14 kosong dalam penelusuran ini dan ti
 
 ## 8. Berkas kerja subagen
 - Teks & terjemahan: QS 2:11–15 (Tanzil v1.1, Kemenag 2019, Saheeh International; halaman 3 Mushaf Madinah menurut sumber tata letak).
-- Validasi: [validasi-al-baqarah-2-11-15.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-11-15.md)
+- Validasi: `validasi-al-baqarah-2-11-15.md`
 - Anotasi: 60 token, 17 akar (14 TERVALIDASI, 3 DRAF), 30 token fungsi tanpa akar; hitungan QAC cocok 100% dengan Bayna.co.
 
 Prinsip penutup: setiap klaim ada sumbernya; AI membantu, bukan menggantikan mufasir. Yang belum diputuskan dicatat sebagai belum diputuskan; yang belum diperiksa berlabel DRAF.

@@ -151,8 +151,8 @@ DRAF tambahan: *la'alla* adalah partikel *tarajjī* ("agar, supaya") — mengapa
 
 ## 8. Berkas kerja subagen
 
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-21-25.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-21-25.md)
-- Validasi: [validasi-al-baqarah-2-21-25.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-21-25.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-21-25.md`
+- Validasi: `validasi-al-baqarah-2-21-25.md`
 - Anotasi dan perbandingan tafsir: diserahkan sebagai laporan agen (digabungkan di atas).
 
 Prinsip penutup: setiap klaim ada sumbernya; AI membantu, bukan menggantikan mufasir. Yang belum diputuskan dicatat sebagai belum diputuskan; yang belum diperiksa berlabel DRAF.

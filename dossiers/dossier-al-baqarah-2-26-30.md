@@ -184,8 +184,8 @@ DRAF tambahan: rincian biologi nyamuk dalam Kemenag tahlili (jenis, metamorfosis
 
 ## 8. Berkas kerja subagen
 
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-26-30.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-26-30.md)
-- Validasi: [validasi-al-baqarah-2-26-30.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-26-30.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-26-30.md`
+- Validasi: `validasi-al-baqarah-2-26-30.md`
 - Anotasi: laporan agen anotasi digabungkan di §4 di atas (berkas kerja awal agen sempat ditulis ke berkas dossier ini, lalu diganti dossier gabungan ini).
 - Perbandingan tafsir: laporan agen tafsir digabungkan di §5 di atas.
 

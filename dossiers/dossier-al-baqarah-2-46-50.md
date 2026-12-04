@@ -158,10 +158,10 @@ DRAF tambahan: Hamka 2:41–45 dibaca dari pemindaian daring (OCR blogspot, Juz 
 
 ## 8. Berkas kerja subagen
 
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-46-50.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-46-50.md) (620 baris)
-- Anotasi: [anotasi-al-baqarah-2-46-50.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/anotasi-al-baqarah-2-46-50.md) (338 baris)
-- Perbandingan tafsir: [tafsir-al-baqarah-2-46-50.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/tafsir-al-baqarah-2-46-50.md)
-- Validasi: [validasi-al-baqarah-2-46-50.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-46-50.md) (86 KB)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-46-50.md` (620 baris)
+- Anotasi: `anotasi-al-baqarah-2-46-50.md` (338 baris)
+- Perbandingan tafsir: `tafsir-al-baqarah-2-46-50.md`
+- Validasi: `validasi-al-baqarah-2-46-50.md` (86 KB)
 
 ## 9. Catatan rekonsiliasi koordinator
 

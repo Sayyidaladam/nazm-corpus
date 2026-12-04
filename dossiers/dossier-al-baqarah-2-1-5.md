@@ -207,9 +207,9 @@ Yang secara sadar TIDAK dilakukan: tidak ada tabel "varian — dibaca oleh — c
 
 ## 9. Berkas kerja subagen
 
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-1-5.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-1-5.md)
-- Validasi: [validasi-al-baqarah-2-1-5.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-1-5.md)
-- Anotasi: [anotasi-al-baqarah-2-1-5.md](sandbox://workspace/quran-corpus/anotasi-al-baqarah-2-1-5.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-1-5.md`
+- Validasi: `validasi-al-baqarah-2-1-5.md`
+- Anotasi: `anotasi-al-baqarah-2-1-5.md`
 
 ## Prinsip penutup
 Sama seperti Al-Fatihah — setiap klaim ada sumbernya; AI membantu, bukan menggantikan mufasir. Yang belum diputuskan dicatat sebagai belum diputuskan; yang belum diperiksa berlabel DRAF.

@@ -150,10 +150,10 @@ Pemetaan D-01 s.d. D-13 mengikuti dossier 2:1–5; D-14 waqf dan D-15 i'rab meng
 DRAF tambahan: Hamka 2:51–55 dibaca dari pemindaian daring (OCR archive.org, hlm. buku 191–195) — halaman cetak DRAF; Quraish Shihab 2:51–55 dari pemindaian daring (hlm. 213–220 penomoran pemindaian) — belum dicocokkan dengan cetakan Lentera Hati; Kemenag tahlili via cermin muslimkita.id/quranmazid.com/langit7.id — belum diverifikasi langsung ke situs resmi Kemenag; catatan kaki Kemenag 2019 no. 25–27 dibaca dari JSON laman Bimas dan disilang-cek identik dengan afdhalilahi.com — status cetak tetap DRAF; hitungan huruf agregator belum diambil; tidak ada asbabun nuzul yang ditempelkan pada ayat-ayat ini.
 
 ## 8. Berkas kerja subagen
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-51-55.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-51-55.md)
-- Anotasi: [anotasi-al-baqarah-2-51-55.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/anotasi-al-baqarah-2-51-55.md)
-- Perbandingan tafsir: [tafsir-al-baqarah-2-51-55.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/tafsir-al-baqarah-2-51-55.md)
-- Validasi: [validasi-al-baqarah-2-51-55.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-51-55.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-51-55.md`
+- Anotasi: `anotasi-al-baqarah-2-51-55.md`
+- Perbandingan tafsir: `tafsir-al-baqarah-2-51-55.md`
+- Validasi: `validasi-al-baqarah-2-51-55.md`
 
 ## 9. Catatan rekonsiliasi koordinator
 1. **Encoding:** tim teks menghitung dari berkas Tanzil asli yang diunduh ulang (SHA-256 identik) — tatweel 0, dagger alif 13, alif waslah 11, maddah 3, mīm kecil U+06E2 ×2, nol kecil 2, ṣilah yā' 2, ṣilah wāw 1, alif maqṣūrah 7 — dan kolom Arab disisipkan programatis lalu dicek ulang (10/10 baris identik codepoint-per-codepoint). Yang dipakai: hitungan berkas asli tim teks. Catatan tim anotasi bahwa "unduhan Tanzil 404" adalah keterbatasan mesinnya, bukan berkasnya; klaim M-03 tim anotasi (verifikasi byte-per-byte belum dilakukan sesi ini) sudah dijawab oleh pemeriksaan programatis tim teks dan tim validasi.

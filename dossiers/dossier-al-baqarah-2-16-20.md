@@ -143,8 +143,8 @@ DRAF tambahan: Hamka 2:16 (uraian primer utuh belum dibaca; hanya sebagian via k
 
 ## 8. Berkas kerja subagen
 
-- Teks & terjemahan: [dossier-teks-terjemahan-qs-2-16-20.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-teks-terjemahan-qs-2-16-20.md)
-- Validasi: [validasi-al-baqarah-2-16-20.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/validasi-al-baqarah-2-16-20.md)
+- Teks & terjemahan: `dossier-teks-terjemahan-qs-2-16-20.md`
+- Validasi: `validasi-al-baqarah-2-16-20.md`
 - Anotasi dan perbandingan tafsir: diserahkan sebagai laporan agen (digabungkan di atas).
 
 Sumber yang diperiksa tim: standar `workspace/goals/qur-an-corpus-lab/standar-korpus.md`; Tanzil https://tanzil.net/download/ (v1.1, Feb 2021); Bimas https://bimasislam.kemenag.go.id/al-quran/al-baqarah (dibaca langsung 2026-11-30); Bayna.co https://bayna.co/en/koran/2/; QAC word-by-word https://corpus.quran.com/wordbyword.jsp?chapter=2&verse=16 s.d. 20; Saheeh International via legacy.quran.com, tartil.app, archive.org; Kemenag tahlili via https://www.muslimkita.id/quran/al-baqarah/16/ s.d. /20/; Al-Mishbah Jilid 1 salinan daring https://rezaervani.com/maktabah/tafsiralmishbahjilid1_quraishshihab/131, /132, /133, /136, /137; Hamka via kajian sekunder UIN Walisongo dan transkripsi daring "Nifaq II" (blogspot) serta Wattpad.
