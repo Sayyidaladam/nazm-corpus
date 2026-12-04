@@ -31,3 +31,15 @@ Every word and claim is labelled **TERVALIDASI** (validated) or **DRAF** (draft)
 ## License note
 
 Summaries and short attributed quotations only. Hamka is protected until 2051; Al-Mishbah is protected; Kemenag texts need a copyright-page check; Saheeh International is non-commercial.
+
+## License
+
+This repository is dual-licensed — see [LICENSE](LICENSE) for the full texts:
+
+- **Code** (the project's software and tooling) — MIT License.
+- **Original content & data** (annotation layers, summaries, dossiers,
+  standards, and documentation written for this project) — CC BY 4.0,
+  with attribution to Ahmad Sayyid Al Adam and a link to this repository.
+
+Third-party texts are **not** covered by these licenses; they remain under
+their own terms as set out in the License note above.
