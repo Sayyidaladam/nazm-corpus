@@ -4,7 +4,7 @@ Sintesis koordinator, 2026-12-01. Tiga jalur riset paralel; prototipe TIDAK dise
 
 ## 1. Ekstraksi al-Biqa'i *Nazm al-Durar* pilot QS 81–86
 
-Berkas tim: [ekstraksi-biqai-81-86.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/ekstraksi-biqai-81-86.md) (847 baris).
+Berkas tim: [ekstraksi-biqai-81-86.md](ekstraksi-biqai-81-86.md) (847 baris).
 
 **Metode:** primer dibaca langsung — Shamela as-Sunniyyah (*Nazm al-Durar* j. 21, hlm. 275–303 dibaca penuh: QS 81 lengkap + QS 82:1–8), quranpedia.net (book 168), halaman per ayat quran-tafsir.net + greattafsirs.com untuk sisanya (teks kata-per-kata sama dengan Shamela di semua titik silang). Teks Arab Qur'an diverifikasi dari Tanzil v1.1: QS 81=29, 82=19, 83=36, 84=25, 85=22, 86=17 ayat (total 148).
 
@@ -26,7 +26,7 @@ Berkas tim: [ekstraksi-biqai-81-86.md](sandbox://workspace/goals/qur-an-corpus-l
 
 ## 2. QS 38 Sad (Neuwirth)
 
-Berkas tim: [dossier-qs38-neuwirth.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-qs38-neuwirth.md).
+Berkas tim: [dossier-qs38-neuwirth.md](dossier-qs38-neuwirth.md).
 
 **Primer dibaca langsung:** Neuwirth, *Handkommentar* Bd. 2/1 (2017), utuh via Corpus Coranicum (BBAW) — halaman komentar QS 38 (3.006 baris: transkripsi, komentar ayat demi ayat, Literarkritik, Komposition, Analyse und Deutung). Neuwirth 2006, *Cambridge Companion* bab 5, dibaca utuh; QS 38 hanya disebut sekali (hlm. 110, Q 38:1 sebagai contoh sumpah pembuka kitab), tanpa skema per-ayat.
 
@@ -43,7 +43,7 @@ Berkas tim: [dossier-qs38-neuwirth.md](sandbox://workspace/goals/qur-an-corpus-l
 
 ## 3. QS 75 al-Qiyamah — teks penuh Asnawi 2018
 
-Berkas tim: [dossier-qs75-asnawi-2018.md](sandbox://workspace/goals/qur-an-corpus-lab/hidden_files/dossier-qs75-asnawi-2018.md).
+Berkas tim: [dossier-qs75-asnawi-2018.md](dossier-qs75-asnawi-2018.md).
 
 **Hasil utama: NEGATIF.** Teks penuh Aqdi Rofiq Asnawi, "Penerapan SRA pada Surah Al-Qiyamah", *Mutawatir* 8/1 (2018): 143–169, DOI 10.15642/mutawatir.2018.8.1.143-169, **tidak berhasil dibuka** lewat 14 jalur legal yang dicoba 2026-12-01:
 - OJS lama (jurnalfuf.uinsby.ac.id, tautan "Download Original" Garuda, article/download/1407/1165): domain mati — DNS/timeout.
