@@ -95,6 +95,8 @@ Sama seperti rentang lalu (dossier 6:26–30), dengan penekanan:
 
 Rincian per kata (lokus QAC) — 6:56: kata 1 sukun×1; 2 syaddah×1; 4 sukun×1; 5 sukun×1; 6 syaddah×1 waslah×1; 7 sukun×1; 10 syaddah×1 waslah×1; 12 syaddah×1 maddah×1; 13 syaddah×1; 14 maddah×1 sukun×2 U+0621×1; 15 sukun×1; 16 sukun×1; 17 fathatan×1; 18 maddah×1; 21 waslah×1 sukun×2. — 6:57: kata 1 sukun×1; 2 syaddah×1; 3 dagger-alif×1; 4 syaddah×1 kasratan×1; 5 syaddah×1; 6 syaddah×2; 7 syaddah×1 sukun×1; 8 U+06E6×1; 12 sukun×2; 13 maddah×1 U+06E6×1; 15 waslah×1 sukun×2; 16 syaddah×1; 17 syaddah×1; 18 syaddah×1; 19 syaddah×1 waslah×1 sukun×1; 21 sukun×1; 22 dagger-alif×1 waslah×1 sukun×1. — 6:58: kata 2 syaddah×1 sukun×1; 3 syaddah×1; 6 sukun×2; 7 U+06E6×1; 9 waslah×1 sukun×2; 10 sukun×1; 11 sukun×2; 12 syaddah×1 waslah×1; 13 sukun×1; 14 syaddah×1 dagger-alif×1 waslah×1. — 6:59: kata 1 U+06E5×1; 3 waslah×1 sukun×2; 5 maddah×1 sukun×1; 6 syaddah×1; 8 sukun×1; 11 syaddah×1 waslah×1 sukun×1; 12 waslah×1 sukun×2; 14 sukun×1; 16 kasratan×1; 17 syaddah×1; 18 sukun×1; 20 syaddah×1 kasratan×1; 22 dagger-alif×1; 23 waslah×1 sukun×2; 25 sukun×1 kasratan×1; 27 kasratan×1; 28 syaddah×1; 30 dagger-alif×1 kasratan×1; 31 syaddah×1 kasratan×1. — 6:60: kata 2 syaddah×1 waslah×1; 3 syaddah×1 dagger-alif×1; 4 syaddah×1 waslah×1 sukun×1; 5 sukun×1; 7 sukun×1; 8 syaddah×1 waslah×1; 9 syaddah×1; 10 sukun×2; 12 dagger-alif×1 maddah×1 sukun×1; 13 dammatan×1; 14 syaddah×2 fathatan×1; 15 syaddah×1; 16 sukun×1; 17 sukun×2; 18 syaddah×1; 19 syaddah×1; 21 sukun×1; 22 sukun×1. (D-8988)
 
+**Catatan U+06E0 (di luar tabel di atas):** kata **56:19 *anā*** (أَنَا۠) membawa **U+06E0 ×1** (ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO — tanda nol kecil di atas alif akhir *anā*). Codepoint ini TIDAK tercakup dalam daftar CPS skrip analisis (`analisis-6-56-60.py`, disalin dari rentang lalu), sehingga tidak muncul pada tabel §3.2 maupun rincian per kata di atas — padahal ia ada dalam teks Tanzil (terverifikasi dari `hidden_files/tanzil/quran-uthmani-txt2.txt`) dan BUKAN codepoint baru vs Surah 2 (U+06E0 sudah ada di Surah 2, mis. pada *anā* yang sama). Ditambahkan 2026-12-08 (R-06; rekonsiliasi akhir QS 6).
+
 ### §3.3 Bimas (Kemenag 2019) — GAGAL ke-106
 
 Dua upaya langsung disimpan: `bimas-6-56-60-webapi-verses.json` dan `bimas-6-56-60-webapi-quran.json` — keduanya **403** (34 byte, md5 `733f2b119fcb5a31e3b9656575ebee4a`, IDENTIK dengan rentang-rentang sebelumnya). `bimas-6-56-60-attempt.json` dan `bimas-6-56-60-quran-attempt.json` menyimpan bukti kegagalannya. `bimas-6-56-60.html` (4.999 byte, md5 `1caa43f0912bba57f94bc772dec7c13a`, IDENTIK dengan rentang lalu) adalah cangkang situs tanpa ayat. **Bimas gagal ke-106 (105 + 1 rentang ini; REKONSILIASI KOORDINATOR); lubang 516 ayat (511 + 5; REKONSILIASI KOORDINATOR)**. (D-8989)
@@ -445,7 +447,7 @@ D-1503 tidak berubah: strip-rub 98 grup / 773 pasangan; keep-rub 97 / 772. Kelim
 | D-8985 | NTOK 21/22/14/31/22 = 110; kumulatif REKONSILIASI KOORDINATOR | TERVALIDASI |
 | D-8986 | Transliterasi SKB 1987 (15 koreksi skrip vs QAC) | TERVALIDASI |
 | D-8987 | Waqf 11 (ۚ ×5, ۙ ×1, ۖ ×3, ۗ ×1, ۞ ×1); kumulatif REKONSILIASI KOORDINATOR | TERVALIDASI |
-| D-8988 | Codepoint per kata (syaddah 35, dagger-alif 7, waslah 16, maddah 6, sukun 51, fathatan 2, dammatan 1, kasratan 7, U+06E5 1, U+06E6 3, U+0621 1) | TERVALIDASI |
+| D-8988 | Codepoint per kata (syaddah 35, dagger-alif 7, waslah 16, maddah 6, sukun 51, fathatan 2, dammatan 1, kasratan 7, U+06E5 1, U+06E6 3, U+0621 1; plus U+06E0 ×1 di 56:19, di luar daftar CPS) | TERVALIDASI |
 | D-8989 | Bimas gagal ke-106 (rentang-lokal); lubang 516 ayat (rentang-lokal) | TERVALIDASI |
 | D-8990 | Bayna.co mati (404; md5 7c77b4c9…) | TERVALIDASI |
 | D-8991 | Saheeh: mentah 1.178 / bersih 1.091 kar; `<sup>` 3 | TERVALIDASI |
@@ -522,6 +524,8 @@ Nomor D terakhir terpakai: **D-9025**. D-9026–D-9043 tidak terpakai.
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:26–30 maupun dossier QS 5. Nilai awal yang dipakai (dari tugas): total lab 16.604 + 29 Fatihah; akar lab 713 (703 T, 10 D); D-1472 559/560; waqf total 1.216; Juz 7 s.d. 6:30 = 1.323; Bimas gagal 105; lubang 511; mushaf halaman 130, rukuk 104, hizb 13, rubʿ 52, Juz 7; E8 TERBUKA; D-48 KONFLIK. Semua angka kumulatif di dossier ini ditulis **REKONSILIASI KOORDINATOR**.
+
+**Catatan koreksi 2026-12-08 (R-06; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** ditambahkan catatan U+06E0 ×1 di §3.2 (D-8988) — lokus 56:19 *anā* membawa U+06E0, sebelumnya tidak tercatat di dossier ini (hanya dirujuk silang dari dossier 6:76–80, P365). Bukan codepoint baru vs Surah 2.
 
 ---
 

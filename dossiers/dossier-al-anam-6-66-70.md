@@ -171,7 +171,7 @@ Catatan: Saheeh memakai sisipan penjelas "[i.e., authority]", "[i.e., happening]
 
 **Ilustrasi D-5839/D-6039 — HIDUP lagi di rentang ini (2 lokus):** normalisasi satu-arah U+0621→U+0654 yang diterapkan ke AQC saja akan **MERUSAK** 68:6 (*āyātinā*) dan 69:8 (*shayin*) — di kedua lokus itu kedua sumber sepakat memakai U+0621; normalisasi kedua sisi sekaligus menyamakan kembali (normBOTH 5/5). Aturan tetap berlaku (hanya per-lokus, tidak pernah global). (D-9119)
 
-**Batas mushaf** (QC + AQC sepakat **5/5**): halaman **135** (66–68), **136** (69–70); rukuk **109** (kelima ayat); hizb **14** (kelima ayat); rubʿ **54** (kelima ayat); juz **7** (kelima ayat). **Batas baru di rentang ini: halaman 136 (mulai 69), rukuk 109 (mulai 66).** (D-9120)
+**Batas mushaf** (QC + AQC sepakat **5/5**): halaman **135** (66–68), **136** (69–70); rukuk **109** (kelima ayat); hizb **14** (kelima ayat); rubʿ **54** (kelima ayat); juz **7** (kelima ayat). **Batas baru di rentang ini: halaman 136 (mulai 69), rukuk 109 (lanjutan; mulai 6:61).** (D-9120)
 
 ## §4 Morfologi (QAC Leeds, 94 kata)
 
@@ -356,7 +356,7 @@ Hit 'sebab' lain hanya kausal ('disebabkan perbuatan/kekafiran mereka', 'oleh se
 
 **T10 — D-1472 rentang-lokal 5/5 strong; tidak ada sisipan tafsir.** Teks utuh Shihab/Muntakhab sama dengan bagian terjemahan ("( 1 )" 0×) — kontras QS 5 yang punya sisipan; lihat §5.7.
 
-**T11 — Batas mushaf baru di rentang ini: halaman 136 (mulai 6:69), rukuk 109 (mulai 6:66).** Halaman 135 (66–68), hizb 14, rubʿ 54, juz 7 (§3.6).
+**T11 — Batas mushaf baru di rentang ini: halaman 136 (mulai 6:69), rukuk 109 (lanjutan; mulai 6:61).** Halaman 135 (66–68), hizb 14, rubʿ 54, juz 7 (§3.6).
 
 **T12 — Tahlili 6:68 terpanjang rentang ini (5.046 kar), 6:69 terpendek (348 kar).** Panjang Tahlili 6:68 didorong pembahasan lupa Nabi, setan, dan dua hukum duduk bersama kaum yang memperolok; 6:69 hanya menegaskan tidak ada tanggung jawab atas dosa musyrik.
 
@@ -473,6 +473,8 @@ Nomor D terakhir terpakai: **D-9142**. D-9143–D-9163 tidak terpakai.
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:56–60 maupun dossier QS 5. Nilai awal yang dipakai (dari tugas): total lab 17.144 + 29 Fatihah; akar lab 728 (718 T, 10 D); D-1472 589/590; waqf total 1.253; Juz 7 s.d. 6:60 = 1.863; Bimas gagal 111; lubang 541; mushaf halaman 135, rukuk 108, hizb 14, rubʿ 54, Juz 7; E8 TERBUKA; D-48 KONFLIK. Semua angka kumulatif di dossier ini ditulis **REKONSILIASI KOORDINATOR**.
+
+**Catatan koreksi 2026-12-08 (R-04; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** glos "rukuk 109 (mulai 66)" → **"rukuk 109 (lanjutan; mulai 6:61)"** — rukuk 109 membentang 6:61–70 (QC + AQC sepakat; rukuk 109 mulai 6:61), jadi rentang 6:66–70 hanya lanjutannya. Nomor rukuk 109 sudah benar; hanya glosnya yang dikoreksi. Diperbaiki di §3.6 (D-9120) dan §6 T11.
 
 ---
 

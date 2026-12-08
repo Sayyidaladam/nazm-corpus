@@ -14,7 +14,7 @@ Rentang ini melanjutkan Surah Al-An'am di Juz 7: ayat 41 (hanya kepada Allah mer
 | Token (NTOK) | 12 / 11 / 14 / 20 / 9 = **66** |
 | Karakter Arab (Tanzil) | 96 / 123 / 131 / 170 / 88 = **608** |
 | Akar berbeda | 35 (36 lema; 1 akar berlema ganda) |
-| Akar BARU | **3** (ḍ-r-ʿ, b-gh-t, b-l-s) |
+| Akar BARU | **2** (ḍ-r-ʿ, b-l-s) |
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **3** (q-b-l ×1 DRAF-bentuk, sh-ṭ-n ×1, ʾ-l-h ×1) |
 | Saksi ẓarf BARU | **TIDAK ADA**; bebas berikutnya tetap **195** |
@@ -186,16 +186,16 @@ Catatan: Saheeh memakai sisipan penjelas "[alone]", "[messengers]", "[O Muḥamm
 
 **Hitungan kelas:** berkonten N 16, V 23, PN 2; fungsi P 7, REL 5, REM 5, PRON 2, T 2, RET 1, COND 1, ACC 1, INC 1. **35 akar berbeda; 36 lema; 1 akar berlema ganda** — sh-y-ʾ: shāʾa/shayʾ. (D-8822, D-8832)
 
-### §4.1 Akar baru (3)
+### §4.1 Akar baru (2)
 
 - **ḍ-r-ʿ** (D-8823): lema *taḍarraʿa*; lokus 42:11 (*yataḍarraʿūna*, V, TERVALIDASI) dan 43:5 (*taḍarraʿū*, V, TERVALIDASI). 0-hit pola eksak `| ḍ-r-ʿ |` atas seluruh berkas .md di hidden_files (981 berkas); TIDAK ADA di JSON `morph-table-*.json` rentang lain.
-- **b-gh-t** (D-8824): lema *baghtah*; lokus 44:17 (*baghtatan*, N, TERVALIDASI). 0-hit pola eksak `| b-gh-t |` atas 981 berkas; TIDAK ADA di JSON `morph-table-*.json` rentang lain.
 - **b-l-s** (D-8825): lema *mublis*; lokus 44:20 (*mub'lisūna*, N, TERVALIDASI). 0-hit pola eksak `| b-l-s |` atas 981 berkas; TIDAK ADA di JSON `morph-table-*.json` rentang lain.
 
-**Total akar lab: REKONSILIASI KOORDINATOR (naik 3 dari rentang ini).**
+**Total akar lab: REKONSILIASI KOORDINATOR (naik 2 dari rentang ini).**
 
 ### §4.2 Bukan akar baru
 
+- **44:17 *baghtatan* — BUKAN akar baru** (D-8824): akar **b-gh-t** sudah ada di lab sejak 6:31:11 (*baghtatan*, lema *baghtah*, TERVALIDASI; dossier 6:31–35) — lokus 44:17 adalah kemunculan kedua. Koreksi R-03 2026-12-08 (lihat §9.4).
 - **41:4 *fayakshifu* — BUKAN akar baru** (D-8826): akar **k-sh-f** 0-hit pola eksak atas .md, tetapi **sudah ADA di JSON** `morph-table-6-16-20.json` (6:17:6 *kāshifa*, lema *kāshif*, N, TERVALIDASI) — jebakan yang sama dengan q-h-r di 6:16–20. Lema *kashafa* untuk 41:4 adalah lema baru, bukan akar baru. Tidak ada kasus kuadriliteral di rentang ini (tidak ada tambalan `morph-rows`).
 - **43:9 *wazayyana* — BUKAN akar baru:** akar **z-y-n** 0-hit di JSON `morph-table-*.json`, tetapi 10-hit pola eksak atas .md (`dossier-al-baqarah-2-212-216.md`, `dossier-ali-imran-3-11-15.md` dan anotasinya) — sudah ada sejak QS 2/3.
 - **44:13 *fariḥū* — BUKAN akar baru:** akar **f-r-ḥ** 0-hit di JSON `morph-table-*.json`, tetapi 7-hit pola eksak atas .md (`dossier-ali-imran-3-116-120.md`, `3-166-170.md`, `3-186-190.md`) — sudah ada sejak QS 3.
@@ -333,7 +333,7 @@ Shihab total **1.433 kar / 201 kata** (255 / 397 / 172 / 407 / 202; kata 36 / 53
 
 ## §6 Temuan
 
-**T1 — Akar baru 3; k-sh-f BUKAN baru (jebakan JSON).** ḍ-r-ʿ (42:11, 43:5 *taḍarraʿa*), b-gh-t (44:17 *baghtatan*), b-l-s (44:20 *mub'lisūna*) — ketiganya 0-hit .md DAN tidak ada di JSON `morph-table-*.json` rentang lain. Sebaliknya k-sh-f (41:4 *fayakshifu*) 0-hit .md tetapi SUDAH ADA di `morph-table-6-16-20.json` (6:17:6 *kāshifa*) — jebakan yang sama dengan q-h-r di 6:16–20; cek silang JSON menyelamatkannya dari klaim akar baru yang keliru. z-y-n dan f-r-ḥ juga BUKAN baru (ada di dossier QS 2/3 meski tidak ada di JSON morph-table). (D-8823–D-8826)
+**T1 — Akar baru 2; b-gh-t dan k-sh-f BUKAN baru.** ḍ-r-ʿ (42:11, 43:5 *taḍarraʿa*) dan b-l-s (44:20 *mub'lisūna*) — keduanya 0-hit .md DAN tidak ada di JSON `morph-table-*.json` rentang lain. b-gh-t (44:17 *baghtatan*) sempat dicatat akar baru — koreksi R-03 2026-12-08: sudah ada di lab sejak 6:31:11 (*baghtatan*), lokus 44:17 adalah kemunculan kedua. k-sh-f (41:4 *fayakshifu*) 0-hit .md tetapi SUDAH ADA di `morph-table-6-16-20.json` (6:17:6 *kāshifa*) — jebakan yang sama dengan q-h-r di 6:16–20; cek silang JSON menyelamatkannya dari klaim akar baru yang keliru. z-y-n dan f-r-ḥ juga BUKAN baru (ada di dossier QS 2/3 meski tidak ada di JSON morph-table). (D-8823–D-8826)
 
 **T2 — Hamka QS 6 dan Mishbah QS 6 TIDAK ADA di sumber lokal.** `hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah AYAT 153 QS 4. (D-8833, D-8834)
 
@@ -377,7 +377,7 @@ Frasa umum yang muncul di rentang ini (dipilih): "kulli shayin" (85 ayat), "mā 
 
 ## §9 Penutup
 
-Rentang 6:41–45 selesai: 5 ayat, 66 token, 35 akar berbeda, 3 akar baru. Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal — dua celah sumber yang kini mencakup seluruh QS 5 dan QS 6 sejauh yang dikerjakan. D-1472 rentang-lokal 5/5 strong. Bimas gagal ke-106 (rentang-lokal); lubang terjemahan 516 ayat (rentang-lokal). Bayna.co mati. Qurano hidup kembali — §7 terukur lagi. §3.5 tetap DRAF. Semua angka kumulatif REKONSILIASI KOORDINATOR.
+Rentang 6:41–45 selesai: 5 ayat, 66 token, 35 akar berbeda, 2 akar baru. Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal — dua celah sumber yang kini mencakup seluruh QS 5 dan QS 6 sejauh yang dikerjakan. D-1472 rentang-lokal 5/5 strong. Bimas gagal ke-106 (rentang-lokal); lubang terjemahan 516 ayat (rentang-lokal). Bayna.co mati. Qurano hidup kembali — §7 terukur lagi. §3.5 tetap DRAF. Semua angka kumulatif REKONSILIASI KOORDINATOR.
 
 ### §9.1 Putusan koordinator yang diminta (D-8804–D-8844)
 
@@ -403,7 +403,7 @@ Rentang 6:41–45 selesai: 5 ayat, 66 token, 35 akar berbeda, 3 akar baru. Hamka
 | D-8821 | Morfologi 66/66 (41 berkonten: 38 T + 3 D; 25 fungsi; mismatch []) |
 | D-8822 | 35 akar; 36 lema; 1 akar berlema ganda (sh-y-ʾ: shāʾa/shayʾ) |
 | D-8823 | Akar baru ḍ-r-ʿ (42:11 *yataḍarraʿūna*, 43:5 *taḍarraʿū*) |
-| D-8824 | Akar baru b-gh-t (44:17 *baghtatan*) |
+| D-8824 | b-gh-t BUKAN akar baru (sudah ada di 6:31–35, 31:11 *baghtatan*; 44:17 kemunculan kedua) |
 | D-8825 | Akar baru b-l-s (44:20 *mub'lisūna*) |
 | D-8826 | k-sh-f BUKAN baru (sudah ada di morph-table-6-16-20.json 6:17:6); z-y-n dan f-r-ḥ BUKAN baru (ada di dossier QS 2/3) |
 | D-8827 | Lokus DRAF 3 (42:6 *qablika* DRAF-bentuk; 43:11 *l-shayṭānu*; 45:7 *lillahi*) |
@@ -458,7 +458,7 @@ Rentang 6:41–45 selesai: 5 ayat, 66 token, 35 akar berbeda, 3 akar baru. Hamka
 | Token Surah 6 s.d. 6:45 | **REKONSILIASI KOORDINATOR** |
 | Juz 7 s.d. 6:45 | **REKONSILIASI KOORDINATOR** |
 | Total lab | **REKONSILIASI KOORDINATOR** |
-| Akar baru | **3** (ḍ-r-ʿ, b-gh-t, b-l-s); total akar lab **REKONSILIASI KOORDINATOR** |
+| Akar baru | **2** (ḍ-r-ʿ, b-l-s); total akar lab **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF rentang ini | **3** (42:6 *qablika*, 43:11 *l-shayṭānu*, 45:7 *lillahi*) |
 | Saksi ẓarf bebas berikutnya | **195** (tidak ada yang baru di rentang ini) |
 | D-1472 rentang-lokal | **5/5 strong**; kumulatif **REKONSILIASI KOORDINATOR** |
@@ -475,6 +475,8 @@ Rentang 6:41–45 selesai: 5 ayat, 66 token, 35 akar berbeda, 3 akar baru. Hamka
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:26–30. Nilai serah terima dari rentang lalu terverifikasi: batas mushaf halaman 131, rukuk 104, hizb 13, rubʿ 52, Juz 7 (tepat — halaman 132, rukuk 105/106, hizb 14, rubʿ 53 muncul di rentang ini atau rentang paralel 6:31–40). Catatan: nomor saksi bebas di dossier 6:26–30 adalah 186, sedangkan blok nomor rentang ini menetapkan 195 sebagai bebas berikutnya — selisih 9 nomor dipakai rentang paralel lain (6:31–40); rekonsiliasi akhir di tangan koordinator.
+
+**Catatan koreksi 2026-12-08 (R-03; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** akar baru rentang ini 3 → **2** — b-gh-t (44:17 *baghtatan*) BUKAN akar baru; kemunculan pertama di lab ada di rentang 6:31–35 (31:11 *baghtatan*), lokus 44:17 adalah kemunculan kedua. Diperbaiki di tabel ringkasan §1, §4.1, §4.2 (D-8824), §6 T1, tabel §9.1 (D-8824), dan §9.3. Total lintas rentang tetap 21; total akar lab tetap **774 (764 T, 10 D)**.
 
 ---
 

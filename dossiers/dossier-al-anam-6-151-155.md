@@ -18,7 +18,7 @@ Rentang ini berada di Juz 8 dan memuat penutup Surah Al-An'am: ayat 151 (lima wa
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **3** (ʾ-l-h ×2: 151:35, 152:29; ṣ-r-ṭ ×1: 153:3) |
 | Saksi ẓarf BARU | **TIDAK ADA**; bebas berikutnya tetap **261** (261–263 tidak terpakai) |
-| Waqf | 14 (ۖ ×11, ۚ ×3); kumulatif total **REKONSILIASI KOORDINATOR**; Surah 6 rentang ini **14** |
+| Waqf | 15 (ۖ ×11, ۚ ×3, ۞ ×1); kumulatif total **REKONSILIASI KOORDINATOR**; Surah 6 rentang ini **15** |
 | Mushaf | halaman **148** (151) **→149** (152–155); rukuk **120** (151–154) **→121** (155); hizb **15**, rubʿ **60** (BARU, dari 59), juz **8** |
 | F-334 | **95** (tetap; TIDAK TERUKUR untuk rentang ini — bukan +0) |
 | D-1472 | rentang-lokal **5/5 strong**; kumulatif **REKONSILIASI KOORDINATOR** |
@@ -78,13 +78,13 @@ Surah 6 s.d. 6:155, Juz 8 s.d. 6:155, dan total lab = **REKONSILIASI KOORDINATOR
 - 6:154 (5): skrip `shayʾin` untuk 154:11 — dipakai *shayin*; skrip `wahudanā` untuk 154:12 — dipakai *wahudan*; skrip `laʿallāhum` untuk 154:14 — dipakai *laʿallahum*; skrip `biliqāʾi` untuk 154:15 — dipakai *biliqāi*; skrip `yuʾminūna` untuk 154:17 — dipakai *yu'minūna*.
 - 6:155 (3): skrip `fa-ttabiʿūhu` untuk 155:5 — dipakai *fa-ittabiʿūhu*; skrip `wa-ttaqū` untuk 155:6 — dipakai *wa-ittaqū*; skrip `turḥamūna` untuk 155:8 — dipakai *tur'ḥamūna*.
 
-**Waqf (D-10127):** 14 — ۖ ×11, ۚ ×3.
-- 6:151: ۖ ×6, ۚ ×1.
+**Waqf (D-10127):** 15 — ۖ ×11, ۚ ×3, ۞ ×1.
+- 6:151: ۖ ×6, ۚ ×1, ۞ ×1.
 - 6:152: ۖ ×4, ۚ ×1.
 - 6:153: ۖ ×1, ۚ ×1.
 - 6:154: tidak ada.
 - 6:155: tidak ada.
-Total waqf kumulatif = REKONSILIASI KOORDINATOR. Penanda rubʿ ۞ di awal 6:151 BUKAN waqf (rubʿ 60 dibuka di sini, lihat D-10140).
+Total waqf kumulatif = REKONSILIASI KOORDINATOR. Penanda rubʿ ۞ di awal 6:151 DIHITUNG sebagai waqf sesuai konvensi lab (۞ mandiri dihitung sebagai waqf: QS 2 = 490 termasuk 19 ۞; QS 3 = 216; QS 4 = 266; QS 5 = 210) — rubʿ 60 dibuka di sini (lihat D-10140).
 
 **Codepoint total rentang ini (D-10128):** syaddah 42, dagger-alif 19, waslah 19, maddah 3, sukun 64, U+06DF 11, fathatan 8, dammatan 2, kasratan 2, U+06E5 1, U+06E6 5, U+0654 1, tatweel 1, U+0621 3. U+06E2 / U+06E7 / U+06ED / U+06D5 = 0.
 - 6:151: syaddah 14, waslah 6, U+06DF 5, sukun 28, kasratan 1, maddah 1, dagger-alif 7, U+06E6 2, fathatan 2, U+0654 1, tatweel 1.
@@ -360,7 +360,7 @@ Frasa umum: *l-lahu illā* (20 ayat), *illā bil-ḥaqi* (9 ayat), *wahudan wara
 | D-10124 | Teks Arab (SHA per ayat; berkas COCOK) | ✓ |
 | D-10125 | NTOK 42/35/17/17/8 = 119 | ✓ |
 | D-10126 | Transliterasi (27 koreksi skrip vs QAC) | ✓ |
-| D-10127 | Waqf 14 | ✓ |
+| D-10127 | Waqf 15 (ۖ ×11, ۚ ×3, ۞ ×1) | ✓ |
 | D-10128 | Codepoint | ✓ |
 | D-10129 | Bimas (gagal ke-130) | ✓ |
 | D-10130 | Bayna (404) | ✓ |
@@ -423,13 +423,15 @@ Frasa umum: *l-lahu illā* (20 ayat), *illā bil-ḥaqi* (9 ayat), *wahudan wara
 - Slug Qurano `6-al-an-am` — 200 di rentang ini.
 - Saksi ẓarf bebas berikutnya: **261** (261–263 tidak terpakai). Nomor D berikutnya: **D-10166** (blok D-10124–D-10183; terakhir terpakai D-10165). Nomor P/Q berikutnya: **P487, Q169**.
 - Jebakan adaptasi skrip (T5 + T13): periksa dict NTOK hardcoded (berspasi maupun tanpa spasi, di SEMUA skrip termasuk paralel dan translit), tuple tag Mishbah, daftar uji ukuran grup D-1503, URL Bayna/Bimas ayat pertama rentang, dan range berspasi `range(146, 151)` — ketiganya tidak tercakup penggantian string dan sudah menjebak rentang ini tujuh kali (semuanya tertangkap SEBELUM run pertama).
-- **Rekap angka:** NTOK 119 (42/35/17/17/8; raw-split 134); karakter Arab 1.145; akar baru 3 (k-y-l, m-l-q, w-z-n); lokus DRAF 3 (ʾ-l-h ×2, ṣ-r-ṭ ×1); saksi baru 0; waqf 14; D-1472 5/5 strong; Bimas gagal ke-130; Qurano TERUKUR (154 rasio 1,0000).
+- **Rekap angka:** NTOK 119 (42/35/17/17/8; raw-split 134); karakter Arab 1.145; akar baru 3 (k-y-l, m-l-q, w-z-n); lokus DRAF 3 (ʾ-l-h ×2, ṣ-r-ṭ ×1); saksi baru 0; waqf 15 (ۖ ×11, ۚ ×3, ۞ ×1); D-1472 5/5 strong; Bimas gagal ke-130; Qurano TERUKUR (154 rasio 1,0000).
 
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:146–150 maupun dossier QS 5. Catatan rekonsiliasi: lema *ashudd* (152:11) vs QS 2 *ashaddu* 2:165:14 yang digabung ke lema *shadīd* — lihat Q168. Lema *mustaqīm* N (153:4, preseden QS 6 6:126:4) vs ADJ di QS 4 — lihat Q166.
 
 Nilai awal yang dipakai (dari tugas): total lab 18.875 + 29 Fatihah; akar lab 770 (760 T, 10 D); D-1472 679/680 (satu-satunya gagal: 5:2); waqf total 1.402; Juz 7 FINAL 2.774; Juz 8 s.d. 6:150: 820 (DIKOREKSI P461: s.d. 6:120 = 172, bukan 238); Bimas gagal 129; lubang 631 ayat; mushaf halaman 148, rukuk 119, hizb 15, rubʿ 59, Juz 8; E8 TERBUKA; D-48 KONFLIK. Semua angka kumulatif ditulis REKONSILIASI KOORDINATOR. **CATATAN P461 (terbuka, rekonsiliasi):** total lab mungkin 18.880 + 29 bila selisih 5 token QS 2 (Tanzil 6.121 vs dossier 6.116) terkonfirmasi — angka dasar TIDAK diubah di dossier ini.
+
+**Catatan koreksi 2026-12-08 (R-05; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** Waqf rentang ini 14 (ۖ ×11, ۚ ×3) → **15 (ۖ ×11, ۚ ×3, ۞ ×1)** — ۞ di kepala 6:151 (pembuka rubʿ 60) DIHITUNG sebagai waqf sesuai konvensi lab (QS 2 = 490 termasuk 19 ۞; QS 3 = 216; QS 4 = 266; QS 5 = 210); kalimat lama "Penanda rubʿ ۞ di awal 6:151 BUKAN waqf" dicabut. Hitung ulang Tanzil 6:151–155: 14 non-۞ + 1 ۞ = 15. Diperbaiki di tabel ringkasan §1, §3.2 (D-10127), tabel §9.1 (D-10127), dan rekap §9.3. Waqf QS 6 = **248**, total lab **1.430** — tidak diubah oleh koreksi ini (angka total sudah terkunci di rekonsiliasi).
 
 ## Berkas kerja
 

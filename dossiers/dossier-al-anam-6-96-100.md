@@ -5,7 +5,7 @@
 
 ## §1 Pendahuluan
 
-Rentang ini melanjutkan paparan kekuasaan Allah atas langit, bumi dan manusia: ayat 96 (Allah *fāliq al-iṣbāḥ* — yang menyingsingkan pagi; malam dijadikan *sakan* — waktu istirahat; matahari dan bulan *ḥusbān* — perhitungan; itulah *taqdīr al-ʿazīz al-ʿalīm*), 97 (bintang-bintang dijadikan petunjuk dalam kegelapan darat dan laut; *qad faṣṣalnā l-āyāti liqawmin yaʿlamūn*), 98 (manusia diciptakan dari *nafs wāḥidah*; ada *mustaqarr* dan *mustawdaʿ*; *liqawmin yafqahūn*), 99 (air diturunkan dari langit lalu ditumbuhkan *nabāt kulli shayʾ*, *khaḍir*, *ḥabb mutarākib*, mayang kurma dengan *qinwān dāniyah*, kebun-kebun anggur, zaitun dan delima *mushtabih wa-ghayr mutashābih*; perintah memperhatikan buah saat berbuah dan masak), 100 (orang musyrik menjadikan jin *shurakāʾ lillāh* padahal Allah yang menciptakan mereka, dan mereka *kharaqū* — membuat-buat — anak laki-laki dan perempuan bagi-Nya *bighayri ʿilm*; *subḥānahu wa-taʿālā ʿammā yaṣifūn*). **Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal** (lanjut dari QS 5): `hamka02.txt` BERAKHIR di penutup QS 4; `mishbah2.txt` BERAKHIR di tengah AYAT 153 QS 4. §5.1 dan §5.2 dicatat KOSONG/TIDAK ADA — jangan diisi dari tafsir lain. F-334 karena itu **tidak terukur** untuk rentang ini — **F-334 tetap 95, BUKAN +0**. **D-1472 rentang-lokal 5/5 strong — BAIK atas teks utuh MAUPUN atas bagian terjemahan saja** (putusan D-7540): Shihab/Muntakhab 96, 97 dan 99 memuat catatan kaki tafsir sesudah "( 1 ) ." (pola QS 5), tetapi keduanya tetap strong sesudah pemotongan. Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh. **Qurano kembali 200 untuk kelima ayat** — §7 TERUKUR; 6:96 bahkan identik dengan Wajiz (rasio 1,0000). **AQC vs Tanzil: strip-06ED 1/5, strip-06ED+06E2 2/5** — dan ada ilustrasi hidup D-5839/D-6039 di 4 lokus (99:5, 99:6, 99:11, 100:3). **Sepuluh akar baru** — terbanyak dalam satu rentang QS 6 sejauh ini (f-l-q, kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t).
+Rentang ini melanjutkan paparan kekuasaan Allah atas langit, bumi dan manusia: ayat 96 (Allah *fāliq al-iṣbāḥ* — yang menyingsingkan pagi; malam dijadikan *sakan* — waktu istirahat; matahari dan bulan *ḥusbān* — perhitungan; itulah *taqdīr al-ʿazīz al-ʿalīm*), 97 (bintang-bintang dijadikan petunjuk dalam kegelapan darat dan laut; *qad faṣṣalnā l-āyāti liqawmin yaʿlamūn*), 98 (manusia diciptakan dari *nafs wāḥidah*; ada *mustaqarr* dan *mustawdaʿ*; *liqawmin yafqahūn*), 99 (air diturunkan dari langit lalu ditumbuhkan *nabāt kulli shayʾ*, *khaḍir*, *ḥabb mutarākib*, mayang kurma dengan *qinwān dāniyah*, kebun-kebun anggur, zaitun dan delima *mushtabih wa-ghayr mutashābih*; perintah memperhatikan buah saat berbuah dan masak), 100 (orang musyrik menjadikan jin *shurakāʾ lillāh* padahal Allah yang menciptakan mereka, dan mereka *kharaqū* — membuat-buat — anak laki-laki dan perempuan bagi-Nya *bighayri ʿilm*; *subḥānahu wa-taʿālā ʿammā yaṣifūn*). **Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal** (lanjut dari QS 5): `hamka02.txt` BERAKHIR di penutup QS 4; `mishbah2.txt` BERAKHIR di tengah AYAT 153 QS 4. §5.1 dan §5.2 dicatat KOSONG/TIDAK ADA — jangan diisi dari tafsir lain. F-334 karena itu **tidak terukur** untuk rentang ini — **F-334 tetap 95, BUKAN +0**. **D-1472 rentang-lokal 5/5 strong — BAIK atas teks utuh MAUPUN atas bagian terjemahan saja** (putusan D-7540): Shihab/Muntakhab 96, 97 dan 99 memuat catatan kaki tafsir sesudah "( 1 ) ." (pola QS 5), tetapi keduanya tetap strong sesudah pemotongan. Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh. **Qurano kembali 200 untuk kelima ayat** — §7 TERUKUR; 6:96 bahkan identik dengan Wajiz (rasio 1,0000). **AQC vs Tanzil: strip-06ED 1/5, strip-06ED+06E2 2/5** — dan ada ilustrasi hidup D-5839/D-6039 di 4 lokus (99:5, 99:6, 99:11, 100:3). **Sembilan akar baru** — terbanyak dalam satu rentang QS 6 sejauh ini (kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t).
 
 **Ringkasan angka rentang ini:**
 
@@ -14,7 +14,7 @@ Rentang ini melanjutkan paparan kekuasaan Allah atas langit, bumi dan manusia: a
 | Token (NTOK) | 12 / 16 / 13 / 44 / 15 = **100** |
 | Karakter Arab (Tanzil) | 123 / 146 / 130 / 411 / 151 = **961** |
 | Akar berbeda | 57 (63 lema; 5 akar berlema ganda) |
-| Akar BARU | **10** (f-l-q, kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t) |
+| Akar BARU | **9** (kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t) |
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **1** (ʾ-l-h ×1: 100:2) |
 | Saksi ẓarf BARU | **TIDAK ADA**; nomor saksi berikutnya dalam blok ini **228** (tidak terpakai) |
@@ -187,9 +187,8 @@ Catatan: Saheeh memakai sisipan penjelas "[He is]", "[gave you]", "[We produce]"
 
 **Hitungan kelas:** berkonten N 48, V 20, ADJ 4, PN 1; fungsi P 14, CONJ 3, REL 3, DEM 2, CERT 2, REM 1, T 1, ACC 1. **57 akar berbeda; 63 lema; 5 akar berlema ganda** — ʿ-l-m: ʿalima/ʿalīm/ʿilm; j-n-n: jannah/jinn; sh-b-h: mushtabih/mutashābih; th-m-r: athmara/thamar; b-n-y: banāt/banū. (D-9482, D-9499)
 
-### §4.1 Akar baru (10)
+### §4.1 Akar baru (9)
 
-- **f-l-q** (D-9483): lema *fāliq*; lokus 96:1 (*fāliqu*, N, TERVALIDASI). 0-hit pola eksak `| f-l-q |` atas seluruh berkas .md di hidden_files (1.017 berkas) DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **kh-r-q** (D-9484): lema *kharaqa*; lokus 100:6 (*wakharaqū*, V, TERVALIDASI). 0-hit pola eksak `| kh-r-q |` atas 1.017 berkas DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **kh-ḍ-r** (D-9485): lema *khaḍir*; lokus 99:14 (*khaḍiran*, N, TERVALIDASI). 0-hit pola eksak `| kh-ḍ-r |` atas 1.017 berkas DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **n-j-m** (D-9486): lema *nujūm*; lokus 97:5 (*l-nujūma*, N, TERVALIDASI). 0-hit pola eksak `| n-j-m |` atas 1.017 berkas DAN tidak ada di `morph-table-6-*.json` rentang lain.
@@ -200,7 +199,7 @@ Catatan: Saheeh memakai sisipan penjelas "[He is]", "[gave you]", "[We produce]"
 - **y-n-ʿ** (D-9491): lema *yanʿ*; lokus 99:38 (*wayanʿihi*, N, TERVALIDASI). 0-hit pola eksak `| y-n-ʿ |` atas 1.017 berkas DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **z-y-t** (D-9492): lema *zaytūn*; lokus 99:28 (*wal-zaytūna*, N, TERVALIDASI). 0-hit pola eksak `| z-y-t |` atas 1.017 berkas DAN tidak ada di `morph-table-6-*.json` rentang lain.
 
-**Total akar lab = REKONSILIASI KOORDINATOR** (naik 10 dari rentang ini saja).
+**Total akar lab = REKONSILIASI KOORDINATOR** (naik 9 dari rentang ini saja).
 
 ### §4.2 Bukan akar baru
 
@@ -210,6 +209,7 @@ Empat akar di rentang ini tampak baru bila hanya dilihat dari `morph-table-*.jso
 - **r-k-b — BUKAN akar baru** (D-9493): 4 hit pola eksak `| r-k-b |`; preseden 2:239:5 *ruk'bānan* (lema *rukbān*, TERVALIDASI, "akar baru" di sesi itu; anotasi/dossier 2:237–241). Lokus 99:18 *mutarākiban* memakai akar yang sama (lema *mutarākib*).
 - **ʿ-n-b — BUKAN akar baru** (D-9493): 4 hit pola eksak `| ʿ-n-b |`; preseden 2:266:9 *wa-aʿnābin* (lema *ʿinab*, TERVALIDASI, "akar baru" di sesi itu; anotasi/dossier 2:263–267) — token yang sama persis dengan lokus 99:27. Lokus 99:27 *aʿnābin* memakai akar dan lema yang sama.
 - **th-m-r — BUKAN akar baru** (D-9493): 15 hit pola eksak `| th-m-r |`; preseden 2:126:18 dan 2:266:18 *l-thamarāti* (lema *thamar*, TERVALIDASI; anotasi/dossier 2:126–130, 2:263–267). Lokus 99:35 *thamarihi* dan 99:37 *athmara* memakai akar yang sama.
+- **f-l-q — BUKAN akar baru** (D-9483): sudah ada di lab sejak 6:95:3 (*fāliqu*, lema *fāliq*, TERVALIDASI; dossier 6:91–95) — lokus 96:1 adalah kemunculan kedua. Sempat dicatat sebagai akar baru rentang ini; koreksi R-03 2026-12-08 (lihat §9.4).
 
 ### §4.3 Lokus DRAF (1)
 
@@ -335,7 +335,7 @@ Shihab total **5.634 kar / 781 kata** (734 / 1.154 / 358 / 2.685 / 703; kata 109
 
 ## §6 Temuan
 
-**T1 — Sepuluh akar baru; total akar lab = REKONSILIASI KOORDINATOR (naik 10).** f-l-q (96:1 *fāliqu*), n-j-m (97:5 *l-nujūma*), w-d-ʿ (98:8 *wamus'tawdaʿun*), kh-ḍ-r (99:14 *khaḍiran*), q-n-w (99:23 *qin'wānun*), y-n-ʿ (99:38 *wayanʿihi*), z-y-t (99:28 *wal-zaytūna*), r-m-n (99:29 *wal-rumāna*), kh-r-q (100:6 *wakharaqū*), w-ṣ-f (100:15 *yaṣifūna*). Semuanya 0-hit pola eksak atas 1.017 berkas .md dan absen di seluruh `morph-table-6-*.json` rentang lain.
+**T1 — Sembilan akar baru; total akar lab = REKONSILIASI KOORDINATOR (naik 9).** n-j-m (97:5 *l-nujūma*), w-d-ʿ (98:8 *wamus'tawdaʿun*), kh-ḍ-r (99:14 *khaḍiran*), q-n-w (99:23 *qin'wānun*), y-n-ʿ (99:38 *wayanʿihi*), z-y-t (99:28 *wal-zaytūna*), r-m-n (99:29 *wal-rumāna*), kh-r-q (100:6 *wakharaqū*), w-ṣ-f (100:15 *yaṣifūna*). Semuanya 0-hit pola eksak atas 1.017 berkas .md dan absen di seluruh `morph-table-6-*.json` rentang lain. f-l-q (96:1 *fāliqu*) sempat dicatat akar baru — koreksi R-03 2026-12-08: sudah ada di lab sejak 6:95:3, lokus 96:1 adalah kemunculan kedua.
 
 **T2 — Sisipan tafsir Shihab/Muntakhab di 96, 97 dan 99 (catatan kaki "( 1 )").** 96: catatan kaki tentang peredaran matahari (hari/tahun) dan bulan (bulan) + rujukan al-Baqarah 2:189; 97: catatan kaki tentang benda langit sebagai penunjuk perjalanan sejak awal peradaban sampai antariksawan dan Bintang Biduk; 99: catatan kaki panjang tentang proses penciptaan buah, klorofil, hemoglobin, dan dorongan bagi Ilmu Tumbuh-tumbuhan (Botanik). D-1472 atas bagian terjemahan saja (putusan D-7540) tetap 5/5 strong — dan atas teks utuh pun 5/5 strong, sehingga tidak ada selisih seperti di QS 5. (D-9510)
 
@@ -418,7 +418,7 @@ D-1503 tidak berubah: strip-rub 98 grup / 773 pasangan; keep-rub 97 / 772. Kelim
 | D-9480 | Batas mushaf: halaman 140; rukuk 113; hizb 14; rubʿ 56; juz 7 (baru-vs-6:95 REKONSILIASI KOORDINATOR) | TERVALIDASI |
 | D-9481 | Morfologi 100/100 (73 berkonten: 72 T + 1 D; 27 fungsi; mismatch []) | TERVALIDASI |
 | D-9482 | 57 akar; 63 lema; 5 akar berlema ganda (ʿ-l-m, j-n-n, sh-b-h, th-m-r, b-n-y) | TERVALIDASI |
-| D-9483 | Akar baru f-l-q (96:1 *fāliqu*) | TERVALIDASI |
+| D-9483 | f-l-q BUKAN akar baru (sudah ada di 6:91–95, 95:3 *fāliqu*; 96:1 kemunculan kedua) | TERVALIDASI |
 | D-9484 | Akar baru kh-r-q (100:6 *wakharaqū*) | TERVALIDASI |
 | D-9485 | Akar baru kh-ḍ-r (99:14 *khaḍiran*) | TERVALIDASI |
 | D-9486 | Akar baru n-j-m (97:5 *l-nujūma*) | TERVALIDASI |
@@ -484,11 +484,13 @@ Nomor D terakhir terpakai: **D-9512**. D-9513–D-9523 tidak terpakai.
 - **Slug Qurano QS 6:** `6-al-an-am` — kembali 200 di rentang ini (kontras 6:16–20 yang 404 site-wide); uji lagi di rentang berikut.
 - **Saksi ẓarf bebas berikutnya:** 228 (tidak terpakai di rentang ini). **Nomor D berikutnya:** D-9513 (blok ini D-9464–D-9523; terakhir terpakai D-9512). **Nomor P/Q berikutnya:** P399, Q136.
 - **Jebakan adaptasi skrip (T5 + T13):** skrip adaptasi rentang berikut WAJIB diperiksa — (a) nama berkas `surahquran-6-`/`qurano-6-` (bukan `surahquran-5-`/`qurano-5-`); (b) dict NTOK hardcoded di `parse-qac-*.py` DAN `fetch-*-qac.py` harus diperbarui ke jumlah token rentang itu (pola `{86:8, ...}` / `{1:14, ...}` dengan spasi tidak tercakup penggantian string nama rentang) — di rentang ini jebakan itu nyata-nyata masih ada sesudah sed (tuple `("86",…,"90")` di dua skrip) dan baru tertangkap lewat run pertama yang mati `KeyError: 97` (parse-qac) serta grep sebelum run (analisis); (c) URL Bimas/Bayna, daftar ayat di `paralel-*.py`, dan tuple/sisa nomor rentang lama — semua harus menunjuk rentang berikut.
-- **Rekap angka rentang ini:** NTOK 100 (12/16/13/44/15); karakter Arab 961; akar baru 10 (f-l-q, kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t); lokus DRAF 1 (ʾ-l-h); saksi baru TIDAK ADA; waqf 7; D-1472 5/5 strong (utuh dan terjemahan); Bimas gagal ke-118; Qurano TERUKUR.
+- **Rekap angka rentang ini:** NTOK 100 (12/16/13/44/15); karakter Arab 961; akar baru 9 (kh-r-q, kh-ḍ-r, n-j-m, q-n-w, r-m-n, w-d-ʿ, w-ṣ-f, y-n-ʿ, z-y-t); lokus DRAF 1 (ʾ-l-h); saksi baru TIDAK ADA; waqf 7; D-1472 5/5 strong (utuh dan terjemahan); Bimas gagal ke-118; Qurano TERUKUR.
 
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:86–90 maupun dossier QS 5. Nilai awal yang dipakai (dari tugas): total lab 17.643 + 29 Fatihah; akar lab 739 (729 T, 10 D); D-1472 619/620; waqf total 1.297; Juz 7 s.d. 6:90 = 2.362; Bimas gagal 117; lubang 571 ayat; mushaf halaman 138, rukuk 111, hizb 14, rubʿ 55, Juz 7; E8 TERBUKA; D-48 KONFLIK. Semua angka kumulatif di dossier ini ditulis **REKONSILIASI KOORDINATOR**.
+
+**Catatan koreksi 2026-12-08 (R-03; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** akar baru rentang ini 10 → **9** — f-l-q (96:1 *fāliqu*) BUKAN akar baru; kemunculan pertama di lab ada di rentang 6:91–95 (95:3 *fāliqu*), lokus 96:1 adalah kemunculan kedua. Diperbaiki di §1 (lede dan tabel ringkasan), §4.1, §4.2 (D-9483), §6 T1, tabel §9.1 (D-9483), dan rekap §9.3. Total lintas rentang tetap 21; total akar lab tetap **774 (764 T, 10 D)**.
 
 ---
 

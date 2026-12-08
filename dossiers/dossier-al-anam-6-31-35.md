@@ -14,7 +14,7 @@ Rentang ini melanjutkan Surah Al-An'am di Juz 7: ayat 31 (ruginya orang-orang ya
 | Token (NTOK) | 26 / 13 / 14 / 22 / 28 = **103** |
 | Karakter Arab (Tanzil) | 235 / 132 / 144 / 201 / 243 = **955** |
 | Akar berbeda | 50 (52 lema; 2 akar berlema ganda) |
-| Akar BARU | **3** (j-ḥ-d, l-h-w, w-z-r) |
+| Akar BARU | **6** (j-ḥ-d, l-h-w, w-z-r, b-gh-t, f-r-ṭ, s-w-ʿ) |
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **7** (ʾ-l-h ×4, ʾ-kh-r ×1, q-b-l ×1 DRAF-bentuk, s-m-w ×1) |
 | Saksi ẓarf BARU | **TIDAK ADA**; bebas berikutnya tetap **189** |
@@ -34,7 +34,7 @@ Sama seperti rentang lalu (dossier 6:26–30), dengan penekanan:
 - **Teks Arab HANYA dari** `hidden_files/tanzil/quran-uthmani-txt2.txt`, diverifikasi SHA-256 byte-per-byte per ayat; salinan warisan tidak dipercaya, tidak ada transkripsi tangan. Berkas Tanzil SHA-256: `4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f` (COCOK).
 - **NTOK** dihitung sendiri dari Tanzil dan disilang QC v4 SEBELUM fetch QAC; tidak ada basmalah di rentang ini (basmalah hanya di 6:1). QAC Leeds `wordmorphology.jsp` per lokus (103/103, bad = []), mentah disimpan di `qac-6-31-35/`, diparse ke `morph-rows-6-31-35.json`.
 - **Terjemahan:** Kemenag 2019 + Saheeh International. Bimas dibaca langsung dan bukti gagalnya disimpan (403 terus). Quran.com resource 33 (R33) adalah redaksi ketiga, bukan Bimas 2019 — §3.5 diberi label DRAF. Transliterasi SKB 1987.
-- **Tafsir** Hamka/Quraish Shihab/Kemenag diringkas dengan kata sendiri; uraian tafsir kosong TIDAK diisi dari tafsir lain. Status TERVALIDASI/DRAF per akar. Saksi ẓarf per-lokus (preseden B2). Asbab TAHAN DRAF bila belum terverifikasi dari sumber primer. Qiraat selain Hafs DRAF tanpa tabel varian (pola grep mencakup "membaca" selain "dibaca"). Akar baru diverifikasi 0-hit pola eksak `| akar |` atas seluruh berkas .md di hidden_files (981 berkas) DAN dicek vs `morph-table-6-*.json` rentang lain (preseden k-sh-f/q-h-r: tiga calon akar baru ternyata sudah ada di JSON paralel — lihat §4.2).
+- **Tafsir** Hamka/Quraish Shihab/Kemenag diringkas dengan kata sendiri; uraian tafsir kosong TIDAK diisi dari tafsir lain. Status TERVALIDASI/DRAF per akar. Saksi ẓarf per-lokus (preseden B2). Asbab TAHAN DRAF bila belum terverifikasi dari sumber primer. Qiraat selain Hafs DRAF tanpa tabel varian (pola grep mencakup "membaca" selain "dibaca"). Akar baru diverifikasi 0-hit pola eksak `| akar |` atas seluruh berkas .md di hidden_files (981 berkas) DAN dicek vs `morph-table-6-*.json` rentang lain (tiga calon akar baru — b-gh-t, f-r-ṭ, s-w-ʿ — sempat dicatat sudah ada di JSON paralel; koreksi R-03 2026-12-08: ketiganya ADALAH akar baru rentang ini, kemunculan pertama di 31:11/31:16/31:10 — lihat §4.1 dan §9.4).
 - **F-334** metode TERKUNCI (sensitif-tanda-baca, atas blok Mishbah UTUH termasuk terjemahan dan komentar — jangan hitung ulang rentang lalu). Tidak ada blok Mishbah untuk rentang ini, sehingga F-334 tidak dapat diukur; dicatat "tidak terukur", BUKAN +0. **Normalisasi AQC** U+0621→U+0654 hanya per-lokus, tidak pernah global (D-5839/D-6039). Prosedur strip AQC: strip U+06ED + U+06E2; difflib autojunk=False.
 - **D-1472 normalizer DIPERLUAS (putusan koordinator D-7482, 2026-12-02):** kupas apostrof/tanda kutip AWAL (`'`, `‘`, `"`, `“`) di samping koma penutup (D-7237) — berlaku ke depan; normalizer juga menyatukan `'` lurus → `’` kurva dan mengupas `“”"` di mana saja. D-1472 diukur atas teks Shihab/Muntakhab surahquran APA ADANYA; karena "( 1 )" 0× di rentang ini, teks utuh = bagian terjemahan (putusan D-7540 terpenuhi tanpa pemotongan — lihat `d1472-ulang-6-31-35.py`).
 - **Angka kumulatif:** rentang QS 6 lain berjalan paralel, sehingga total lab, total akar lab, D-1472 kumulatif, waqf kumulatif, Juz 7, Surah 6, dan urutan gagal Bimas TIDAK dapat diketahui dari rentang ini saja — semuanya ditulis **REKONSILIASI KOORDINATOR** dan hanya angka rentang-lokal yang dilaporkan. Keadaan awal sebelum QS 6 + hasil batch 1 (untuk referensi, dari tugas): total lab 16.604 + 29 Fatihah; akar lab 713 (703 T, 10 D); D-1472 559/560; waqf total 1.216; Juz 7 s.d. 6:30 = 1.323; Bimas gagal 105; lubang 511 ayat; mushaf halaman 130, rukuk 104, hizb 13, rubʿ 52, Juz 7.
@@ -186,19 +186,20 @@ Catatan: Saheeh memakai sisipan penjelas "[of resurrection]", "[how great is]", 
 
 **Hitungan kelas:** berkonten N 28, V 29, PN 4, ADJ 2; fungsi P 12, REM 8, REL 5, CONJ 3, INC 3, CERT 2, T 1, CIRC 1, RES 1, INTG 1, ACC 1, NEG 1, SUB 1. **50 akar berbeda; 52 lema; 2 akar berlema ganda** — w-z-r: wazara/wizr; r-s-l: rasūl/mursal. (D-8702, D-8714)
 
-### §4.1 Akar baru (3)
+### §4.1 Akar baru (6)
 
 - **j-ḥ-d** (D-8703): lema *jaḥada*; lokus 33:14 (*yajḥadūna*, V, TERVALIDASI). 0-hit pola eksak `| j-ḥ-d |` atas seluruh berkas .md di hidden_files (981 berkas); tidak ada di `morph-table-6-*.json` rentang lain.
 - **l-h-w** (D-8704): lema *lahw*; lokus 32:6 (*walahwun*, N, TERVALIDASI). 0-hit pola eksak `| l-h-w |` atas 981 berkas; tidak ada di `morph-table-6-*.json` rentang lain.
 - **w-z-r** (D-8705): lema *wizr* dan *wazara*; lokus 31:20 (*awzārahum*, N, TERVALIDASI) dan 31:26 (*yazirūna*, lema *wazara*, V, TERVALIDASI). 0-hit pola eksak `| w-z-r |` atas 981 berkas; tidak ada di `morph-table-6-*.json` rentang lain.
+- **b-gh-t** (D-8706): lema *baghtah*; lokus 31:11 (*baghtatan*, N, TERVALIDASI). 0-hit pola eksak `| b-gh-t |` atas seluruh berkas .md di hidden_files (981 berkas); kemunculan pertama di lab adalah 31:11 — lokus 44:17 di `morph-table-6-41-45.json` adalah kemunculan KEDUA, bukan pertama.
+- **f-r-ṭ** (D-8707): lema *farraṭa*; lokus 31:16 (*farraṭnā*, V, TERVALIDASI). 0-hit pola eksak `| f-r-ṭ |` atas 981 berkas; kemunculan pertama di lab adalah 31:16 — lokus 38:14 di `morph-table-6-36-40.json` adalah kemunculan kedua.
+- **s-w-ʿ** (D-8708): lema *sāʿah*; lokus 31:10 (*l-sāʿatu*, N, TERVALIDASI). 0-hit pola eksak `| s-w-ʿ |` atas 981 berkas; kemunculan pertama di lab adalah 31:10 — lokus 40:9 di `morph-table-6-36-40.json` adalah kemunculan kedua.
 
-**Total akar lab: REKONSILIASI KOORDINATOR (naik 3 dari rentang ini).**
+**Total akar lab: REKONSILIASI KOORDINATOR (naik 6 dari rentang ini).**
 
 ### §4.2 Bukan akar baru
 
-- **31:11 *baghtatan* — BUKAN akar baru** (D-8706): akar **b-gh-t** 0-hit pola eksak atas 981 berkas .md, TETAPI sudah ada di `morph-table-6-41-45.json` rentang paralel (44:17 *baghtatan*, lema *baghtah*, TERVALIDASI). Dossier paralel 6:41–45 belum ada berkas .md-nya, sehingga pola .md tidak menangkapnya — persis jebakan k-sh-f/q-h-r yang diperingatkan tugas ini. Akar b-gh-t dicatat SUDAH ADA (via JSON paralel), bukan baru.
-- **31:16 *farraṭnā* — BUKAN akar baru** (D-8707): akar **f-r-ṭ** 0-hit pola eksak atas 981 berkas .md, TETAPI sudah ada di `morph-table-6-36-40.json` rentang paralel (38:14 *farraṭnā*, lema *farraṭa*, TERVALIDASI). Dossier paralel 6:36–40 belum ada berkas .md-nya. Akar f-r-ṭ dicatat SUDAH ADA (via JSON paralel), bukan baru.
-- **31:10 *l-sāʿatu* — BUKAN akar baru** (D-8708): akar **s-w-ʿ** 0-hit pola eksak atas 981 berkas .md, TETAPI sudah ada di `morph-table-6-36-40.json` rentang paralel (40:9 *l-sāʿatu*, lema *sāʿah*, TERVALIDASI). Dossier paralel 6:36–40 belum ada berkas .md-nya. Akar s-w-ʿ dicatat SUDAH ADA (via JSON paralel), bukan baru.
+- **b-gh-t / f-r-ṭ / s-w-ʿ — ADALAH akar baru rentang ini** (D-8706–D-8708): ketiganya sempat dicatat di sini sebagai BUKAN baru karena sudah ada di `morph-table-6-*.json` rentang paralel (44:17, 38:14, 40:9) — tetapi lokus-lokus paralel itu adalah kemunculan KEDUA; kemunculan pertama di lab ada di rentang ini (31:11 *baghtatan*, 31:16 *farraṭnā*, 31:10 *l-sāʿatu*). Koreksi R-03 2026-12-08 (lihat §4.1 dan §9.4).
 - **32:5 *laʿibun* — BUKAN akar baru**: akar **l-ʿ-b** sudah ada di lab (3 hit pola eksak, dossier 5:56–60). Tidak ada kasus kuadriliteral di rentang ini (tidak ada tambalan `morph-rows`).
 
 ### §4.3 Lokus DRAF (7)
@@ -336,7 +337,7 @@ Tidak ada klaim asbab nuzul baru di rentang ini. Pola asbab hanya menemukan pema
 
 ## §6 Temuan
 
-**T1 — Akar baru 3; tiga calon ternyata sudah ada di JSON paralel.** j-ḥ-d (33:14 *yajḥadūna*), l-h-w (32:6 *walahwun*), w-z-r (31:20 *awzārahum*, 31:26 *yazirūna*). Tiga calon lain — b-gh-t, f-r-ṭ, s-w-ʿ — 0-hit atas 981 berkas .md TETAPI sudah ada di `morph-table-6-41-45.json` (44:17) dan `morph-table-6-36-40.json` (38:14, 40:9), yang dossier .md-nya belum ada. Tanpa cek JSON paralel, ketiganya akan salah dicatat sebagai akar baru — persis jebakan k-sh-f/q-h-r. (D-8703–D-8708)
+**T1 — Akar baru 6; tiga calon ternyata BARU di rentang ini.** j-ḥ-d (33:14 *yajḥadūna*), l-h-w (32:6 *walahwun*), w-z-r (31:20 *awzārahum*, 31:26 *yazirūna*), b-gh-t (31:11 *baghtatan*), f-r-ṭ (31:16 *farraṭnā*), s-w-ʿ (31:10 *l-sāʿatu*). Tiga yang terakhir sempat dicatat BUKAN baru karena sudah ada di `morph-table-6-41-45.json` (44:17) dan `morph-table-6-36-40.json` (38:14, 40:9) — ternyata lokus-lokus itu adalah kemunculan kedua; kemunculan pertama di lab ada di rentang ini (koreksi R-03 2026-12-08). Pelajaran: cek JSON paralel saja tidak cukup — urutan kronologis lokus yang menentukan "baru". (D-8703–D-8708)
 
 **T2 — Hamka QS 6 dan Mishbah QS 6 TIDAK ADA di sumber lokal.** `hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah AYAT 153 QS 4. (D-8715, D-8716)
 
@@ -382,7 +383,7 @@ Frasa umum yang muncul di rentang ini (dipilih): "fī l-arḍi" (170 ayat), "l-�
 
 ## §9 Penutup
 
-Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 3 akar baru. Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal — dua celah sumber yang kini mencakup seluruh QS 5 dan QS 6 sejauh yang dikerjakan. D-1472 rentang-lokal 5/5 strong. Bimas gagal ke-106 (rentang-lokal); lubang terjemahan 516 ayat (rentang-lokal). Bayna.co mati. Qurano kembali 200 — §7 terukur lagi. §3.5 tetap DRAF. Semua angka kumulatif REKONSILIASI KOORDINATOR.
+Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 6 akar baru. Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal — dua celah sumber yang kini mencakup seluruh QS 5 dan QS 6 sejauh yang dikerjakan. D-1472 rentang-lokal 5/5 strong. Bimas gagal ke-106 (rentang-lokal); lubang terjemahan 516 ayat (rentang-lokal). Bayna.co mati. Qurano kembali 200 — §7 terukur lagi. §3.5 tetap DRAF. Semua angka kumulatif REKONSILIASI KOORDINATOR.
 
 ### §9.1 Putusan koordinator yang diminta (D-8684–D-8727)
 
@@ -410,9 +411,9 @@ Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 3 akar baru. Hamk
 | D-8703 | Akar baru j-ḥ-d (33:14 *yajḥadūna*) |
 | D-8704 | Akar baru l-h-w (32:6 *walahwun*) |
 | D-8705 | Akar baru w-z-r (31:20 *awzārahum*, 31:26 *yazirūna*) |
-| D-8706 | Bukan akar baru b-gh-t (sudah di `morph-table-6-41-45.json`, 44:17) |
-| D-8707 | Bukan akar baru f-r-ṭ (sudah di `morph-table-6-36-40.json`, 38:14) |
-| D-8708 | Bukan akar baru s-w-ʿ (sudah di `morph-table-6-36-40.json`, 40:9) |
+| D-8706 | Akar baru b-gh-t (31:11 *baghtatan*; 44:17 kemunculan kedua) |
+| D-8707 | Akar baru f-r-ṭ (31:16 *farraṭnā*; 38:14 kemunculan kedua) |
+| D-8708 | Akar baru s-w-ʿ (31:10 *l-sāʿatu*; 40:9 kemunculan kedua) |
 | D-8709 | Lokus DRAF 7 (ʾ-l-h ×4, ʾ-kh-r ×1, q-b-l ×1 DRAF-bentuk, s-m-w ×1) |
 | D-8710 | Saksi ẓarf baru: TIDAK ADA; bebas berikutnya tetap 189 |
 | D-8711 | Bukan saksi: *idhā* 31:8 (T fungsi) |
@@ -439,7 +440,7 @@ Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 3 akar baru. Hamk
 2. **P288 — Hamka QS 6 TIDAK ADA** di sumber lokal — cari sumber lain (cetak/PDF Juzu' 7 atau jilid berikutnya) atau §5.1 tetap kosong untuk seluruh QS 6?
 3. **P289 — Mishbah QS 6 TIDAK ADA** — cari cetakan/PDF lain Mishbah jilid 3, atau §5.2 tetap kosong untuk seluruh QS 6?
 4. **P290 — Qiraat Jalalayn 6:32 + 6:33** (kampung akhirat = surga; takhfif *yukadhibūnaka*) — dicatat DRAF? Tabel varian tetap ditolak (dua lokus saja)?
-5. **P291 — Akar b-gh-t / f-r-ṭ / s-w-ʿ sudah ada di `morph-table-6-*.json` paralel** (6:38, 6:40, 6:44) tetapi dossier .md paralel itu belum ada: apakah status "sudah ada" mengikat sebelum dossier paralel selesai, atau akar baru tetap dihitung dari .md saja?
+5. **P291 — Akar b-gh-t / f-r-ṭ / s-w-ʿ sudah ada di `morph-table-6-*.json` paralel** (6:38, 6:40, 6:44) tetapi dossier .md paralel itu belum ada: apakah status "sudah ada" mengikat sebelum dossier paralel selesai, atau akar baru tetap dihitung dari .md saja? **TERJAWAB 2026-12-08 (R-03):** ketiganya ADALAH akar baru rentang ini — lokus paralel (6:38, 6:40, 6:44) adalah kemunculan kedua; kemunculan pertama di lab adalah 31:10/31:11/31:16. Status "baru" ditentukan urutan kronologis lokus pertama, bukan keberadaan di JSON paralel.
 6. **P292 — *yāḥasratanā* (31:13) N berkonten vs VOC:** apakah putusan D-7271 (kata berkonten berawalan partikel memakai kelas konten) berlaku di sini, atau diseragamkan ke VOC seperti *yālaytanā* 27:8?
 7. **P293 — *illā* 32:4 kelas RES vs EXP:** apakah kelas RES (tag pertama QAC) dipakai, atau diseragamkan ke EXP seperti *illā* di rentang-rentang lalu?
 8. **P294 — Qurano kembali 200:** apakah §7 rentang 6:16–20 (yang TIDAK DAPAT DIUKUR karena Qurano 404 site-wide) perlu diukur ulang sekarang karena Qurano hidup lagi?
@@ -468,7 +469,7 @@ Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 3 akar baru. Hamk
 | Token Surah 6 s.d. 6:35 | **REKONSILIASI KOORDINATOR** |
 | Juz 7 s.d. 6:35 | **REKONSILIASI KOORDINATOR** |
 | Total lab | **REKONSILIASI KOORDINATOR** |
-| Akar baru | **3** (j-ḥ-d, l-h-w, w-z-r); total akar lab **REKONSILIASI KOORDINATOR** |
+| Akar baru | **6** (j-ḥ-d, l-h-w, w-z-r, b-gh-t, f-r-ṭ, s-w-ʿ); total akar lab **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF rentang ini | **7** (31:6, 32:8, 33:13, 34:5, 34:17, 35:16, 35:21) |
 | Saksi ẓarf bebas berikutnya | **189** (tidak ada yang baru di rentang ini) |
 | D-1472 rentang-lokal | **5/5 strong**; kumulatif **REKONSILIASI KOORDINATOR** |
@@ -486,6 +487,8 @@ Rentang 6:31–35 selesai: 5 ayat, 103 token, 50 akar berbeda, 3 akar baru. Hamk
 ### §9.4 Koreksi atas dossier lalu
 
 Nilai serah terima dari dossier 6:26–30 terverifikasi: halaman 131 (tepat — kelima ayat 6:31–35 di halaman 131); rukuk 104 (tepat — 105 baru muncul di 6:31); hizb 13, rubʿ 52, Juz 7 berlanjut (tepat); slug qurano `6-al-an-am` (tepat — fetch 200 untuk kelima ayat); saksi bebas berikutnya 186 di akhir 6:26–30 (blok saksi 187–188 dipakai rentang paralel; bebas berikutnya di awal rentang ini 189 sesuai blok tugas). Tidak ada koreksi isi atas dossier 6:26–30.
+
+**Catatan koreksi 2026-12-08 (R-03; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** akar baru rentang ini 3 → **6** — b-gh-t (31:11 *baghtatan*), f-r-ṭ (31:16 *farraṭnā*), dan s-w-ʿ (31:10 *l-sāʿatu*) ADALAH akar baru rentang ini (kemunculan pertama di lab, semuanya TERVALIDASI); lokus paralel 44:17, 38:14, dan 40:9 yang dulu dipakai sebagai bukti "sudah ada" ternyata kemunculan kedua. Diperbaiki di tabel ringkasan §1, §2 (catatan metode), §4.1 (D-8706–D-8708), §4.2, §6 T1, tabel §9.1 (D-8706–D-8708), §9.2 (P291 TERJAWAB), dan §9.3. Total lintas rentang tetap 21 (6:31–35: 6; 6:36–40: 0; 6:41–45: 2; 6:91–95: 4; 6:96–100: 9); total akar lab tetap **774 (764 T, 10 D)**.
 
 ---
 

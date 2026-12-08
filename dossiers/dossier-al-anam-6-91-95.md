@@ -5,7 +5,7 @@
 
 ## §1 Pendahuluan
 
-Rentang ini membuka segmen baru Surah Al-An'am sesudah rangkaian 18 nabi (6:83–90): ayat 91 (mereka tidak mengagungkan Allah sebagaimana mestinya ketika berkata Allah tidak menurunkan sesuatu pun kepada manusia — bantahan lewat Taurat yang dibawa Musa sebagai cahaya dan petunjuk, yang mereka jadikan lembaran-lembaran kertas, mereka perlihatkan sebagiannya dan sembunyikan sebagian besarnya), 92 (Al-Qur'an ini kitab yang Kami turunkan, penuh berkah, membenarkan kitab-kitab sebelumnya, untuk memberi peringatan kepada penduduk Ummul Qura dan sekitarnya; orang yang beriman kepada akhirat beriman kepadanya dan memelihara salatnya), 93 (tidak ada yang lebih zalim dari yang mengada-adakan dusta atas Allah, mengaku menerima wahyu padahal tidak, atau mengaku akan menurunkan seperti yang diturunkan Allah — dan gambaran dahsyat orang-orang zalim itu dalam sakaratulmaut ketika malaikat membentangkan tangannya), 94 (mereka datang kepada Kami sendiri-sendiri sebagaimana Kami ciptakan mereka pertama kali, meninggalkan apa yang dikaruniakan di belakang mereka; pemberi syafaat yang mereka sangka sekutu Allah tidak terlihat bersama mereka; terputuslah pertalian dan lenyaplah sangkaan mereka), 95 (Allah membelah biji dan tunas, mengeluarkan yang hidup dari yang mati dan yang mati dari yang hidup — itulah Allah, maka mengapa mereka masih berpaling?). **Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal** (lanjut dari QS 5): `hamka02.txt` BERAKHIR di penutup QS 4; `mishbah2.txt` BERAKHIR di tengah AYAT 153 QS 4. §5.1 dan §5.2 dicatat KOSONG/TIDAK ADA — jangan diisi dari tafsir lain. F-334 karena itu **tidak terukur** untuk rentang ini — **F-334 tetap 95, BUKAN +0**. **D-1472 rentang-lokal 5/5 strong** — atas bagian parafrase Shihab/Muntakhab (lihat §5.7: bagian Shihab/Muntakhab QS 6 adalah parafrasa, bukan terjemahan harfiah; D-9444/P388). Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh. **Qurano 200 untuk kelima ayat** — §7 TERUKUR di rentang ini (slug `6-al-an-am`). **AQC vs Tanzil: strip-06ED 2/5, strip-06ED+06E2 4/5 (92 gagal), normBOTH 5/5** — dan ada ilustrasi hidup D-5839/D-6039 di 7 lokus (91:14, 91:20, 91:37; 93:15, 93:48; 94:11, 94:16 — nomor lokus QAC; lihat §3.6 dan koreksi D-9446 atas dossier 6:86–90). **Tiga akar baru: f-r-d** (94:3 *furādā*), **gh-m-r** (93:28 *ghamarāti*), **n-w-y** (95:5 *wal-nawā*). **Saksi ẓarf baru: 3 bernomor (225–227) + 1 tanpa nomor** (94:24 *baynakum* — blok 225–227 habis; D-9443/P386). **Satu nama diri: *mūsā* 91:22** (konvensi QS 5 P5, lanjut dari 86:1–4).
+Rentang ini membuka segmen baru Surah Al-An'am sesudah rangkaian 18 nabi (6:83–90): ayat 91 (mereka tidak mengagungkan Allah sebagaimana mestinya ketika berkata Allah tidak menurunkan sesuatu pun kepada manusia — bantahan lewat Taurat yang dibawa Musa sebagai cahaya dan petunjuk, yang mereka jadikan lembaran-lembaran kertas, mereka perlihatkan sebagiannya dan sembunyikan sebagian besarnya), 92 (Al-Qur'an ini kitab yang Kami turunkan, penuh berkah, membenarkan kitab-kitab sebelumnya, untuk memberi peringatan kepada penduduk Ummul Qura dan sekitarnya; orang yang beriman kepada akhirat beriman kepadanya dan memelihara salatnya), 93 (tidak ada yang lebih zalim dari yang mengada-adakan dusta atas Allah, mengaku menerima wahyu padahal tidak, atau mengaku akan menurunkan seperti yang diturunkan Allah — dan gambaran dahsyat orang-orang zalim itu dalam sakaratulmaut ketika malaikat membentangkan tangannya), 94 (mereka datang kepada Kami sendiri-sendiri sebagaimana Kami ciptakan mereka pertama kali, meninggalkan apa yang dikaruniakan di belakang mereka; pemberi syafaat yang mereka sangka sekutu Allah tidak terlihat bersama mereka; terputuslah pertalian dan lenyaplah sangkaan mereka), 95 (Allah membelah biji dan tunas, mengeluarkan yang hidup dari yang mati dan yang mati dari yang hidup — itulah Allah, maka mengapa mereka masih berpaling?). **Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal** (lanjut dari QS 5): `hamka02.txt` BERAKHIR di penutup QS 4; `mishbah2.txt` BERAKHIR di tengah AYAT 153 QS 4. §5.1 dan §5.2 dicatat KOSONG/TIDAK ADA — jangan diisi dari tafsir lain. F-334 karena itu **tidak terukur** untuk rentang ini — **F-334 tetap 95, BUKAN +0**. **D-1472 rentang-lokal 5/5 strong** — atas bagian parafrase Shihab/Muntakhab (lihat §5.7: bagian Shihab/Muntakhab QS 6 adalah parafrasa, bukan terjemahan harfiah; D-9444/P388). Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh. **Qurano 200 untuk kelima ayat** — §7 TERUKUR di rentang ini (slug `6-al-an-am`). **AQC vs Tanzil: strip-06ED 2/5, strip-06ED+06E2 4/5 (92 gagal), normBOTH 5/5** — dan ada ilustrasi hidup D-5839/D-6039 di 7 lokus (91:14, 91:20, 91:37; 93:15, 93:48; 94:11, 94:16 — nomor lokus QAC; lihat §3.6 dan koreksi D-9446 atas dossier 6:86–90). **Empat akar baru: f-r-d** (94:3 *furādā*), **gh-m-r** (93:28 *ghamarāti*), **n-w-y** (95:5 *wal-nawā*), **f-l-q** (95:3 *fāliqu*). **Saksi ẓarf baru: 3 bernomor (225–227) + 1 tanpa nomor** (94:24 *baynakum* — blok 225–227 habis; D-9443/P386). **Satu nama diri: *mūsā* 91:22** (konvensi QS 5 P5, lanjut dari 86:1–4).
 
 **Ringkasan angka rentang ini:**
 
@@ -14,7 +14,7 @@ Rentang ini membuka segmen baru Surah Al-An'am sesudah rangkaian 18 nabi (6:83�
 | Token (NTOK) | 44 / 22 / 49 / 29 / 17 = **161** |
 | Karakter Arab (Tanzil) | 375 / 220 / 426 / 281 / 160 = **1.462** |
 | Akar berbeda | 72 (77 lema; 5 akar berlema ganda) |
-| Akar BARU | **3** (f-r-d, gh-m-r, n-w-y) |
+| Akar BARU | **4** (f-r-d, gh-m-r, n-w-y, f-l-q) |
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **11** (ʾ-l-h ×8: 91:3, 91:10, 91:39, 93:6, 93:22, 93:43, 95:2, 95:15; ʾ-kh-r ×1: 92:16; ṣ-l-w ×1: 92:21; ʾ-w-l ×1: 94:6) |
 | Nama diri | **1** (91:22: *mūsā*) |
@@ -189,17 +189,18 @@ Catatan: Saheeh memakai sisipan penjelas "[Jews]", "[some of]", "[empty]", "[i.e
 
 **Hitungan kelas:** berkonten N 47, V 45, PN 8, ADJ 2, LOC 4, T 2; fungsi P 19, CONJ 9, REL 7, REM 6, NEG 2, T 2, INTG 1, PRON 1, LOC 1, ACC 2, EMPH 1, DEM 1; nama diri PN 1. **72 akar berbeda; 77 lema; 5 akar berlema ganda** — q-d-r: qadara/qadr; ʿ-l-m: ʿalima/ʿallama; ẓ-l-m: aẓlam/ẓālim; m-w-t: mawt/mayyit; kh-r-j: akhraja/mukhrij. (D-9422, D-9429)
 
-### §4.1 Akar baru (3)
+### §4.1 Akar baru (4)
 
 - **f-r-d** (D-9423): lema *furādā*; lokus 94:3 (*furādā*, N, TERVALIDASI). 0-hit pola eksak `| f-r-d |` atas seluruh berkas .md di hidden_files (1.018 berkas) DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **gh-m-r** (D-9423): lema *ghamrah*; lokus 93:28 (*ghamarāti*, N, TERVALIDASI). 0-hit pola eksak `| gh-m-r |` atas seluruh berkas .md di hidden_files DAN tidak ada di `morph-table-6-*.json` rentang lain.
 - **n-w-y** (D-9423): lema *nawāh*; lokus 95:5 (*wal-nawā*, N, TERVALIDASI). 0-hit pola eksak `| n-w-y |` atas seluruh berkas .md di hidden_files DAN tidak ada di `morph-table-6-*.json` rentang lain.
+- **f-l-q** (D-9445): lema *fāliq*; lokus 95:3 (*fāliqu*, N, TERVALIDASI). 0-hit pola eksak `| f-l-q |` atas seluruh berkas .md di hidden_files (1.018 berkas) DAN tidak ada di `morph-table-6-*.json` rentang lain sebelum 95:3 — lokus 96:1 di `morph-table-6-96-100.json` adalah kemunculan kedua. Koreksi R-03 2026-12-08 (lihat §4.2 dan §9.4).
 
-**Total akar lab = REKONSILIASI KOORDINATOR** (naik 3 dari rentang ini saja).
+**Total akar lab = REKONSILIASI KOORDINATOR** (naik 4 dari rentang ini saja).
 
 ### §4.2 Bukan akar baru
 
-- **f-l-q — BUKAN akar baru** (D-9445): 0-hit pola eksak `| f-l-q |` atas berkas .md, TETAPI sudah ada di `morph-table-6-96-100.json` rentang paralel — lokus 96:1 *fāliqu*, lema *fāliq*, TERVALIDASI. Lokus 95:3 *fāliqu* memakai akar dan lema yang sama. (Dossier 6:96–100 sendiri belum difilekan; tabelnya sudah ada.)
+- **f-l-q — ADALAH akar baru rentang ini** (D-9445): lokus 95:3 *fāliqu* (lema *fāliq*, TERVALIDASI) adalah kemunculan pertama di lab; lokus 96:1 di `morph-table-6-96-100.json` yang dulu dipakai sebagai bukti "sudah ada" ternyata kemunculan kedua. Koreksi R-03 2026-12-08 — lihat §4.1 dan §9.4.
 - **q-r-ṭ-s — BUKAN akar baru** (D-9442): 1 hit pola eksak `| q-r-ṭ-s |` atas berkas .md, di `dossier-al-anam-6-6-10.md` — akar di lab sejak 6:6–10 (D-8406), lokus 7:6 *qir'ṭāsin*, lema *qirṭās*. Lokus 91:27 *qarāṭīsa* memakai akar dan lema yang sama (akar kuadriliteral; ditetapkan lewat patch, lihat §2).
 
 ### §4.3 Lokus DRAF (11)
@@ -338,9 +339,9 @@ Shihab total **4.625 kar / 638 kata** (908 / 599 / 1.017 / 568 / 1.533; kata 117
 
 ## §6 Temuan
 
-**T1 — Tiga akar baru: f-r-d, gh-m-r, n-w-y.** f-r-d (94:3 *furādā*, lema *furādā*); gh-m-r (93:28 *ghamarāti*, lema *ghamrah*); n-w-y (95:5 *wal-nawā*, lema *nawāh*). Masing-masing 0-hit pola eksak atas 1.018 berkas .md dan absen di seluruh `morph-table-6-*.json` rentang lain. Total akar lab = **REKONSILIASI KOORDINATOR** (naik 3 dari rentang ini saja).
+**T1 — Empat akar baru: f-r-d, gh-m-r, n-w-y, f-l-q.** f-r-d (94:3 *furādā*, lema *furādā*); gh-m-r (93:28 *ghamarāti*, lema *ghamrah*); n-w-y (95:5 *wal-nawā*, lema *nawāh*); f-l-q (95:3 *fāliqu*, lema *fāliq* — koreksi R-03 2026-12-08: lokus 96:1 di rentang paralel adalah kemunculan kedua). Masing-masing 0-hit pola eksak atas 1.018 berkas .md dan absen di seluruh `morph-table-6-*.json` rentang lain sebelum lokus pertamanya. Total akar lab = **REKONSILIASI KOORDINATOR** (naik 4 dari rentang ini saja).
 
-**T2 — f-l-q dan q-r-ṭ-s BUKAN akar baru.** f-l-q (95:3 *fāliqu*) 0-hit atas .md tetapi sudah ada di tabel rentang paralel 6:96–100 (96:1 *fāliqu*, TERVALIDASI); q-r-ṭ-s (91:27 *qarāṭīsa*) sudah di lab sejak 6:6–10 (D-8406, 7:6 *qir'ṭāsin*) — dan 91:27 adalah satu-satunya akar kuadriliteral di rentang ini, ditetapkan lewat patch (§2, §4.2).
+**T2 — q-r-ṭ-s BUKAN akar baru (f-l-q ADALAH akar baru — lihat T1).** q-r-ṭ-s (91:27 *qarāṭīsa*) sudah di lab sejak 6:6–10 (D-8406, 7:6 *qir'ṭāsin*) — dan 91:27 adalah satu-satunya akar kuadriliteral di rentang ini, ditetapkan lewat patch (§2, §4.2). f-l-q (95:3 *fāliqu*) sempat dicatat BUKAN baru karena sudah ada di tabel rentang paralel 6:96–100 (96:1 *fāliqu*) — koreksi R-03 2026-12-08: 96:1 adalah kemunculan kedua; kemunculan pertama adalah 95:3.
 
 **T3 — Saksi ẓarf: 3 bernomor + 1 tanpa nomor.** 225 → 92:7 *bayna*, 226 → 92:13 *ḥawlahā*, 227 → 94:11 *warāa*; 94:24 *baynakum* memenuhi syarat tetapi blok nomor habis — dicatat sebagai saksi TANPA nomor (P386). *maʿakum* 94:15 LOC tanpa akar → fungsi, BUKAN saksi (§4.4).
 
@@ -441,7 +442,7 @@ D-1503 tidak berubah: strip-rub 98 grup / 773 pasangan; keep-rub 97 / 772. Kelim
 | D-9442 | q-r-ṭ-s BUKAN akar baru (6:6–10, D-8406, 7:6 *qir'ṭāsin*) | TERVALIDASI |
 | D-9443 | Saksi 94:24 *baynakum* TANPA nomor (blok 225–227 habis) | TERVALIDASI |
 | D-9444 | Shihab/Muntakhab 6:91–95 adalah parafrasa, bukan terjemahan harfiah (95: parafrasa + catatan kaki komentar) | TERVALIDASI |
-| D-9445 | f-l-q BUKAN akar baru (rentang paralel 6:96–100, 96:1 *fāliqu*) | TERVALIDASI |
+| D-9445 | Akar baru f-l-q (95:3 *fāliqu*; 96:1 kemunculan kedua) | TERVALIDASI |
 | D-9446 | Koreksi penomoran D-5839/D-6039 dossier 6:86–90: "89:11" adalah posisi split; lokus QAC benar 89:10 | TERVALIDASI |
 | D-9447 | Rekap serah terima ke 6:96–100 (§9.3) | TERVALIDASI |
 
@@ -479,11 +480,13 @@ Nomor D terakhir terpakai: **D-9447**. D-9448–D-9463 tidak terpakai.
 - **Saksi ẓarf bebas berikutnya:** 228 (BELUM DIKONFIRMASI koordinator — 94:24 *baynakum* masih tanpa nomor; P386). **Nomor D berikutnya:** D-9448 (blok ini D-9404–D-9463; terakhir terpakai D-9447). **Nomor P/Q berikutnya:** P391, Q133.
 - **Jebakan adaptasi skrip (T5 + T13):** skrip adaptasi rentang berikut WAJIB diperiksa — (a) nama berkas `surahquran-6-`/`qurano-6-` (bukan `surahquran-5-`/`qurano-5-`); (b) dict NTOK hardcoded di `parse-qac-*.py` DAN `fetch-*-qac.py` harus diperbarui ke jumlah token rentang itu (pola `{86:8, ...}` / `{1:14, ...}` dengan spasi tidak tercakup penggantian string nama rentang); (c) tuple filter Tanzil di `parse-qac-*.py` dan `analisis-*.py`, daftar ayat di `paralel-*.py`, dan tuple AYAT di `analisis-tafsir-*.py` — di rentang ini kelima jebakan itu nyata-nyata masih ada sesudah sed dan baru tertangkap lewat grep sebelum run.
 - **Perhatian penomoran AQC:** skrip analisis mencetak posisi *split* (menghitung token waqf) untuk bagian AQC — dossier WAJIB memakai nomor lokus QAC (lihat §3.6, D-9446).
-- **Rekap angka rentang ini:** NTOK 161 (44/22/49/29/17); karakter Arab 1.462; akar baru 3 (f-r-d, gh-m-r, n-w-y); lokus DRAF 11 (ʾ-l-h ×8, ʾ-kh-r ×1, ṣ-l-w ×1, ʾ-w-l ×1); nama diri 1 (*mūsā* 91:22); saksi baru 3 bernomor (225–227) + 1 tanpa nomor (94:24); waqf 15; D-1472 5/5 strong; Bimas gagal ke-118; Qurano TERUKUR.
+- **Rekap angka rentang ini:** NTOK 161 (44/22/49/29/17); karakter Arab 1.462; akar baru 4 (f-r-d, gh-m-r, n-w-y, f-l-q); lokus DRAF 11 (ʾ-l-h ×8, ʾ-kh-r ×1, ṣ-l-w ×1, ʾ-w-l ×1); nama diri 1 (*mūsā* 91:22); saksi baru 3 bernomor (225–227) + 1 tanpa nomor (94:24); waqf 15; D-1472 5/5 strong; Bimas gagal ke-118; Qurano TERUKUR.
 
 ### §9.4 Koreksi atas dossier lalu
 
 **Satu koreksi atas dossier 6:86–90.** Dossier itu (§3.6, D-9359; §6 T3) melaporkan ilustrasi hidup D-5839/D-6039 di "87:2 (*ābāihim*), 88:7 (*yashāu*), 89:3 (*ātaynāhumu*) dan 89:11 (*hāulāi*)". Tiga yang pertama adalah nomor lokus QAC yang benar; yang keempat — "89:11" — adalah **posisi split** (menghitung token waqf ۚ sesudah kata 6); lokus QAC yang benar adalah **89:10** (*hāulāi*), sesuai TAB dossier itu sendiri ("10 hāulāi | — | DEM | F"). Koreksi ini dicatat di sini (D-9446) dan diajukan sebagai P390 — dossier 6:86–90 sendiri belum diubah. Nilai awal yang dipakai (dari tugas): total lab 17.643 + 29 Fatihah; akar lab 739 (729 T, 10 D); D-1472 619/620; waqf total 1.297; Juz 7 s.d. 6:90 = 2.362; Bimas gagal 117; lubang 571 ayat; mushaf halaman 138, rukuk 111, hizb 14, rubʿ 55, Juz 7; E8 TERBUKA; D-48 KONFLIK. Semua angka kumulatif di dossier ini ditulis **REKONSILIASI KOORDINATOR**.
+
+**Catatan koreksi 2026-12-08 (R-03; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** akar baru rentang ini 3 → **4** — f-l-q (95:3 *fāliqu*) ADALAH akar baru rentang ini (kemunculan pertama di lab, TERVALIDASI); lokus 96:1 di `morph-table-6-96-100.json` yang dulu dipakai sebagai bukti "sudah ada" ternyata kemunculan kedua. Diperbaiki di §1 (lede dan tabel ringkasan), §4.1 (D-9445), §4.2, §6 T1 dan T2, tabel §9.1 (D-9445), dan rekap §9.3. Total lintas rentang tetap 21; total akar lab tetap **774 (764 T, 10 D)**.
 
 ---
 

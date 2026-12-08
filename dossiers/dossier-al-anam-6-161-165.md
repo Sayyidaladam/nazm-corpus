@@ -94,6 +94,8 @@ Total waqf kumulatif = REKONSILIASI KOORDINATOR.
 - 6:165: syaddah 6, waslah 3, sukun 11, dagger-alif 3, maddah 2, kasratan 2, U+0621 1, U+06E5 1, dammatan 2, U+06E2 1.
 Codepoint baru vs Surah 2: **[] (tidak ada)**. Rincian per kata: lihat `analisis-6-161-165.out` ("codepoint per kata").
 
+**Catatan U+06E0 (di luar tabel di atas):** kata **163:6 *wa-anā*** (وَأَنَا۠) membawa **U+06E0 ×1** (ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO — tanda nol kecil di atas alif akhir *anā*). Codepoint ini TIDAK tercakup dalam daftar CPS skrip analisis (`analisis-6-161-165.py`, disalin dari rentang lalu), sehingga tidak muncul pada total codepoint §3.2 di atas — padahal ia ada dalam teks Tanzil (terverifikasi dari `hidden_files/tanzil/quran-uthmani-txt2.txt`) dan BUKAN codepoint baru vs Surah 2 (U+06E0 sudah ada di Surah 2, mis. pada *anā* yang sama). Ditambahkan 2026-12-08 (R-06; rekonsiliasi akhir QS 6).
+
 ### §3.2 Bimas (D-10249)
 
 | Ukuran | Nilai |
@@ -354,7 +356,7 @@ Frasa umum: *kulli shayin* (87 kata-murni, 85 ayat), *wamā kāna* (51, 50 ayat)
 | D-10245 | NTOK 16/9/8/29/21 = 83 | ✓ |
 | D-10246 | Transliterasi (13 koreksi skrip vs QAC) | ✓ |
 | D-10247 | Waqf 6 | ✓ |
-| D-10248 | Codepoint | ✓ |
+| D-10248 | Codepoint; plus U+06E0 ×1 di 163:6, di luar daftar CPS | ✓ |
 | D-10249 | Bimas (gagal ke-130) | ✓ |
 | D-10250 | Bayna (404) | ✓ |
 | D-10251 | Saheeh | ✓ |
@@ -419,6 +421,8 @@ Frasa umum: *kulli shayin* (87 kata-murni, 85 ayat), *wamā kāna* (51, 50 ayat)
 ### §9.4 Koreksi atas dossier lalu
 
 Tidak ada koreksi atas dossier 6:146–150 maupun dossier QS 5. Catatan rekonsiliasi: w-z-r sudah ada di QS 6 (6:31:20, 6:31:26, TERVALIDASI) — bila dossier 6:31–35 mengklaimnya sebagai akar baru, status "baru" menunggu rekonsiliasi koordinator (dossier itu sendiri yang mencatatnya pertama kali, jadi tidak ada konflik yang diketahui). *muslim*: kelas PN di 6:163:8 vs N di 5:111:13 — QAC tidak konsisten per lokus; lihat Q172. *mustaqīm*: kelas ADJ di 6:161:7 vs N di 6:126:4 — QAC tidak konsisten per lokus; lihat Q173.
+
+**Catatan koreksi 2026-12-08 (R-06; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** ditambahkan catatan U+06E0 ×1 di §3.2 (D-10248) — lokus 163:6 *wa-anā* membawa U+06E0, sebelumnya tidak tercatat di dossier mana pun. Bukan codepoint baru vs Surah 2.
 
 Nilai awal yang dipakai (dari tugas): total lab 18.875 + 29 Fatihah; akar lab 770 (760 T, 10 D); D-1472 679/680 (satu-satunya gagal: 5:2); waqf total 1.402; Juz 7 FINAL: 2.774; Juz 8 s.d. 6:150: 820 (DIKOREKSI P461: s.d. 6:120 = 172, bukan 238); Bimas gagal 129; lubang 631 ayat; saksi bebas 261; mushaf akhir 6:150: halaman 148, rukuk 119, hizb 15, rubʿ 59, Juz 8; E8 TERBUKA; D-48 KONFLIK. CATATAN P461 (terbuka): total lab mungkin 18.880 + 29 bila selisih 5 token QS 2 terkonfirmasi — angka dasar TIDAK diubah di dossier ini. Semua angka kumulatif ditulis REKONSILIASI KOORDINATOR.
 
