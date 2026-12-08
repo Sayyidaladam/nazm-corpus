@@ -1,0 +1,20 @@
+# Prompt Crosscheck OpenClaw — Dossier QS 6 Al-An'am 6:106–110
+
+Tolong verifikasi 10 klaim berikut terhadap sumber primer yang kamu miliki (Tanzil, QAC Leeds, Quran.com, Bimas, dan teks tafsir). **Ini crosscheck perbandingan saja, bukan validasi.** Untuk setiap klaim, jawab: BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI, beserta bukti singkat (kutipan atau angka). Jangan mengarang sumber; bila sumber tidak dapat diakses, katakan terus terang.
+
+**Konteks:** dossier QS 6:106–110 (5 ayat, Juz 7 — PENUTUP JUZ 7; Juz 7 berakhir di 6:110, Juz 8 dimulai di 6:111) dari lab korpus Al-Qur'an. Teks Arab HANYA dari Tanzil `quran-uthmani-txt2.txt` (SHA-256 `4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f`). Morfologi dari QAC Leeds `wordmorphology.jsp`. Terjemahan Saheeh via Quran.com API v4 (terjemahan 20). Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal (`hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah AYAT 153 QS 4).
+
+## Klaim
+
+1. **NTOK dan karakter Arab (Tanzil):** 6:106 = 13 token / 103 karakter; 6:107 = 13 / 113; 6:108 = 25 / 227; 6:109 = 21 / 197; 6:110 = 13 / 132. Total 85 token / 772 karakter. SHA-256 per ayat: 6:106 `fa6748b368a1c38fbd02150f6304900cd8b0d42403bd89bb995f7e0d7f5a80f5`; 6:107 `f74d79e7c7d20862713725d34cc4a8ab853c94d8170db15444c9157455116280`; 6:108 `556632bb21375556a8c73bcc77b1ce4d079fa6ecfff0e68b69672bb54f5cf029`; 6:109 `25e7c43db6881079fb61c1b6c31a26456f1f24218b2c75657a639321e62d5f98`; 6:110 `b17cff68ab729409104f97845e87ff22c61bed7978093b75edf2d3bd6ba1f790`.
+2. **Akar baru: TIDAK ADA.** Satu-satunya kandidat, f-ʾ-d (110:2 *afidatahum*, lema *fuʾād*), 0-hit pola eksak `| f-ʾ-d |` atas 1.017 berkas .md di hidden_files — TETAPI sudah diklaim tabel morfologi paralel 6:111–115 (113:3 *afidatu*, lema *fuʾād*, TERVALIDASI), sehingga BUKAN akar baru di rentang ini. Sebaliknya s-b-b (108:2 *tasubbū*, lema *sabba*), ʿ-m-h (110:13 *yaʿmahūna*, lema *ʿamiha*) dan m-r-r (110:9 *marratin*, lema *marrah*) juga BUKAN baru — ketiganya sudah ada sejak QS 2 (2:166:12, 2:15:7, 2:229:2).
+3. **Lokus DRAF (7):** 106:8 *ilāha* (akar ʾ-l-h, lema *ilāh*, kelas N), 107:3 *l-lahu*, 108:7 *l-lahi*, 108:9 *l-laha*, 109:2 *bil-lahi*, 109:14 *l-lahi* (akar ʾ-l-h, lema *Allāh*, kelas PN), dan 110:8 *awwala* (akar ʾ-w-l, lema *awwal*, kelas T) — ketujuhnya status DRAF.
+4. **Saksi ẓarf BARU: saksi 234.** Lokus 109:13 *ʿinda* (LOC, lema *ʿinda*, TERVALIDASI) adalah saksi ẓarf baru nomor 234, lanjutan saksi *ʿinda* 76/77/82/160/166/167 dan 171 (6:2:11). Bukan saksi: 108:6 *dūni* (kelas N), 110:8 *awwala* (kelas T berkonten DRAF), 109:18 *idhā* (kelas T fungsi).
+5. **Waqf rentang ini = 7:** 106: ۖ ×2; 107: ۗ ×1, ۖ ×1; 108: ۗ ×1; 109: ۚ ×1, ۖ ×1; 110: tidak ada. Total ۖ ×4, ۗ ×2, ۚ ×1.
+6. **Batas mushaf:** halaman 141 (kelima ayat); rukuk 114; hizb 14; rubʿ 56; juz 7 (QC + AQC sepakat 5/5). Juz 7 BERAKHIR di 6:110; Juz 8 dimulai di 6:111.
+7. **Qurano TERUKUR:** Qurano (slug `6-al-an-am`) mengembalikan HTTP 200 untuk kelima ayat, dan ringkas Kemenag-nya sama dengan Wajiz dengan rasio difflib kata 0,9508 / 0,9645 / 0,9573 / 0,9447 / 0,9323 — perbedaan hanya tanda baca/spasi (spasi sebelum koma/titik; tanda kutip lurus vs kurva; `Al-Qur'an` tanpa hifen vs `Al-Qur’an`).
+8. **Paralel kuat 6:109 ↔ 29:50 dan 6:110 ↔ 2:15:** lima kata berurutan *qul innamā l-āyātu ʿinda l-lahi* (6:109:10–14) sama dengan QS 29:50; dan tiga kata berurutan *fī ṭugh'yānihim yaʿmahūna* (6:110:11–13) sama dengan QS 2:15 (juga 7:186, 10:11, 23:75).
+9. **Rujukan Tahlili BENAR (2 rujukan):** 6:109 — ar-Ra'd 13:38 (klausa *wa-mā kāna li-rasūlin an ya'tiya bi-āyatin illā bi-idhni l-lāh*); 6:110 — al-Hijr 15:14–15 (dikutip penuh). Isi masing-masing rujukan cocok dengan yang dikutip Tahlili.
+10. **Qiraat (Jalalayn 6:109):** Jalalayn mencatat dua varian — "menurut suatu qiraat memakai ta yakni *tu`minuuna* yang berarti khithab ayat ditujukan kepada orang-orang kafir" (atas 109:21 *yu'minūna*) dan "menurut qiraat lainnya dibaca *annahaa* yang maknanya sinonim dengan Lafal *la`alla*" (atas 109:17 *annahā*).
+
+Jawab dalam Bahasa Indonesia, klaim per klaim, dengan bukti singkat.

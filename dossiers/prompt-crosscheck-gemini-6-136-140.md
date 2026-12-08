@@ -1,0 +1,20 @@
+# Prompt Crosscheck Gemini — Dossier QS 6 Al-An'am 6:136–140
+
+Tolong verifikasi 10 klaim berikut terhadap sumber primer yang kamu miliki (Tanzil, QAC Leeds, Quran.com, Bimas, dan teks tafsir). **Ini crosscheck perbandingan saja, bukan validasi.** Untuk setiap klaim, jawab: BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI, beserta bukti singkat (kutipan atau angka). Jangan mengarang sumber; bila sumber tidak dapat diakses, katakan terus terang.
+
+**Konteks:** dossier QS 6:136–140 (5 ayat, Juz 8) dari lab korpus Al-Qur'an. Teks Arab HANYA dari Tanzil `quran-uthmani-txt2.txt` (SHA-256 `4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f`). Morfologi dari QAC Leeds `wordmorphology.jsp`. Terjemahan Saheeh via Quran.com API v4 (terjemahan 20). Hamka dan Mishbah TIDAK ADA untuk QS 6 di sumber lokal (`hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah AYAT 153 QS 4).
+
+## Klaim
+
+1. **NTOK dan karakter Arab (Tanzil):** 6:136 = 31 token / 277 karakter; 6:137 = 20 / 206; 6:138 = 26 / 247; 6:139 = 22 / 206; 6:140 = 20 / 176. Total 119 token / 1.112 karakter. NTOK tidak menghitung tanda waqf (hitungan spasi mentah 34/22/27/25/21 dikurangi waqf 3/2/1/3/1). SHA-256 per ayat: 6:136 `2ee26d1cbd2faa64b870fac60a1b1395f230d75af33b9f9aef3eda9b7913d059`; 6:137 `ea3bb0c94c5f5fd9762120e9c8705939aa1e969bffa717a26bf1fd289a0e4d58`; 6:138 `10d70739df9e37cfcde6d9fa3cd137364bc9ff52ee2702051ba515ab0d95a31a`; 6:139 `f768f7696e7a9647812ba93fc4794716550a9dc4e1399d9162cf07f877b37e1e`; 6:140 `19f6705124ec26d94d5e1f6e956b6233e844fb9c3de6d4a46e14c38cc3f5f4cb`.
+2. **Akar baru (1):** dh-r-ʾ (136:4 *dhara-a*, lema *dharaʾa*). Akar ini benar-benar baru di lab (0-hit pola eksak atas 1.035 berkas .md di hidden_files dan tidak muncul di `morph-table-*.json` rentang lain). Sebaliknya ḥ-r-th (136:6 *l-ḥarthi*, 138:4 *waḥarthun*, lema *ḥarth*) BUKAN baru — sudah ada di 2:71:12 (*l-ḥartha*).
+3. **Lokus DRAF (9):** 136:2 *lillahi*, 136:11 *lillahi*, 136:21 *l-lahi*, 136:24 *lillahi*, 137:15 *l-lahu*, 138:19 *l-lahi*, 140:12 *l-lahu*, 140:15 *l-lahi* (akar ʾ-l-h, lema *Allāh*, kelas PN) dan 138:18 *is'ma* (akar s-m-w, lema *ism*, kelas N) — kesembilannya status DRAF.
+4. **Saksi ẓarf baru: TIDAK ADA.** Tidak ada lokus LOC di rentang ini, sehingga tidak ada saksi baru; nomor saksi berikutnya dalam blok (252) tidak terpakai.
+5. **Waqf rentang ini = 10:** 136: ۖ ×2, ۗ ×1; 137: ۖ ×2; 138: ۚ ×1; 139: ۖ ×1, ۚ ×2; 140: ۚ ×1. Total ۖ ×5, ۗ ×1, ۚ ×4.
+6. **Batas mushaf:** halaman 145 (6:136–137) dan 146 (6:138–140); rukuk 117; hizb 15; rubʿ 58; juz 8 (QC + AQC sepakat 5/5).
+7. **Qurano TERUKUR:** Qurano (slug `6-al-an-am`) mengembalikan HTTP 200 untuk kelima ayat, dan ringkas Kemenag-nya sama dengan Wajiz dengan rasio difflib kata 0,9304 / 0,9250 / 0,9270 / 0,9172 / 0,9508 — perbedaan hanya tanda baca/spasi (tanda kutip lurus vs kurva; spasi sebelum koma/titik di Qurano).
+8. **Paralel kuat 6:137 ↔ 6:112 dan 6:140 ↔ 6:31/10:45:** lima kata berurutan *mā faʿalūhu fadharhum wamā yaftarūna* (6:137:16–20) sama dengan QS 6:112; dan tiga kata *qad khasira alladhīna* (6:140:1–3) muncul di QS 6:31, 6:140, dan 10:45. Selain itu *is'ma l-lahi* (6:138:18–19) muncul di 9 ayat: 5:4, 6:118, 6:119, 6:121, 6:138, 22:28, 22:34, 22:36, 22:40.
+9. **Rujukan Tahlili BENAR (terverifikasi vs Tanzil):** Tahlili 6:137 mengutip 6:151 (parsial), 17:31 (penuh), dan 16:58–59 (penuh); Tahlili 6:138 mengutip 5:103 (penuh) dan Yūnus 10:59 (penuh) — semuanya dalam ejaan imla'i dan isinya cocok dengan Tanzil.
+10. **Qiraat (Jalalayn, 4 catatan):** (a) 6:136 — "dengan dibaca fatah dan damah huruf zai-nya" untuk *bizaʿmihim* (136:12); (b) 6:137 — *zayyana* "dibaca rafa' sebagai fa'il" vs "menurut suatu qiraat dengan dibaca bina maf'ul serta Lafal *qatla* dibaca rafa', dan dibaca nashab Lafal *al-awlaad*"; (c) 6:139 — *maytatan* "dengan dibaca rafa` dan nashab serta fi`il dita`nitskan atau ditadzkirkan"; (d) 6:140 — *qatalū* "dengan dibaca takhfif dan tasydid".
+
+Jawab dalam Bahasa Indonesia, klaim per klaim, dengan bukti singkat.
