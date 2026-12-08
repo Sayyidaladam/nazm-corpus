@@ -396,6 +396,8 @@ Rentang 7:136–140 SELESAI (dossier + morph-table + prompt crosscheck). **D-147
 
 **Catatan koreksi 2026-12-08 (R-QS7-01, DIPUTUSKAN pengguna 2026-12-08):** Basis total akar lab 774 → 775 (765 T, 10 D) — k-sh-f (6:17:6 *kāshifa*) akar baru lab. Semua angka total akar di dossier ini digeser +1 (total sesudah QS 7: 837 (827 T, 10 D)); angka awal 774 tetap tercatat di atas sebagai riwayat tugas.
 
+**Catatan 2026-12-08 (glos istaḍʿafa 7:137:5, DIPUTUSKAN pengguna 2026-12-08):** Dossier ini TIDAK memuat glos Indonesia eksplisit untuk 7:137:5 *yus'taḍʿafūna* (lema *istaḍʿafa*) — tabel kata §3/§4 hanya memuat kata | lema | kelas | status, tanpa kolom glos (pencarian "lemah" di dossier ini = 0 hit) — sehingga tidak ada glos dossier yang diubah dan tidak ada glos yang dikarang di sini. Putusan glos yang disetujui pengguna 2026-12-08 dicatat untuk penerapan di data JSON (urusan agen induk): 7:137:5 "ditindas/dizalimi"; 7:75 dan 7:150 tetap "dianggap lemah" (tidak diubah). Cek baca-saja: `al-araf-data.json` sudah memuat "mereka ditindas/dizalimi — V X pasif + PRON" untuk 7:137:5.
+
 Tidak ada koreksi atas dossier rentang lalu yang ditemukan dari rentang ini. **Koreksi atas skrip rentang ini (bukan dossier lalu):** pola `'( 1)'` di `analisis-tafsir-7-136-140.py` TIDAK cocok dengan penanda "( 1 )" surahquran (lihat T11) — hitungan D-1472 skrip `d1472-ulang-7-136-140.py` yang berlaku; judul docstring `paralel-7-136-140.py` sudah diperbaiki dari "QS 6:161-165" ke "QS 7:136-140".
 
 ### §9.5 Berkas kerja
