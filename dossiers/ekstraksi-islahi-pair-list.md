@@ -10,11 +10,11 @@
 
 Seluruh 114 surah sudah dibaca blok pembukanya dari terjemahan Inggris *Tadabbur-i Qur'an* (9 volume, lihat §2). Hasil utama:
 
-- **41 pasangan eksplisit** — dinyatakan dengan kata "pair", "counterpart", atau "forms a pair" di blok pembuka salah satu surah (biasanya surah kedua). Daftar lengkap + kutipan + halaman pada §5.
+- **42 pasangan eksplisit** — dinyatakan dengan kata "pair", "counterpart", atau "forms a pair" di blok pembuka salah satu surah (biasanya surah kedua), kecuali pasangan 55–56 yang bersaksi dari badan tafsir (§9A 233 — lihat §3.2 dan §3.3 butir 3–4). Daftar lengkap + kutipan + halaman pada §5.
 - **7 relasi suplemen eksplisit** — dinyatakan dengan kata "supplement", "addendum", atau "appendix": QS 4→3, 24→23, 33→Kelompok IV, 49→48, 63→62, 65+66→64 (bersama), 83→82. Lihat §6.
 - **QS 1 (al-Fatihah) pengecualian** — bukan pasangan; mukadimah seluruh Qur'an, dengan relasi eksplisit ke QS 2 (dan QS 3).
 - **Perbandingan dengan daftar sekunder Mir** (tokoh-farahi-islahi.md §B4, dari Mir 1983/1986 Bab V): 40 dari 41 pasangan eksplisit Mir terkonfirmasi; **1 tidak terkonfirmasi sebagai pasangan eksplisit: 109–110** (kedua sisi hanya LINK). Dari 12 surah yang "tak terjelaskan" menurut Mir, semuanya punya relasi primer — termasuk **koreksi terbesar: 56–57 adalah pasangan eksplisit** ("counterpart of Sūrah al-Wāqi'ah", Vol. 8, hlm. 167) dan **63 adalah suplemen QS 62**, **83 adalah suplemen QS 82**. Dari 8 pasangan "tersirat" Mir: **4–5 DITOLAK sebagai pasangan** (QS 4 adalah suplemen QS 3; QS 5 tanpa relasi), **65–66 DIREKLASIFIKASI** (suplemen bersama QS 64, bukan pasangan satu sama lain), 6 sisanya terkonfirmasi sebagai LINK (bukan pasangan eksplisit). Lihat §7.
-- **Penilaian (§8): bukti primer CUKUP untuk menaikkan 41 pasangan eksplisit + 7 suplemen dari DRAF ke TERVALIDASI — sebagai atribusi edisi Inggris** (bukan kebenaran skema), dengan dua catatan: (a) kata "pair"/"counterpart" adalah pilihan kata penerjemah atas istilah Urdu Islahi — korespondensi Urdu tetap DRAF; (b) pasangan 29–30 hanya bersaksi satu sisi (QS 29 absen dari set ini, §2.4).
+- **Penilaian (§8): bukti primer CUKUP untuk menaikkan 42 pasangan eksplisit + 7 suplemen dari DRAF ke TERVALIDASI — sebagai atribusi edisi Inggris** (bukan kebenaran skema), dengan tiga catatan: (a) kata "pair"/"counterpart" adalah pilihan kata penerjemah atas istilah Urdu Islahi — korespondensi Urdu tetap DRAF; (b) pasangan 29–30 hanya bersaksi satu sisi (QS 29 absen dari set ini, §2.4); (c) pasangan 55–56 hanya bersaksi dari badan tafsir (bukan blok pembuka) — perluasan metode §3.2, diputuskan §9A 233.
 
 ---
 
@@ -91,12 +91,14 @@ Untuk tiap surah (kecuali QS 29 yang absen), dibaca **blok pembuka** tafsirnya: 
 | **GROUP** | Hanya relasi tingkat kelompok | Pembuka/penutup kelompok, atau relasi ke gugus (mis. Ḥawāmīm) tanpa relasi ke surah sebelumnya secara spesifik |
 | **NONE** | Tanpa pernyataan relasi | Blok pembuka hanya tema/masa turun, tanpa kaitan ke surah sebelumnya |
 
+**Perluasan metode (§9A 233, Gelombang 11, 2026-12-08):** saksi **badan tafsir** dapat menciptakan pasangan bila memakai formula pair/counterpart + merujuk surah spesifik + menunjukkan pola singkat→rinci — sejauh ini hanya pasangan 55–56 (intro Section III QS 55, Vol. 8, hlm. 126). Sebelum perluasan ini, PAIR-EKSPLISIT mensyaratkan kata itu muncul di blok pembuka. QS 56 adalah surah pertama yang menjadi anggota dua pasangan (55–56 dan 56–57); kode Lampiran A QS 56 tetap G karena kode itu mengklasifikasi blok pembukanya, bukan seluruh relasinya.
+
 ### §3.3 Pola yang ditemukan (metodologis — penting untuk penilaian)
 
 1. **Pernyataan pasangan hampir selalu datang dari blok pembuka surah KEDUA** (surah yang lebih akhir menyatakan dirinya pasangan/counterpart surah sebelumnya). Pengecualian — pernyataan ke depan dari surah pertama: QS 61 (tentang QS 62), QS 73 (tentang QS 74), QS 93 (tentang QS 94), QS 105 (tentang QS 106, "dual counterpart"), QS 107 (menyatakan dua pasangan sekaligus: 105–106 dan 107–108).
 2. **Ketiadaan pernyataan di sisi surah pertama TIDAK melemahkan pasangan** bila sisi kedua menyatakannya. Contoh: QS 12 (LINK) + QS 13 (COUNTERPART) → pasangan 12–13 terkonfirmasi; QS 42 (NONE) + QS 43 (PAIR) → pasangan 42–43 terkonfirmasi.
-3. **Saksi badan tafsir.** Satu pasangan mendapat saksi kedua dari badan tafsir (di luar blok pembuka): dalam badan tafsir QS 16, Islahi menulis tentang QS 17: *"These details are provided in verses 22-39 of Sūrah Banī Isrā'īl, which forms a pair with the current sūrah"* (Vol. 4, badan tafsir QS 16, membahas QS 16:90). Ini menguatkan pasangan 16–17 dari sisi QS 16 juga.
-4. **Verifikasi silang kata kunci.** Pencarian `grep` atas frasa "forms a pair with the previous" di seluruh teks layout menemukan tepat: QS 11, 19, 21, 35, 37, 43, 68, 78, 80, 88, 90, 92, 102 (+ rujukan ke depan QS 93→94) — semuanya sudah tercakup dalam klasifikasi blok pembuka; tidak ada pasangan "forms a pair" lain yang terlewat. Frasa "Both form a pair" (QS 3) dan "together they form a pair" (QS 73) memakai rumusan berbeda dan tercakup dari pembacaan blok.
+3. **Saksi badan tafsir.** Saksi dari badan tafsir (di luar blok pembuka) kini berjumlah 14 (sapu 9 volume, Gelombang 11 Tim D — pola "forms a pair" + "counterpart of this sūrah" / "counterpart of Sūrah"): 13 menunjuk pasangan L1, 1 menciptakan pasangan baru. (a) **Penguat:** dalam badan tafsir QS 16, Islahi menulis tentang QS 17: *"These details are provided in verses 22-39 of Sūrah Banī Isrā'īl, which forms a pair with the current sūrah"* (Vol. 4, badan tafsir QS 16, membahas QS 16:90) — menguatkan pasangan 16–17 dari sisi QS 16 juga. Saksi penguat sejenis: QS 6→7 (×2), 26→27, 42→43, 50→51, 56→57 (Vol. 8, hlm. 139 — lihat (c)), 77→78 (×2), 81→82 (×2), 87→88, 93→94. (b) **Pencipta pasangan (baru, §9A 233):** intro Section III QS 55 (Vol. 8, hlm. 126): *"The details of the difference of status between both these groups is mentioned in the next sūrah: Sūrah al-Wāqi'ah which forms a pair with the current sūrah."* — satu-satunya saksi pasangan 55–56; formula identik kata demi kata dengan saksi QS 16. (c) **Sisi kedua 56–57 (temuan penguat, bukan putusan status):** badan QS 56 (Vol. 8, hlm. 139, penjelasan 56:7–10) menyebut QS 57 *"the counterpart of this sūrah"* — pasangan 56–57 kini dua-sisi (blok QS 57 hlm. 167 + badan QS 56 hlm. 139), persis pola QS 16–17.
+4. **Verifikasi silang kata kunci — DIKOREKSI (§9A 233).** Pencarian `grep` atas frasa "forms a pair with the previous" di seluruh teks layout menemukan tepat: QS 11, 19, 21, 35, 37, 43, 68, 78, 80, 88, 90, 92, 102 (+ rujukan ke depan QS 93→94) — semuanya sudah tercakup dalam klasifikasi blok pembuka. **Klaim asal butir ini ("tidak ada pasangan 'forms a pair' lain yang terlewat") DICABUT — terbukti salah (Gelombang 11 Tim D):** pola grep itu buta terhadap tiga rumusan — (i) "with the current sūrah" (badan: QS 16, QS 55), (ii) "along with … forms a pair" (blok QS 94), (iii) "which forms a pair with Sūrah Ḍuḥā" (badan QS 93). Hitungan "forms a pair" di seluruh korpus: **18×** — 14 blok pembuka (semua L1), 3 badan (16→17, 93→94, 55→56), 1 teologis (dunia–akhirat, dikeluarkan). Konsekuensi tingkat pasangan dari kekeliruan itu adalah **tepat satu: 55–56**. Frasa "Both form a pair" (QS 3) dan "together they form a pair" (QS 73) memakai rumusan berbeda dan tercakup dari pembacaan blok. **Batasan yang tersisa:** sapu pola non-formula ("its counterpart", "paired with", "pair of sūrahs" di badan) belum exhaustif — sapu lanjutan dijadwalkan (Gelombang 12), sehingga daftar 42 belum dapat disebut final terhadap segala pola bahasa.
 5. **Koreksi atas catatan kerja sebelumnya.** Catatan ringkas sebelumnya menulis "QS 42 menyatakan 'forms a pair with the previous one'" — **itu keliru atribusi**: kalimat itu ada di blok **QS 43** (Vol. 7, hlm. 169), sedangkan blok pembuka QS 42 ("Central Theme and Period of Revelation", Vol. 7, hlm. 113) **tidak memuat pernyataan relasi sama sekali**. Klasifikasi yang benar: QS 42 = NONE; pasangan 42–43 terkonfirmasi dari sisi QS 43.
 
 ### §3.4 Anomali tekstual kecil (dicatat, tidak memengaruhi klasifikasi)
@@ -137,7 +139,7 @@ Saleem menerjemahkan "kelompok" Islahi sebagai **"Chapter"** (mis. "Chapter 2" =
 
 ---
 
-## §5 Daftar 41 pasangan eksplisit (per kelompok)
+## §5 Daftar 42 pasangan eksplisit (per kelompok)
 
 Setiap pasangan di bawah ini dinyatakan dengan kata "pair" / "counterpart" / "forms a pair" dalam blok pembuka (kecuali dicatat lain). Sitasi = volume + halaman **cetak** edisi Inggris.
 
@@ -193,16 +195,17 @@ QS 25: GROUP OPENER (prakata Kel. IV). QS 27: LINK (lanjutan QS 26; sifat 'Azīz
 
 QS 34: GROUP OPENER (prakata Kel. V). QS 36: LINK (tidak ada perbedaan esensial dengan QS 34–35; dimulai dari topik penutup QS 35). QS 38: LINK (hanya tema kelompok tauhid). QS 40: GROUP (gugus Ḥawāmīm: *"The Qur'ānic name of this sūrah is Ḥā Mīm. The next six sūrahs also share this name. All these seven sūrahs are generally known as Ḥawā Mīm and like their names discuss similar topics."* — Vol. 7, hlm. 11). QS 41: LINK (subjek sama: tauhid). QS 44: LINK KUAT (nama + pembuka sama dengan QS 43; peringatan 43:89 *"substantiated and corroborated in this sūrah"*). QS 46: LINK (nama/pembuka sama dengan QS 45; surah Makki terakhir kelompok; pemenuhan pada tiga surah Madani berikutnya). QS 47: LINK (manifestasi praktis peringatan ayat terakhir QS 46; *"this and the next sūrah"* menunjuk ke QS 48). QS 48: LINK KUAT — pemenuhan janji QS 47:35 (lihat §6). QS 49: suplemen QS 48 (lihat §6).
 
-### Kelompok VI (50–66) — 4 pasangan + 2 suplemen
+### Kelompok VI (50–66) — 5 pasangan + 2 suplemen
 
 | Pasangan | Kata kunci | Vol. | Hlm. | Kutipan kunci (persis) |
 |---|---|---|---|---|
 | **50–51** | "counterpart" | 7 | 471 | *"This sūrah is the counterpart of Sūrah Qāf the previous sūrah."* (Konsisten dengan dossier islahi-qs51.md.) |
 | **52–53** | "counterpart" | 8 | 39 | *"This sūrah is the counterpart of Sūrah al-Ṭūr, the previous sūrah. The central theme of both sūrahs is the same: substantiation of reward and punishment. The only difference is that in the previous sūrah the aspect of torment is highlighted and in this one the concept of false intercession… is refuted."* + lancaran 52:49 → 53:1. |
-| **56–57** | "counterpart" | 8 | 167 | *"This sūrah is the counterpart of Sūrah al-Wāqi'ah, the previous sūrah. Though both sūrahs are separated by both the time and period of revelation since this sūrah is Madīnan and the previous one is Makkan, however, both are deeply related to one another as far as their meanings are concerned."* + lancaran 56:96 → 57:1. **Koreksi terhadap Mir** (lihat §7). |
+| **55–56** | "forms a pair" (badan-teks) | 8 | 126 | *"The details of the difference of status between both these groups is mentioned in the next sūrah: Sūrah al-Wāqi'ah which forms a pair with the current sūrah."* (Intro Section III QS 55 — **badan tafsir**, bukan blok pembuka; §9A 233.) Konteks: dua surga QS 55 (muqarrabīn 46–61, aṣḥāb al-yamīn 62–78) tanpa rincian perbedaan derajat; QS 56:7–10 membagi tiga golongan lalu memerinci masing-masing — pola singkat→rinci kanonik. Formula identik kata demi kata dengan saksi QS 16→17 (§3.3 butir 3). |
+| **56–57** | "counterpart" | 8 | 167 | *"This sūrah is the counterpart of Sūrah al-Wāqi'ah, the previous sūrah. Though both sūrahs are separated by both the time and period of revelation since this sūrah is Madīnan and the previous one is Makkan, however, both are deeply related to one another as far as their meanings are concerned."* + lancaran 56:96 → 57:1. **Koreksi terhadap Mir** (lihat §7). **Kini dua-sisi:** badan QS 56 (hlm. 139) menyebut QS 57 *"the counterpart of this sūrah"* (§9A 233, temuan penguat).|
 | **61–62** | "counterpart" (ke depan) | 8 | 293 | *"in this sūrah and in Sūrah al-Jumu'ah, which is the next sūrah and a counterpart of this sūrah, the ailment of love for life and wealth is pinpointed."* (Pernyataan dari sisi QS 61; sisi QS 62 hanya: *"There is no basic difference between the central themes of Sūrah al-Ṣaff and Sūrah al-Jumu'ah."* — Vol. 8, hlm. 313.) |
 
-QS 50: GROUP OPENER (prakata Kel. VI). QS 52: LINK (surah ketiga kelompok; aspek siksa ditonjolkan). QS 54: LINK KUAT (QS 53 berakhir 53:57 → QS 54 dibuka 54:1; singkat→elaborasi; bukti bintang → bulan). QS 55: LINK (paralel pengulangan ayat dengan QS 54; subjek dibahas *"in a new and unique way"*). QS 56: GROUP-SUMMARY (lihat §6). QS 58: LINK (propaganda munafik setelah QS 57 menjawab keberatan jihad). QS 59: LINK (ilustrasi klaim QS 58 lewat peristiwa). QS 60: LINK (tema musabbiḥāt; munafik → Muslim). QS 63: suplemen QS 62; QS 65+66: suplemen bersama QS 64 (lihat §6). QS 64: LINK (subjek sama dengan akhir QS 63: cinta harta/anak).
+QS 50: GROUP OPENER (prakata Kel. VI). QS 52: LINK (surah ketiga kelompok; aspek siksa ditonjolkan). QS 54: LINK KUAT (QS 53 berakhir 53:57 → QS 54 dibuka 54:1; singkat→elaborasi; bukti bintang → bulan). QS 55: P (pasangan 55–56 — saksi badan-teks Vol. 8 hlm. 126, lihat baris tabel; blok pembuka sendiri LINK: paralel pengulangan ayat dengan QS 54; subjek dibahas *"in a new and unique way"*). QS 56: GROUP-SUMMARY (lihat §6) — sekaligus anggota dua pasangan: 55–56 dan 56–57. QS 58: LINK (propaganda munafik setelah QS 57 menjawab keberatan jihad). QS 59: LINK (ilustrasi klaim QS 58 lewat peristiwa). QS 60: LINK (tema musabbiḥāt; munafik → Muslim). QS 63: suplemen QS 62; QS 65+66: suplemen bersama QS 64 (lihat §6). QS 64: LINK (subjek sama dengan akhir QS 63: cinta harta/anak).
 
 ### Kelompok VII (67–114) — 20 pasangan + 1 suplemen
 
@@ -251,7 +254,7 @@ QS 67: GROUP OPENER (prakata Kel. VII). QS 69: LINK (mirip QS 68 dan QS 56). QS 
 
 ### §6.2 Ringkasan bagian kelompok (bukan suplemen, bukan pasangan)
 
-- **QS 56** — ringkasan seksi Makki Kelompok VI (Vol. 8, hlm. 135): *"This is the seventh sūrah of this group and on it ends its Makkan sūrahs. It summarizes the entire discussion regarding reward and punishment mentioned from Sūrah Qāf till Sūrah al-Raḥmān."*
+- **QS 56** — ringkasan seksi Makki Kelompok VI (Vol. 8, hlm. 135): *"This is the seventh sūrah of this group and on it ends its Makkan sūrahs. It summarizes the entire discussion regarding reward and punishment mentioned from Sūrah Qāf till Sūrah al-Raḥmān."* **Sejak §9A 233, QS 56 sekaligus anggota dua pasangan:** 55–56 (saksi badan QS 55, hlm. 126) dan 56–57 — yang terakhir kini **dua-sisi**: badan QS 56 (Vol. 8, hlm. 139, penjelasan 56:7–10) menyebut QS 57 *"the counterpart of this sūrah"*, di samping blok pembuka QS 57 (hlm. 167). Kode Lampiran A QS 56 tetap G (kode itu mengklasifikasi blok pembukanya).
 - **QS 5** — penutup Kelompok I tanpa pernyataan relasi (Vol. 2, hlm. 1): *"last surah of the first chapter"*; komitmen syariah.
 - **QS 48 → QS 47** — LINK KUAT pemenuhan janji (Vol. 7, hlm. 355): *"This sūrah bears witness to the fulfilment of the promise made with the believers in verse 35 of the previous sūrah"* [47:35, dikutip lengkap dengan terjemahan].
 
@@ -304,16 +307,16 @@ Rujukan: tokoh-farahi-islahi.md §B4 (Mir 1983/1986 Bab V). "Cocok" = kata pair/
 | 47 | LINK (manifestasi peringatan QS 46; menunjuk ke QS 48) | 7 | 321 |
 | 48 | LINK KUAT (pemenuhan janji 47:35) | 7 | 355 |
 | 54 | LINK KUAT (53:57 → 54:1; singkat → elaborasi) | 8 | 77 |
-| 55 | LINK (paralel pengulangan ayat dengan QS 54) | 8 | 105 |
-| 56 | GROUP-SUMMARY seksi Makki Kel. VI | 8 | 135 |
-| 57 | **PAIR-EKSPLISIT dengan QS 56** ("counterpart") — koreksi terhadap Mir | 8 | 167 |
+| 55 | **PAIR-EKSPLISIT dengan QS 56** ("forms a pair", saksi badan-teks Vol. 8 hlm. 126 — §9A 233); blok pembuka sendiri LINK (paralel pengulangan ayat dengan QS 54) | 8 | 105/126 |
+| 56 | GROUP-SUMMARY seksi Makki Kel. VI **+ anggota dua pasangan** (55–56 dan 56–57); badan QS 56 (hlm. 139) menyebut QS 57 "the counterpart of this sūrah" | 8 | 135/139 |
+| 57 | **PAIR-EKSPLISIT dengan QS 56** ("counterpart") — koreksi terhadap Mir; kini **dua-sisi** (blok QS 57 hlm. 167 + badan QS 56 hlm. 139) | 8 | 167 |
 | 60 | LINK (tema musabbiḥāt) | 8 | 269 |
 | 63 | **SUPPLEMENT QS 62** — koreksi terhadap "tak terjelaskan" | 8 | 329 |
 | 64 | LINK (subjek sama dengan akhir QS 63) | 8 | 341 |
 | 83 | **SUPPLEMENT QS 82** — koreksi terhadap "tak terjelaskan" | 9 | 1 |
 | 84 | LINK (*"obvious meaningful relationship"* dengan QS 83) | 9 | 1 |
 
-**Neraca akhir vs Mir:** daftar eksplisit primer berjumlah **41 pasangan — sama banyaknya dengan Mir, tetapi berbeda satu anggota**: primer = Mir − {109–110} + {56–57}. Suplemen primer: 7 relasi (Mir mencatat 3 + 63; primer menambah 4→3, 65+66→64, 83→82).
+**Neraca akhir vs Mir:** daftar eksplisit primer berjumlah **42 pasangan — satu lebih banyak dari Mir**: primer = Mir − {109–110} + {56–57} + {55–56}. Suplemen primer: 7 relasi (Mir mencatat 3 + 63; primer menambah 4→3, 65+66→64, 83→82).
 
 ---
 
@@ -323,7 +326,7 @@ Ambang lab: "TERVALIDASI" untuk skema = **atribusi terverifikasi dari sumber pri
 
 | Kelompok klaim | Putusan | Alasan |
 |---|---|---|
-| **41 pasangan eksplisit (§5)** | **YA — cukup untuk TERVALIDASI (atribusi edisi Inggris)** | Masing-masing dinyatakan dengan kata "pair"/"counterpart"/"forms a pair" dalam blok pembuka yang dibaca langsung, dengan kutipan persis + volume + halaman cetak. Ini memenuhi ambang atribusi yang sama dengan yang dipakai untuk QS 101 (atribusi) dan QS 33 Skema 2. |
+| **42 pasangan eksplisit (§5)** | **YA — cukup untuk TERVALIDASI (atribusi edisi Inggris)** | 41 dinyatakan dengan kata "pair"/"counterpart"/"forms a pair" dalam blok pembuka yang dibaca langsung, dengan kutipan persis + volume + halaman cetak; 1 (55–56) dinyatakan dengan formula yang sama dalam badan tafsir (Vol. 8, hlm. 126) dan diputuskan pengguna §9A 233. Ini memenuhi ambang atribusi yang sama dengan yang dipakai untuk QS 101 (atribusi) dan QS 33 Skema 2. |
 | **7 relasi suplemen (§6.1)** | **YA — cukup untuk TERVALIDASI (atribusi edisi Inggris)** | Dinyatakan dengan kata "supplement"/"addendum"/"appendix" secara eksplisit, dengan kutipan + halaman. |
 | **8 pasangan tersirat Mir (§7.2)** | **TIDAK — tetap DRAF sebagai pasangan** | Dicatat sebagai LINK (kecuali 4–5 ditolak, 65–66 direklasifikasi). Menaikkan mereka menjadi pasangan akan menurunkan ambang — HARUS diajukan ke pengguna, dan dossier ini TIDAK mengusulkannya. |
 | **109–110** | **TIDAK — tetap DRAF sebagai pasangan; dicatat sebagai LINK** | Tidak ada kata pair di kedua sisi. |
@@ -333,7 +336,8 @@ Ambang lab: "TERVALIDASI" untuk skema = **atribusi terverifikasi dari sumber pri
 
 1. **Korespondensi Urdu tetap DRAF.** Kata "pair"/"counterpart"/"supplement" adalah pilihan kata penerjemah (Saleem; Kayani untuk Vol. 1) atas istilah Urdu Islahi. Atribusi yang naik ke TERVALIDASI adalah atribusi **edisi Inggris**; apakah istilah Urdu aslinya identik, baru TERVALIDASI bila naskah Urdu dibaca dan dibandingkan. Draf §9A (§9) merumuskan hal ini secara eksplisit.
 2. **Pasangan 29–30 bersaksi satu sisi.** QS 29 absen dari set ini (§2.4); pernyataan pasangan hanya dari sisi QS 30. Klaim "Islahi memasangkan 29–30" terverifikasi dari teks QS 30, tetapi konfirmasi dua sisi menunggu QS 29 (Urdu atau edisi Inggris lain). Draf §9A mencatatnya dengan catatan ini.
-3. **Pasangan 61–62: kata "counterpart" hanya dari sisi QS 61** (ke depan); sisi QS 62 hanya menyatakan *"no basic difference"*. Ini tetap memenuhi ambang atribusi (satu pernyataan eksplisit), tetapi dicatat apa adanya — berbeda dengan pasangan yang dikonfirmasi dua sisi (73–74, 93–94, 105–106).
+3. **Pasangan 61–62: kata "counterpart" hanya dari sisi QS 61** (ke depan); sisi QS 62 hanya menyatakan *"no basic difference"*. Ini tetap memenuhi ambang atribusi (satu pernyataan eksplisit), tetapi dicatat apa adanya — berbeda dengan pasangan yang dikonfirmasi dua sisi (56–57, 73–74, 93–94, 105–106).
+4. **Pasangan 55–56 bersaksi hanya dari badan-teks.** Ini pasangan pertama yang hanya bersaksi dari badan tafsir (bukan blok pembuka) — perluasan metode §3.2 yang diputuskan pengguna §9A 233. Korespondensi istilah Urdu tetap DRAF (catatan 1 di atas berlaku untuk semua pasangan, termasuk yang ini). Sapu pola non-formula belum exhaustif (§3.3 butir 4) — daftar 42 belum dapat disebut final terhadap segala pola bahasa.
 
 ---
 
@@ -347,7 +351,13 @@ Nomor butir diisi parent saat pencatatan (nomor terakhir yang tercatat dalam dos
 
 ### Draf butir §9A — [nomor menyusul]: Koreksi terhadap daftar pasangan Mir + status LINK yang tetap DRAF
 
-> **Keputusan (DRAF — menunggu persetujuan pengguna):** Terhadap daftar sekunder Mir (tokoh-farahi-islahi.md §B4) dicatat koreksi berikut dari sumber primer (dossier `hidden_files/ekstraksi-islahi-pair-list.md` §7): (1) **109–110 bukan pasangan eksplisit** — kedua sisi hanya LINK; pasangan ini tetap **DRAF**; (2) **4–5 DITOLAK sebagai pasangan** — QS 4 adalah suplemen QS 3, QS 5 tanpa relasi; (3) **65–66 DIREKLASIFIKASI** — bukan pasangan satu sama lain, melainkan suplemen bersama QS 64; (4) **56–57 adalah pasangan eksplisit** ("counterpart", Vol. 8, hlm. 167) — Mir menempatkan keduanya "tak terjelaskan"; (5) **QS 63 suplemen QS 62** dan **QS 83 suplemen QS 82** — keduanya eksplisit di primer; (6) delapan pasangan "tersirat" Mir yang tersisa dicatat sebagai **LINK, tetap DRAF sebagai pasangan**: 8–9 (LINK KUAT), 14–15, 40–41, 58–59, 99–100, 111–112 (lemah, lewat kutipan Farahi); (7) kedua belas surah "tak terjelaskan" Mir (46, 47, 48, 54, 55, 56, 57, 60, 63, 64, 83, 84) semuanya memiliki relasi primer — tidak ada yang kosong. Neraca: daftar eksplisit primer = daftar Mir − {109–110} + {56–57} (tetap 41 pasangan).
+> **Keputusan (DRAF — menunggu persetujuan pengguna):** Terhadap daftar sekunder Mir (tokoh-farahi-islahi.md §B4) dicatat koreksi berikut dari sumber primer (dossier `hidden_files/ekstraksi-islahi-pair-list.md` §7): (1) **109–110 bukan pasangan eksplisit** — kedua sisi hanya LINK; pasangan ini tetap **DRAF**; (2) **4–5 DITOLAK sebagai pasangan** — QS 4 adalah suplemen QS 3, QS 5 tanpa relasi; (3) **65–66 DIREKLASIFIKASI** — bukan pasangan satu sama lain, melainkan suplemen bersama QS 64; (4) **56–57 adalah pasangan eksplisit** ("counterpart", Vol. 8, hlm. 167) — Mir menempatkan keduanya "tak terjelaskan"; (5) **QS 63 suplemen QS 62** dan **QS 83 suplemen QS 82** — keduanya eksplisit di primer; (6) delapan pasangan "tersirat" Mir yang tersisa dicatat sebagai **LINK, tetap DRAF sebagai pasangan**: 8–9 (LINK KUAT), 14–15, 40–41, 58–59, 99–100, 111–112 (lemah, lewat kutipan Farahi); (7) kedua belas surah "tak terjelaskan" Mir (46, 47, 48, 54, 55, 56, 57, 60, 63, 64, 83, 84) semuanya memiliki relasi primer — tidak ada yang kosong. Neraca: daftar eksplisit primer = daftar Mir − {109–110} + {56–57} (tetap 41 pasangan — **sebelum amendemen Gelombang 11 di bawah**).
+
+### Amendemen Gelombang 11 — §9A 233: pasangan 55–56 (2026-12-08, DISETUJUI pengguna 12:55 PST)
+
+> **Keputusan:** Daftar pasangan surah menurut Islahi menjadi **42 pasangan eksplisit** (tambah 55–56 dari saksi badan-teks Vol. 8, hlm. 126 — §9A 233, standar-korpus.md butir 233). QS 55 LINK → **P** (dengan QS 56); QS 56 tetap G (ringkasan QS 50–55) **dan** menjadi anggota dua pasangan pertama (55–56 dan 56–57); QS 57 tetap P (dengan QS 56). Pasangan 56–57 kini **dua-sisi** (blok QS 57 hlm. 167 + badan QS 56 hlm. 139) — temuan penguat, bukan putusan status. **Perluasan metode:** saksi badan-teks dapat menciptakan pasangan bila memakai formula pair/counterpart + rujukan surah spesifik + pola singkat→rinci (§3.2). **Koreksi:** klaim §3.3 butir 4 ("tidak ada pasangan 'forms a pair' lain yang terlewat") dicabut — terbukti salah. **Caveat:** korespondensi istilah Urdu tetap DRAF; sapu pola non-formula belum exhaustif (sapu lanjutan Gelombang 12). **Penerapan:** prototipe (lapisan pasangan) diterapkan Gelombang 11; dossier ini diamendemen pada §1, §3.2, §3.3 butir 3–4, §5 Kel. VI, §6.2, §7.4, §8, Lampiran A.
+>
+> **Catatan status §9:** kedua draf butir di atas sudah tercatat di standar-korpus.md (§9A 34–35, Fase 3, 2026-12-01) — kepala "DRAF SAJA (belum dicatat ke mana pun)" di atas sudah tidak berlaku sejak itu.
 
 ---
 
@@ -437,9 +447,9 @@ Kode: **P** = PAIR-EKSPLISIT · **S** = SUPPLEMENT · **L** = LINK · **LK** = L
 | 52 | 8 | 9 | L | Surah ketiga kelompok; aspek siksa ditonjolkan |
 | 53 | 8 | 39 | P | "counterpart of Sūrah al-Ṭūr" (QS 52); 52:49 → 53:1 |
 | 54 | 8 | 77 | LK | 53:57 → 54:1; singkat → elaborasi; bintang → bulan |
-| 55 | 8 | 105 | L | Paralel pengulangan ayat dengan QS 54 |
-| 56 | 8 | 135 | G | Ringkasan seksi Makki Kel. VI (QS 50–55) |
-| 57 | 8 | 167 | P | "counterpart of Sūrah al-Wāqi'ah" (QS 56); 56:96 → 57:1 |
+| 55 | 8 | 105/126 | P | "forms a pair with the current sūrah" (QS 56) — saksi badan-teks, intro Section III (hlm. 126); blok pembuka sendiri LINK (paralel pengulangan ayat dengan QS 54) |
+| 56 | 8 | 135/139 | G | Ringkasan seksi Makki Kel. VI (QS 50–55); anggota dua pasangan (55–56 dan 56–57); badan QS 56 (hlm. 139) menyebut QS 57 "the counterpart of this sūrah" |
+| 57 | 8 | 167 | P | "counterpart of Sūrah al-Wāqi'ah" (QS 56); 56:96 → 57:1; kini dua-sisi (blok QS 57 + badan QS 56 hlm. 139) |
 | 58 | 8 | 209 | L | Propaganda munafik pasca QS 57 |
 | 59 | 8 | 237 | L | Ilustrasi klaim QS 58 lewat peristiwa |
 | 60 | 8 | 269 | L | Tema musabbiḥāt; munafik → Muslim |
@@ -498,7 +508,7 @@ Kode: **P** = PAIR-EKSPLISIT · **S** = SUPPLEMENT · **L** = LINK · **LK** = L
 | 113 | 9 | 1 | L | Mu'awwadhatayn sebagai "two sentinels" QS 112 |
 | 114 | 9 | 1 | P | "counterpart of Sūrah Falaq" (QS 113) |
 
-**Rekap hitungan:** P = 44 surah menyatakan pasangan (mencakup 41 pasangan; tiga pasangan dikonfirmasi dua sisi — 73–74, 93–94, 105–106 — dan QS 107 menyatakan dua pasangan sekaligus) · S = 8 surah suplemen (7 relasi: QS 4, 24, 33, 49, 63, 65, 66, 83 — QS 65+66 satu relasi bersama) · L/LK = 46 surah · G = 7 surah pembuka/ringkasan kelompok (QS 10, 25, 34, 40, 50, 56, 67) · N = 7 surah tanpa pernyataan (QS 5, 6, 42, 85, 99, 101, 112) · QS 1 pengecualian (G/L) · QS 29 absen. Total 44+8+46+7+7+1+1 = 114 (113 blok dibaca + 1 absen).
+**Rekap hitungan:** P = 45 surah menyatakan pasangan (mencakup 42 pasangan; QS 55 masuk sebagai penyata pasangan 55–56 dari badan-teks; empat pasangan dikonfirmasi dua sisi — 56–57, 73–74, 93–94, 105–106 — tetapi saksi kedua 56–57 berasal dari QS 56 yang berkode G, sehingga hitungan P hanya naik 1; QS 107 menyatakan dua pasangan sekaligus) · S = 8 surah suplemen (7 relasi: QS 4, 24, 33, 49, 63, 65, 66, 83 — QS 65+66 satu relasi bersama) · L/LK = 45 surah · G = 7 surah pembuka/ringkasan kelompok (QS 10, 25, 34, 40, 50, 56, 67) · N = 7 surah tanpa pernyataan (QS 5, 6, 42, 85, 99, 101, 112) · QS 1 pengecualian (G/L) · QS 29 absen. Total 45+8+45+7+7+1+1 = 114 (113 blok dibaca + 1 absen).
 
 ## Lampiran B — Berkas kerja & regenerasi
 
