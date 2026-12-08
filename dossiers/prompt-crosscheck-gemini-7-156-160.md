@@ -1,0 +1,18 @@
+# Prompt Crosscheck Gemini — QS 7 Al-A'raf 7:156–160
+
+Konteks: Saya sedang membangun korpus Al-Qur'an beranotasi (lab korpus, PTIQ Jakarta). Rentang ini: QS 7:156–160 (5 ayat, Juz 9). Tolong periksa 10 klaim berikut satu per satu. Untuk setiap klaim, jawab **COCOK / TIDAK COCOK / TIDAK DAPAT DIPERIKSA**, dengan bukti singkat (kutipan, angka, atau rujukan sumber). Klaim-klaim ini adalah bahan perbandingan (crosscheck), BUKAN validasi — keputusan akhir tetap di tangan manusia.
+
+## Klaim
+
+1. **NTOK + SHA.** Token (QAC, tanpa token waqf): 7:156 = 30, 7:157 = 43, 7:158 = 31, 7:159 = 8, 7:160 = 43 — total 155. SHA-256 teks Arab (Tanzil): 7:156 `e6adfc31987007d563476dfb3f5556b492c92e917f6f19d9c87f1cf4de6397bc`; 7:157 `d8920abd7fb50c41b033e6a9f960dcd781363ecf1f6997f840c6ae93f76b4434`; 7:158 `07d11c0180f07a955582b675f5f6e05c99786f51b68feececc8a7843ec948e86`; 7:159 `f0aa87609e8f4c1aef6976a8bcd35346806113719f21fd1d63d561829c0bf74a`; 7:160 `30175a4115fdb6f9adaa75c1817f6496e492b4d77133775d90418a33d9a0101a`.
+2. **Akar baru.** Hanya SATU akar baru di rentang ini: **b-j-s** (160:16 *fa-inbajasat*, lema *inbajasa*, bentuk VII). Lima kandidat lain BUKAN baru: gh-m-m (160:28, sudah di 2:57:3), s-q-y (160:10, sudah di 2:60:2), s-l-w (160:32, sudah di 2:57:7), ʾ-ṣ-r (157:26, sudah di 2:286:24), ʿ-ṣ-w (160:14, sudah di 2:60:7).
+3. **Lokus DRAF + saksi.** Lokus DRAF ada 6: 156:8 ʾ-kh-r (ākhirah), 158:3 n-w-s (nās), 158:6 ʾ-l-h (Allāh), 158:15 ʾ-l-h (ilāh), 158:21 ʾ-l-h (Allāh), 158:27 ʾ-l-h (Allāh). Saksi ẓarf baru ada 1: 157:9 *ʿindahum* (LOC, lema ʿinda, akar ʿ-n-d). *maʿahu* 157:40 dan *idhi* 160:9 BUKAN saksi karena tanpa akar QAC.
+4. **Waqf + U+06E0.** Waqf total 14: ۖ ×6, ۚ ×6, ۙ ×1, ۞ ×1. Per ayat: 156: ۞, ۚ, ۚ, ۖ (4); 157: ۚ, ۙ (2); 158: ۖ, ۖ (2); 159: tidak ada; 160: ۚ, ۖ, ۖ, ۚ, ۖ, ۚ (6). U+06E0 = 0 lokus di rentang ini.
+5. **Batas mushaf.** Halaman 170 (156–159) dan 171 (160); rukuk 140 (156–157) dan 141 (158–160); hizb 17; rubʿ 68; juz 9. QC v4 dan AQC sepakat 5/5.
+6. **Qurano.** Qurano (slug 7-al-a-raf) ringkas = Wajiz untuk kelima ayat: rasio difflib kata vs Wajiz 0.9038 / 0.9257 / 0.9441 / 0.9659 / 0.8914; perbedaan hanya tanda baca/spasi/gaya kutip, tidak ada perbedaan kata isi.
+7. **Paralel.** 7:160 mengulang QS 2 hampir kata-per-kata: 12 frasa 2–3 kata sama dengan 2:60 (dua belas mata air, mis. *iḍ'rib biʿaṣāka*, *ith'natā ʿashrata ʿaynan*) dan 10 frasa sama dengan 2:57 (mann, salwa, *wamā ẓalamūnā walākin*). 7:159 ↔ 7:181 (*ummatun yahdūna bil-ḥaqi wabihi yaʿdilūna*, dalam surah). 7:157 ↔ 7:158 (*l-nabiya l-umiya*, dalam surah).
+8. **Asbab + qiraat + E8.** Tidak ada asbab nuzul baru di rentang ini. Qiraat: satu catatan DRAF di Jalalayn 160 tentang mīm *mann* ("ditakhfifkan mimnya dan dibaca pendek"). E8 tetap TERBUKA: 'malaikat' dan 'Jibril' 0× di keempat kolom tafsir × 5 ayat.
+9. **D-1472.** Shihab/Muntakhab (surahquran) teks utuh = bagian terjemahan untuk kelima ayat ("( 1)" 0×, "( 2)" 0×); D-1472 rentang-lokal 5/5 strong. Rasio Shihab/R33-bersih 1.6027 / 1.3159 / 1.9235 / 2.0000 / 2.2772 — teks ini bernada tafsir/parafrasa, bukan terjemahan kata-per-kata.
+10. **QC/AQC + akar kuadriliteral.** QC v4: kata murni COCOK 5/5; strict 1/5 (hanya 159); 5/5 sesudah strip tatweel (tatweel QC 18 vs Tanzil 3; Tanzil sendiri bertatweel di 3 lokus: 156:8, 156:29, 158:20). AQC: strip U+06ED+U+06E2+tatweel 4/5 (hanya 156 gagal), normBOTH (strip + normalisasi per-lokus) 5/5. D-5839/D-6039 HIDUP di 3 lokus (156:19, 156:24, 157:33) — kedua sumber sepakat memakai U+0621. Tidak ada akar kuadriliteral di rentang ini (semua akar yang diklaim adalah triliteral; b-j-s adalah triliteral).
+
+Jawab dalam Bahasa Indonesia, klaim per klaim, dengan bukti singkat.

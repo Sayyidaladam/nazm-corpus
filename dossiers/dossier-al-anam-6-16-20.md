@@ -5,7 +5,7 @@
 
 ## §1 Pendahuluan
 
-Rentang ini melanjutkan Surah Al-An'am di Juz 7: ayat 16 (siapa yang dijauhkan dari azab pada hari itu sungguh telah dirahmati Allah — itulah kemenangan yang nyata), 17 (jika Allah menimpakan mudarat, tidak ada yang dapat menghilangkannya kecuali Dia; jika Dia mendatangkan kebaikan, Dia Mahakuasa atas segala sesuatu), 18 (Dialah Yang Mahakuasa atas hamba-hamba-Nya; Mahabijaksana, Maha Mengetahui), 19 (pertanyaan "siapakah yang paling besar kesaksiannya?" — Allah menjadi saksi antara Rasul dan kaumnya; Al-Qur'an diwahyukan untuk memberi peringatan; penolakan terhadap tuhan-tuhan lain; hanya Dia Tuhan Yang Maha Esa; berlepas diri dari syirik), 20 (Ahli Kitab mengenal Muhammad seperti mengenal anak-anak mereka sendiri; orang-orang yang merugikan diri sendiri tidak beriman). **Satu akar baru: q-h-r** (6:18:2 *l-qāhiru*, lema *qāhir*, N, TERVALIDASI) — kemunculan pertama di lab; 0-hit di dossier QS 2/3 dan `morph-table-4/5-*.json`; hanya ada di `morph-table-6-16-20.json` dan `morph-table-6-61-65.json` (6:61:2). k-sh-f (6:17:6 *kāshifa*) dicatat BUKAN akar baru mengikuti putusan R-02 (rekonsiliasi akhir QS 6) — lihat catatan koreksi §9.4. **Koreksi metode NTOK:** hitungan awal 10/18/8/43/14 = 93 keliru memasukkan token waqf-only; NTOK yang benar (kata murni) adalah **9/17/7/37/13 = 83** — QAC mengembalikan halaman default (1:1:1) untuk lokus di luar jumlah kata (16:10, 17:18, 18:8, 19:38–43, 20:14); berkas-berkas itu dihapus dan fetch diulang 83/83. **Qurano 404 site-wide saat penulisan** (uji ulang QS 5:1 juga 404, 548 byte) — §7 TIDAK DAPAT DIUKUR saat itu; **ukur ulang 2026-12-03 (rekonsiliasi akhir QS 6): Qurano hidup kembali, §7 kini TERUKUR** (lihat §7). **Hamka dan Mishbah TIDAK ADA untuk QS 6** di sumber lokal (lanjutan celah QS 5) — §5.1/§5.2 KOSONG, F-334 **tidak terukur, tetap 95**. **D-1472 5/5 strong di rentang ini** — Shihab/Muntakhab murni terjemahan ("( 1)" 0×), tidak ada sisipan tafsir sehingga tidak perlu pemotongan D-7540. **Tahlili 6:16 merujuk "surah ini (al-Mā'idah/5) ayat 12 dan 54" — diduga salah cetak** (isi cocok dengan al-An'am/6 ayat 12 dan 54, *kataba ʿalā nafsihi l-raḥmah*). Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh.
+Rentang ini melanjutkan Surah Al-An'am di Juz 7: ayat 16 (siapa yang dijauhkan dari azab pada hari itu sungguh telah dirahmati Allah — itulah kemenangan yang nyata), 17 (jika Allah menimpakan mudarat, tidak ada yang dapat menghilangkannya kecuali Dia; jika Dia mendatangkan kebaikan, Dia Mahakuasa atas segala sesuatu), 18 (Dialah Yang Mahakuasa atas hamba-hamba-Nya; Mahabijaksana, Maha Mengetahui), 19 (pertanyaan "siapakah yang paling besar kesaksiannya?" — Allah menjadi saksi antara Rasul dan kaumnya; Al-Qur'an diwahyukan untuk memberi peringatan; penolakan terhadap tuhan-tuhan lain; hanya Dia Tuhan Yang Maha Esa; berlepas diri dari syirik), 20 (Ahli Kitab mengenal Muhammad seperti mengenal anak-anak mereka sendiri; orang-orang yang merugikan diri sendiri tidak beriman). **Dua akar baru: q-h-r dan k-sh-f.** **q-h-r** (6:18:2 *l-qāhiru*, lema *qāhir*, N, TERVALIDASI) — kemunculan pertama di lab; 0-hit di dossier QS 2/3 dan `morph-table-4/5-*.json`; hanya ada di `morph-table-6-16-20.json` dan `morph-table-6-61-65.json` (6:61:2). **k-sh-f** (6:17:6 *kāshifa*, lema *kāshif*, N, TERVALIDASI) — kemunculan pertama di lab; klaim lama 'ada di JSON QS 4/5' terbukti SALAH (0-hit `morph-table-4/5-*.json`; Tanzil QS 1–5 tanpa كشف; hanya 6:17 dan 6:41 di QS 1–6) — DIPUTUSKAN pengguna 2026-12-08 (R-QS7-01); lihat catatan koreksi §9.4. **Koreksi metode NTOK:** hitungan awal 10/18/8/43/14 = 93 keliru memasukkan token waqf-only; NTOK yang benar (kata murni) adalah **9/17/7/37/13 = 83** — QAC mengembalikan halaman default (1:1:1) untuk lokus di luar jumlah kata (16:10, 17:18, 18:8, 19:38–43, 20:14); berkas-berkas itu dihapus dan fetch diulang 83/83. **Qurano 404 site-wide saat penulisan** (uji ulang QS 5:1 juga 404, 548 byte) — §7 TIDAK DAPAT DIUKUR saat itu; **ukur ulang 2026-12-03 (rekonsiliasi akhir QS 6): Qurano hidup kembali, §7 kini TERUKUR** (lihat §7). **Hamka dan Mishbah TIDAK ADA untuk QS 6** di sumber lokal (lanjutan celah QS 5) — §5.1/§5.2 KOSONG, F-334 **tidak terukur, tetap 95**. **D-1472 5/5 strong di rentang ini** — Shihab/Muntakhab murni terjemahan ("( 1)" 0×), tidak ada sisipan tafsir sehingga tidak perlu pemotongan D-7540. **Tahlili 6:16 merujuk "surah ini (al-Mā'idah/5) ayat 12 dan 54" — diduga salah cetak** (isi cocok dengan al-An'am/6 ayat 12 dan 54, *kataba ʿalā nafsihi l-raḥmah*). Tahlili + Wajiz + Jalalayn + Mokhtasar dikerjakan penuh.
 
 **Ringkasan angka rentang ini:**
 
@@ -14,7 +14,7 @@ Rentang ini melanjutkan Surah Al-An'am di Juz 7: ayat 16 (siapa yang dijauhkan d
 | Token (NTOK) | 9 / 17 / 7 / 37 / 13 = **83** |
 | Karakter Arab (Tanzil) | 81 / 128 / 66 / 320 / 141 = **736** |
 | Akar berbeda | 35 (39 lema; 3 akar berlema ganda) |
-| Akar BARU | **1** (q-h-r, 6:18:2 *l-qāhiru*) |
+| Akar BARU | **2** (q-h-r, 6:18:2 *l-qāhiru*; k-sh-f, 6:17:6 *kāshifa*) |
 | Total akar lab | **REKONSILIASI KOORDINATOR** |
 | Lokus DRAF | **6** (ʾ-l-h ×5, ʾ-kh-r ×1) |
 | Saksi ẓarf BARU | **3** (180, 181, 182); bebas berikutnya **183** |
@@ -186,9 +186,9 @@ Catatan: Saheeh memakai sisipan penjelas "[Allāh]", "[truly]", "[with you]", "[
 
 **Hitungan kelas:** berkonten N 20, V 18, ADJ 4, PN 4, LOC 3, PRP 1; fungsi P 7, CONJ 6, RSLT 4, ACC 2, INTG 2, LOC 1, NEG 2, PRON 2, REL 2, COND 1, DEM 1, EXP 1, REM 1, T 1. **35 akar berbeda; 39 lema; 3 akar berlema ganda** — b-y-n: bayn/mubīn; ʾ-l-h: Allāh/ilāh; sh-h-d: shahida/shahādah/shahīd. (D-8522, D-8529)
 
-### §4.1 Akar baru (1)
+### §4.1 Akar baru (2)
 
-**Satu akar baru: q-h-r.** Tiga puluh lima akar di rentang ini; satu di antaranya baru di lab: **q-h-r** (6:18:2 *l-qāhiru*, lema *qāhir*, N, TERVALIDASI) — 0-hit pola eksak `| akar |` atas berkas .md QS 2/3 dan 0-hit di `morph-table-4/5-*.json` maupun `standar-korpus.md`; satu-satunya JSON lain yang memuatnya adalah `morph-table-6-61-65.json` (6:61:2). **k-sh-f** (6:17:6 *kāshifa*) dicatat BUKAN akar baru mengikuti putusan R-02 — lihat catatan koreksi §9.4. Klaim lama bahwa q-h-r "sudah ADA di JSON morph-table" keliru (pelajaran P98: pola eksak buta terhadap berkas QS 2 dan penyebutan non-tabel). Total akar lab **REKONSILIASI KOORDINATOR** (1 akar baru dari rentang ini). (D-8523)
+**Dua akar baru: q-h-r dan k-sh-f.** Tiga puluh lima akar di rentang ini; dua di antaranya baru di lab: **q-h-r** (6:18:2 *l-qāhiru*, lema *qāhir*, N, TERVALIDASI) — 0-hit pola eksak `| akar |` atas berkas .md QS 2/3 dan 0-hit di `morph-table-4/5-*.json` maupun `standar-korpus.md`; satu-satunya JSON lain yang memuatnya adalah `morph-table-6-61-65.json` (6:61:2). **k-sh-f** (6:17:6 *kāshifa*, lema *kāshif*, N, TERVALIDASI) — kemunculan pertama di lab; 0-hit di `morph-table-4/5-*.json`, `morph-rows-3-*.json`, dossier QS 2/3 dan `standar-korpus.md` — DIPUTUSKAN pengguna 2026-12-08 (R-QS7-01); lihat catatan koreksi §9.4. Klaim lama bahwa q-h-r "sudah ADA di JSON morph-table" keliru (pelajaran P98: pola eksak buta terhadap berkas QS 2 dan penyebutan non-tabel). Total akar lab **REKONSILIASI KOORDINATOR** (2 akar baru dari rentang ini). (D-8523)
 
 ### §4.2 Bukan akar baru
 
@@ -336,7 +336,7 @@ Hit 'sebab'/'diturunkan' lain hanya kausal atau umum: Tahlili 6:16 'sebab' ×2 (
 
 **T1 — Koreksi NTOK 93 → 83 (token waqf-only).** Hitungan awal memasukkan token waqf-only (ۚ/ۖ/ۘ yang berdiri sendiri) sebagai kata; QAC mengembalikan halaman default (1:1:1) untuk lokus di luar jumlah kata — sinyal bahwa NTOK salah, bukan bahwa QAC gagal. Pelajaran metode: NTOK = kata murni (token split minus token waqf-only); lokus yang mengembalikan halaman default harus memicu hitung ulang NTOK, bukan diparse. (D-8505)
 
-**T2 — Satu akar baru: q-h-r (6:18:2 *l-qāhiru*).** q-h-r 0-hit pola eksak atas .md QS 2/3 dan 0-hit di `morph-table-4/5-*.json` — kemunculan pertama di lab adalah 6:18:2; klaim lama "ADA di JSON morph-table" keliru. k-sh-f (6:17:6 *kāshifa*) dicatat BUKAN akar baru mengikuti putusan R-02 — lihat catatan koreksi §9.4. Pelajaran P98 hidup lagi (pola eksak buta terhadap berkas QS 2 dan penyebutan non-tabel); cek tiga lapis wajib. (D-8523)
+**T2 — Dua akar baru: q-h-r (6:18:2 *l-qāhiru*) dan k-sh-f (6:17:6 *kāshifa*).** q-h-r 0-hit pola eksak atas .md QS 2/3 dan 0-hit di `morph-table-4/5-*.json` — kemunculan pertama di lab adalah 6:18:2; klaim lama "ADA di JSON morph-table" keliru. k-sh-f 0-hit di `morph-table-4/5-*.json` — kemunculan pertama di lab adalah 6:17:6 — DIPUTUSKAN pengguna 2026-12-08 (R-QS7-01); lihat catatan koreksi §9.4. Pelajaran P98 hidup lagi (pola eksak buta terhadap berkas QS 2 dan penyebutan non-tabel); cek tiga lapis wajib. (D-8523)
 
 **T3 — Tiga saksi ẓarf baru 180–182.** *fawqa* 18:3 (saksi 180), *baynī* 19:9 (saksi 181), *wabaynakum* 19:10 (saksi 182) — nomor baru per lokus (B2); bebas berikutnya 183. *maʿa* 19:22 LOC tanpa akar → fungsi, BUKAN saksi (preseden 5:81–85); *yawma-idhin* 16:4 T tanpa akar → fungsi, BUKAN saksi (preseden 3:167:20). (D-8525, D-8526)
 
@@ -413,7 +413,7 @@ Rentang 6:16–20 selesai: 5 ayat, 83 token, 35 akar berbeda, 0 akar baru, 3 sak
 | D-8520 | Batas mushaf: halaman 129 (16–18) / 130 (19–20); rukuk 103; hizb 13; rubʿ 52; juz 7 |
 | D-8521 | Morfologi 83/83 (50 berkonten: 44 T + 6 D; 33 fungsi; mismatch []) |
 | D-8522 | 35 akar; 39 lema; 3 akar berlema ganda |
-| D-8523 | Satu akar baru: q-h-r (6:18:2 *l-qāhiru*); k-sh-f BUKAN baru mengikuti putusan R-02 (lihat §9.4) |
+| D-8523 | Dua akar baru: q-h-r (6:18:2 *l-qāhiru*) dan k-sh-f (6:17:6 *kāshifa*) — DIPUTUSKAN 2026-12-08 (R-QS7-01; lihat §9.4) |
 | D-8524 | Lokus DRAF 6 (ʾ-l-h ×5, ʾ-kh-r ×1) |
 | D-8525 | Saksi ẓarf baru 180–182 (*fawqa* 18:3, *baynī* 19:9, *wabaynakum* 19:10); bebas berikutnya 183 |
 | D-8526 | Bukan saksi: *yawma-idhin* 16:4 (T fungsi); *maʿa* 19:22 (LOC fungsi) |
@@ -463,7 +463,7 @@ Rentang 6:16–20 selesai: 5 ayat, 83 token, 35 akar berbeda, 0 akar baru, 3 sak
 | Token Surah 6 s.d. 6:20 | **REKONSILIASI KOORDINATOR** (rentang 6:1–15 paralel) |
 | Juz 7 s.d. 6:20 | **REKONSILIASI KOORDINATOR** |
 | Total lab | **REKONSILIASI KOORDINATOR** |
-| Total akar lab | **REKONSILIASI KOORDINATOR** (1 akar baru di rentang ini: q-h-r) |
+| Total akar lab | **REKONSILIASI KOORDINATOR** (2 akar baru di rentang ini: q-h-r, k-sh-f) |
 | Saksi ẓarf bebas berikutnya | **183** (180–182 baru di rentang ini) |
 | D-1472 | **5/5 strong di rentang ini**; kumulatif REKONSILIASI KOORDINATOR |
 | F-334 | **95** (tidak terukur untuk 6:16–20 karena Mishbah TIDAK ADA) |
@@ -484,6 +484,8 @@ Tidak ada koreksi atas dossier 5:1–5. Nilai serah terima dari keadaan awal yan
 **Koreksi atas catatan kerja awal rentang ini:** NTOK awal 10/18/8/43/14 = 93 keliru memasukkan token waqf-only; NTOK yang benar 9/17/7/37/13 = 83 (lihat §1, D-8505). QAC mengembalikan halaman default (1:1:1) untuk lokus di luar jumlah kata — berkas-berkas itu dihapus sebelum parse, bukan diparse.
 
 **Catatan koreksi 2026-12-08 (R-02; rekonsiliasi akhir QS 6, disetujui pengguna 2026-12-08):** "Akar baru: NOL" → **1 (q-h-r, 6:18:2 *l-qāhiru*)** — q-h-r 0-hit di dossier QS 2/3 dan `morph-table-4/5-*.json`; kemunculan pertama di lab adalah 6:18:2 (TERVALIDASI). Diperbaiki di §1 (lede dan tabel ringkasan), §4.1 (D-8523), §6 T2, tabel §9.1 (D-8523), dan §9.3. k-sh-f (6:17:6 *kāshifa*) tetap dicatat BUKAN akar baru mengikuti putusan R-02. **Caveat verifikasi pekerja koreksi 2026-12-08:** cek independen menemukan k-sh-f 0-hit di `morph-table-4/5-*.json`, `morph-rows-3-*.json`, dossier QS 2/3, dan `standar-korpus.md`, serta tidak ada bentuk كشف/كاشف di Tanzil QS 1–5 — dasar "k-sh-f sudah ada di JSON QS 4/5" yang dikutip rekonsiliasi tidak terkonfirmasi; status k-sh-f sebagai bukan-baru mengikuti putusan R-02 dan menunggu konfirmasi koordinator. Total akar lab tetap **774 (764 T, 10 D)** — tidak diubah oleh koreksi ini.
+
+**Catatan koreksi 2026-12-08 (R-QS7-01; DIPUTUSKAN pengguna 2026-12-08 12:53 PST):** k-sh-f (6:17:6 *kāshifa*, lema *kāshif*, N, TERVALIDASI) adalah akar baru lab — klaim lama 'k-sh-f ada di JSON QS 4/5' terbukti SALAH (0-hit `morph-table-4/5-*.json`; Tanzil QS 1–5 tanpa كشف; hanya 6:17 dan 6:41 di QS 1–6; kemunculan pertama 6:17:6). Rentang ini kini memuat **2 akar baru** (q-h-r + k-sh-f); total akar lab **775 (765 T, 10 D)** (bukan 774). Kalimat terakhir catatan R-02 di atas ('Total akar lab tetap 774 — tidak diubah oleh koreksi ini') kini kedaluwarsa dan digantikan putusan ini. Diperbaiki di §1 (lede dan tabel ringkasan), §4.1, §6 T2, tabel §9.1 (D-8523), dan §9.3; ke-41 dossier QS 7, `rekonsiliasi-qs7.md`, `koordinator-qs7-ledger.md`, dan data prototipe QS 6 disesuaikan.
 
 ---
 
