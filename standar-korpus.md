@@ -844,6 +844,8 @@ saksi manusia; TafsirLab tidak dihitung) semuanya tetap berdiri.
 
 **Penyimpangan penerapan Gelombang 12:** tidak ada. — *diterapkan sesuai rencana; tidak ada penyimpangan dari sintesis yang disetujui.*
 
+**Pengisian terjemahan taubahIslahi + ankabutIslahi (2026-12-08):** terjemahan ID + EN kedua model Gelombang 11 diisi penuh — 34 segmen (26 QS 9 + 8 QS 29), 198 ayat — dari acuan Kemenag 2019 (`hidden_files/terjemahan-kemenag2019-per-ayat.txt`, SHA a580c35a…) dan Saheeh International / Tanzil `en.sahih` (`hidden_files/terjemahan-saheeh-per-ayat.txt`, SHA 84ba3ca6…); format mengikuti Gelombang 10 (ayat digabung satu spasi, “…” + sufiks rentang, AR tetap kosong karena teks Arab sudah ada di field `ar` segmen). Verifikasi metode: rekonstruksi 5 segmen live Gelombang 10 (maidahIslahi S1–S3, zukhrufIslahi S1, baqarahIslahi S1) cocok byte-exact; tiling QS 9 129/129 dan QS 29 69/69 tanpa celah/tumpang-tindih; tidak ada perubahan status/rentang/hero (tetap 204 model, hijau 139, DRAF 63, SEBAGIAN 2). Laporan: `hidden_files/pengisian-terjemahan-taubah-ankabut-2026-12-08.md`.
+
 **PERUBAHAN ATAS §9 LAMA (2026-11-30):** butir "Ma'idah: poros 47–50
 dipertahankan DRAF sebagai 'hipotesis lab, bukan atribusi Cuypers' (Opsi B)"
 **DICABUT dan diganti** butir 17 di atas (Opsi A). Butir-butir §9 lama lainnya
