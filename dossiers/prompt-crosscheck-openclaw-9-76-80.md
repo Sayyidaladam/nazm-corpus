@@ -1,0 +1,29 @@
+# Prompt Crosscheck OpenClaw — Dossier QS 9 At-Tawbah 9:76–80
+
+Tolong verifikasi 10 klaim berikut terhadap sumber primer yang kamu miliki (Tanzil, QAC Leeds, Quran.com, Bimas, dan teks tafsir). **Ini crosscheck perbandingan saja, bukan validasi.** Untuk setiap klaim, jawab: BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI, beserta bukti singkat (kutipan atau angka). Jangan mengarang sumber; bila sumber tidak dapat diakses, katakan terus terang.
+
+**Konteks:** dossier QS 9:76–80 (5 ayat, Juz 10, QS 9 TIDAK ADA basmalah di awal) dari lab korpus Al-Qur'an. Teks Arab HANYA dari Tanzil `quran-uthmani-txt2.txt` (SHA-256 `4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f`). Morfologi dari QAC Leeds `wordmorphology.jsp`. Terjemahan Saheeh via Quran.com API v4 (terjemahan 20). Hamka dan Mishbah TIDAK ADA untuk QS 9 di sumber lokal (`hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah AYAT 153 QS 4).
+
+## Klaim
+
+1. **Transliterasi SKB 1987 (mengikuti QAC):** 9:76 *falammā ātāhum min faḍlihi bakhilū bihi watawallaw wahum muʿ'riḍūna*; 9:77 *fa-aʿqabahum nifāqan fī qulūbihim ilā yawmi yalqawnahu bimā akhlafū l-laha mā waʿadūhu wabimā kānū yakdhibūna*; 9:78 *alam yaʿlamū anna l-laha yaʿlamu sirrahum wanajwāhum wa-anna l-laha ʿallāmu l-ghuyūbi*; 9:79 *alladhīna yalmizūna l-muṭawiʿīna mina l-mu'minīna fī l-ṣadaqāti wa-alladhīna lā yajidūna illā juh'dahum fayaskharūna min'hum sakhira l-lahu min'hum walahum ʿadhābun alīmun*; 9:80 *is'taghfir lahum aw lā tastaghfir lahum in tastaghfir lahum sabʿīna marratan falan yaghfira l-lahu lahum dhālika bi-annahum kafarū bil-lahi warasūlihi wal-lahu lā yahdī l-qawma l-fāsiqīna*. Total 80 token (9/15/11/20/25) dan 739 karakter Arab. 14 selisih skrip-vs-QAC (dipakai bentuk QAC).
+
+2. **Codepoint rentang ini:** syaddah 24, dagger-alif 7, waslah 16, maddah 3, sukun 50, U+06DF 6, fathatan 2, dammatan 2, U+06E5 1, U+06E6 3, U+0621 1; U+06E0 (dagger alif kecil) 0; codepoint baru vs Surah 2: tidak ada. Per ayat: 9:76 syaddah 5, dagger-alif 1, maddah 1, sukun 2, U+06DF 2, U+06E6 2, U+0621 1; 9:77 syaddah 1, dagger-alif 1, waslah 1, maddah 1, sukun 8, U+06DF 2, fathatan 1, U+06E5 1; 9:78 syaddah 6, dagger-alif 2, waslah 3, maddah 1, sukun 7, U+06DF 1; 9:79 syaddah 7, dagger-alif 1, waslah 6, sukun 12, dammatan 2; 9:80 syaddah 5, dagger-alif 2, waslah 6, sukun 21, U+06DF 1, fathatan 1, U+06E6 1. Tanzil bertatweel di 0 lokus (tidak ada).
+
+3. **Keputusan kelas dan lema:** 77:6 *yawmi* kelas N, lema *yawm* (N lema *yawm* — genitif sesudah *ilā*, BUKAN saksi (lihat Q388)); 78:10 *ʿallāmu* kelas ADJ, lema *ʿallām* (ADJ lema *ʿallām* (vs N 2× — lihat Q389)); 80:25 *l-fāsiqīna* kelas ADJ, lema *fāsiq* (ADJ lema *fāsiq* (per lokus — kontras N di 67:19, lihat Q390)). Lema benar-benar baru vs QS 3–8 ada 5: akhlafa, aʿqaba, lamaza, muṭawwiʿ, nifāq.
+
+4. **Terjemahan: Saheeh, R33, pra-2019.** Saheeh mentah 935 kar / bersih 935 kar (`<sup>` 0: tidak ada). R33 mentah 1.140 / bersih 1.140 kar (`<sup>` 0). Pra-2019 (id.indonesian AlQuranCloud): 1.234 kar. Rasio difflib R33-bersih vs pra-2019: 0,6341 / 0,7119 / 0,6857 / 0,7294 / 0,6602. Tanda akhir ayat: 9:76 sama; 9:77 sama; 9:78 berbeda; 9:79 sama; 9:80 sama.
+
+5. **Bimas gagal ke-204; Bayna.co mati.** Bimas web-api verses + quran mengembalikan 403, 34 byte, md5 `733f2b119fcb5a31e3b9656575ebee4a` (IDENTIK dengan rentang lalu); attempt/site 200, 4.999 byte, md5 `1caa43f0912bba57f94bc772dec7c13a` (IDENTIK). Bayna.co 404, 5.417 byte, md5 `c5d0d2f6315c9f67b4074ce9b7baea5d`. Lubang Bimas menjadi 1006 ayat (1001 + 5).
+
+6. **Panjang tafsir (karakter/kata):** Tahlili 6.282 / 888 (687 / 1505 / 574 / 2001 / 1515 kar; kar Arab 160); Wajiz 2.418 / 318; Jalalayn 4.173 / 628; Mokhtasar 1.664 / 226; Shihab 1.953 / 269 (251 / 199 / 354 / 449 / 700 kar); Muntakhab 1.958 / 269 (252 / 200 / 355 / 450 / 701 kar). Shihab tidak menutup kalimatnya sendiri di beberapa ayat (Muntakhab menutupnya dengan `.`).
+
+7. **Isi tafsir per ayat (ringkas):** 9:76 (687 kar): Dalam ayat ini Allah menerangkan bahwa kalau maksud mereka telah berhasil dan apa yang mereka minta sudah terkabul, mere; 9:77 (1.505 kar; Arab 160): Dalam ayat ini Allah menerangkan bahwa perbuatan orang-orang munafik seperti itu tidaklah akan menguntungkan, tetapi aka; 9:78 (574 kar): Dalam ayat ini Allah swt memperingatkan orang-orang munafik bahwa bagaimanapun pintarnya mereka menyimpan rahasia dalam ; 9:79 (2.001 kar): Dibuka "Sabab Nuzul": ada beberapa riwayat yang menerangkan sebab turunnya ayat ini, di antaranya seperti yang dinukilka; 9:80 (1.515 kar): Dibuka "Sabab Nuzul": dari 'Urwah r.a. bahwa 'Abdullāh bin Ubay berkata, "Jika kalian tidak memberi infak kepada Muhamma
+
+8. **Qurano selisih kecil vs Wajiz:** 9:76 qurano 309 kar / 41 kata vs Wajiz 308 kar; 9:77 qurano 510 kar / 65 kata vs Wajiz 508 kar; 9:78 qurano 246 kar / 33 kata vs Wajiz 246 kar; 9:79 qurano 666 kar / 87 kata vs Wajiz 665 kar; 9:80 qurano 694 kar / 99 kata vs Wajiz 691 kar. Rasio difflib kata: 0,9630 / 0,9531 / 1,0000 / 0,9827 / 0,9538.
+
+9. **Paralelisme (D-1503) dan frasa unik:** D-1503 tidak berubah — strip-rub 98 grup / 773 pasangan; keep-rub 97 / 772. Frasa unik 2-kata = 35 (5 + 9 + 2 + 11 + 8); 3-kata = 59 (7 + 13 + 6 + 16 + 17); total 94. Frasa unik maksimal 4+ kata = masing-masing ayat itu sendiri (9:76 = 9 kata; 9:77 = 15 kata; 9:78 = 11 kata; 9:79 = 20 kata; 9:80 = 25 kata).
+
+10. **Morfologi: 80/80, 36 akar, 48 berkonten TERVALIDASI 41 + DRAF 7.** Kelas berkonten: ADJ 3, N 16, PN 7, V 22. Kelas fungsi: ACC 1, CIRC 1, COND 1, CONJ 5, DEM 1, INTG 1, NEG 3, P 14, REL 2, REM 2, RES 1. Khusus: 0. Akar berlema ganda ada 2: gh-f-r (ghafara, istaghfara); ʿ-l-m (ʿalima, ʿallām). Akar baru 0; lokus DRAF 7; saksi ẓarf baru 0 (bebas berikutnya 484). QC v4: halaman 200, rukuk 165, hizb 20, rubʿ 80, juz 10.
+
+Jawab dalam Bahasa Indonesia, klaim per klaim, dengan bukti singkat.
