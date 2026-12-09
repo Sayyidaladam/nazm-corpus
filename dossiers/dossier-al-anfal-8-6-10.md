@@ -255,7 +255,9 @@ Ketiganya: 0-hit pola eksak atas 1.203 berkas .md di hidden_files; tidak ada di 
 - 8:6:4 *baʿdamā* — kelas T, tanpa akar → BUKAN saksi (R-QS7-10: T murni fungsi tanpa akar bukan saksi).
 - 8:7:1 *wa-idh* — kelas REM, tanpa akar → BUKAN saksi (garis yang sama). **Ketegangan:** saksi warisan QS 2 *wa-idh* 13/14 memakai garis QS 2 — lihat Q301.
 - 8:9:1 *idh* — kelas T, tanpa akar → BUKAN saksi (D-7525; preseden 7:5:4 *idh* T).
-- 8:10:13 *ʿindi* — kelas N, akar ʿ-n-d TERVALIDASI, **ẓarf makan** (bukan temporal) → BUKAN saksi (R-QS7-10/11: saksi ẓarf adalah lokus TEMPORAL; preseden 7:3:10 *dūnihi* N dan 4:35:4 *baynihimā* N bukan saksi) — lihat Q302.
+- 8:10:13 *ʿindi* — kelas N, akar ʿ-n-d TERVALIDASI, **ẓarf makan** (bukan temporal) → BUKAN saksi (R-QS7-10/11: saksi ẓarf adalah lokus TEMPORAL; preseden 7:3:10 *dūnihi* N dan 4:35:4 *baynihimā* N bukan saksi) — lihat Q302. **Dikoreksi 2026-12-09 (R-QS8-08): lokus ini DINOMORI saksi 515 (DIPUTUSKAN pengguna 2026-12-09).**
+
+**Saksi 515:** 10:13 *ʿindi* = N (lema *ʿinda*, akar ʿ-n-d TERVALIDASI) — ẓarf makan, DINOMORI saksi mengikuti putusan R-QS8-08 (DIPUTUSKAN pengguna 2026-12-09); klaim lama 'BUKAN saksi' (R-QS7-10/11) untuk lokus ini dicabut.
 
 **Lema tanpa preseden QS 3–4: 15 (D-12825)** — abṭala, alf, aḥaqqa, bushrā, dhū, dābir, istaghātha, istajāba, mujrim, mumidd, murdif, naṣr, qaṭaʿa, shawkah, sāqa. Sudah ada di QS 5: dhū, iṭmaʾanna, qaṭaʿa. QS 6 menambah: dābir, istajāba, mujrim, naṣr. QS 7 menambah: bushrā, sāqa. **Benar-benar baru vs QS 3–7: 7** — abṭala, alf, aḥaqqa, istaghātha, mumidd, murdif, shawkah.
 
@@ -272,7 +274,7 @@ Tag pertama QAC diikuti per lokus. Keputusan yang memerlukan preseden:
 - 8:3 *wayub'ṭila* CONJ TERVALIDASI — pola *wa-* + V yang sama.
 - 9:4 *fa-is'tajāba* CAUS TERVALIDASI — preseden 4:129:13, 4:47:16, 4:73:16, 4:84:1.
 - 10:6 *walitaṭma-inna* CONJ TERVALIDASI, lema *iṭmaʾanna* (ṭ-m-n, 2 lokus lama) — tag pertama QAC CONJ; lihat Q303 (kelas CONJ vs V).
-- 10:13 *ʿindi* N, lema *ʿinda* — 26 lokus lama semuanya berlema *ʿinda*.
+- 10:13 *ʿindi* N, lema *ʿinda* (SAKSI 515 — DIPUTUSKAN pengguna 2026-12-09, R-QS8-08) — 26 lokus lama semuanya berlema *ʿinda*.
 - *l-lahu/l-lahi/l-laha* PN, lema *Allāh*, DRAF — pola ʾ-l-h di seluruh lab.
 - Lema *ṭāifah* (mayoritas lab atas *ṭāʾifah*); lema *ʾiḥdā* (preseden 4:20:8); lema *malak* untuk *l-malāikati* (preseden 4:136:20); lema *iḥ'dā* ditulis dengan apostrof mengikuti bentuk QAC.
 
@@ -374,7 +376,7 @@ Metode: potong SEBELUM "( 1 )" pertama (D-7540, pengetatan R-QS7-04); normalizer
 - **T1 — NTOK QAC 70 vs split Tanzil 71.** QAC menggabung *baʿda mā* menjadi SATU token *baʿdamā* (8:6:4); QC `words=11` mengonfirmasi. Fetch awal (8:6:12) mengembalikan halaman 1:1 (di luar jangkauan QAC) — berkas bogus itu DIHAPUS, NTOK dikoreksi di `fetch-8-6-10-qac.py` dan `parse-qac-8-6-10.py` (D-12838). Log fetch lama masih mencatat "morphology 71/71" yang sudah basi; angka benar 70.
 - **T2 — Akar baru: 3.** gh-w-th (9:2), r-d-f (9:11), sh-w-k (7:12). ʾ-l-f BUKAN baru (13 hit .md, QS 2).
 - **T3 — Lokus DRAF: 5.** ʾ-l-h ×5 (7:3, 7:16, 10:3, 10:14, 10:16).
-- **T4 — Saksi ẓarf baru: 0.** *baʿdamā* T tanpa akar, *wa-idh* REM tanpa akar, *idh* T tanpa akar, *ʿindi* N bukan temporal. Blok 394–396 tidak terpakai.
+- **T4 — Saksi ẓarf baru: 0.** *baʿdamā* T tanpa akar, *wa-idh* REM tanpa akar, *idh* T tanpa akar, *ʿindi* N bukan temporal [per R-QS7-10/11] — DINOMORI saksi 515 per R-QS8-08 (DIPUTUSKAN pengguna 2026-12-09). Blok 394–396 tidak terpakai.
 - **T5 — AQC residu BARU: 8:6 gabung *baʿdamā*.** AQC 11 kata vs Tanzil 12; strip-06ED+06E2 4/5 (hanya 8:6 gagal). 8:9 U+06E2 ×1 sesudah *bi-alfin* (residu hilang sesudah strip). D-5839/D-6039 TIDAK hidup (U+0621 0 vs 0).
 - **T6 — QC v4 5/5 sesudah strip tatweel** (strict 1/5): tatweel QC 5 vs Tanzil 0.
 - **T7 — Rujukan BENAR (Tahlili 8:9 → 3:124–125).** Kutipan Arab + terjemahan terverifikasi huruf-per-huruf (tanpa tashkeel) terhadap Tanzil, dengan catatan rasm imla'i (hamza→alif pada *ʾālāf*; *balā* tertulis بلاي vs بلىٰ). Isi: 313+ Muslim vs 1.000 musyrik; bantuan 1.000 → 3.000 → 5.000 malaikat; perbedaan pendapat mufasir apakah 3:124–125 tentang Badar atau Uhud; janji bersyarat yang tidak terlaksana karena ketidakpatuhan.
@@ -433,7 +435,7 @@ Frasa umum (kata-murni / ayat): *inna l-laha* 257/243; *ʿindi l-lahi* 61/58; *i
 | D-12821 | Akar/lema/berlema ganda | TERVALIDASI |
 | D-12822 | Akar baru (3: gh-w-th, r-d-f, sh-w-k) | TERVALIDASI |
 | D-12823 | Lokus DRAF 5 | TERVALIDASI |
-| D-12824 | Saksi ẓarf 0 | TERVALIDASI |
+| D-12824 | Saksi ẓarf 0; +515 (*ʿindi* 10:13, R-QS8-08, 2026-12-09 — di luar hitungan QS 8) | TERVALIDASI |
 | D-12825 | Lema tanpa preseden QS 3–4 (15; 7 benar-benar baru) | TERVALIDASI |
 | D-12826 | Keputusan kelas | TERVALIDASI |
 | D-12827 | Hitungan kelas | TERVALIDASI |
@@ -463,7 +465,7 @@ Frasa umum (kata-murni / ayat): *inna l-laha* 257/243; *ʿindi l-lahi* 61/58; *i
 - **P845 — Wajiz 8:7 "(Suriah)" + Qurano "ayatayat-Nya".** Wajiz menulis "( Suriah )" untuk Syam; Qurano 8:7 kehilangan tanda hubung pada "ayat-ayat-Nya" (menjadi "ayatayat-Nya"). Cacat sumber atau cacat parsing Qurano — perlu dicek ulang bila Qurano dipakai sebagai sumber sekunder.
 - **P846 — E8: malaikat di 8:9/8:10 (bukan ujaran malaikat).** Semua sebutan malaikat tentang 1.000 malaikat sebagai bala bantuan di Badar; E8 tetap TERBUKA.
 - **Q301 — *wa-idh* 8:7:1 vs saksi warisan QS 2.** *wa-idh* 8:7:1 kelas REM tanpa akar → BUKAN saksi menurut R-QS7-10; tetapi saksi warisan QS 2 *wa-idh* 13/14 memakai garis QS 2 (REM sebagai saksi). Apakah garis QS 2 dicabut (saksi 13/14 ditinjau ulang) atau garis R-QS7-10 dikecualikan untuk *wa-idh*?
-- **Q302 — *ʿindi* 8:10:13 ẓarf makan vs garis temporal R-QS7-10/11.** *ʿindi* kelas N, akar ʿ-n-d TERVALIDASI, tetapi ẓarf makan (bukan temporal) → BUKAN saksi. Apakah ẓarf makan berakar perlu garis sendiri (mis. dicatat sebagai saksi-ẓarf-makan), atau tetap bukan saksi seperti preseden *dūnihi* (7:3:10) dan *baynihimā* (4:35:4)?
+- **Q302 — *ʿindi* 8:10:13 ẓarf makan vs garis temporal R-QS7-10/11.** *ʿindi* kelas N, akar ʿ-n-d TERVALIDASI, tetapi ẓarf makan (bukan temporal) → BUKAN saksi. Apakah ẓarf makan berakar perlu garis sendiri (mis. dicatat sebagai saksi-ẓarf-makan), atau tetap bukan saksi seperti preseden *dūnihi* (7:3:10) dan *baynihimā* (4:35:4)? **DIPUTUSKAN pengguna 2026-12-09 (R-QS8-08): DINOMORI saksi 515** — ẓarf makan berakar dicatat sebagai saksi mengikuti lema.
 - **Q303 — *walitaṭma-inna* 8:10:6 kelas CONJ vs V.** Tag pertama QAC CONJ (CONJ+PRP+V); kelas konten kata ini V. Apakah kata CONJ+PRP+V diseragamkan ke V (seperti Q175 yang belum diputuskan), atau tag pertama tetap dipakai?
 
 ### §9.3 Serah terima (D-12841)

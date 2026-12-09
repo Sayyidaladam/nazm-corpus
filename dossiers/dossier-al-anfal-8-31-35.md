@@ -204,13 +204,16 @@ Catatan: klaim "baru" bersifat sementara (preseden R-03): rentang paralel QS 8 (
 | Saksi | Lokus | Kata | Lema | Akar | Kelas | Status |
 |---|---|---|---|---|---|---|
 | **409** | 8:35:4 | *ʿinda* | *ʿinda* | ʿ-n-d | LOC | TERVALIDASI |
+| **516** | 8:32:10 | *ʿindika* | *ʿinda* | ʿ-n-d | N | TERVALIDASI |
 
 Saksi 409 adalah lanjutan saksi *ʿinda* 283/346/347 (preseden: LOC dengan akar TERVALIDASI → saksi). Kriteria R-QS7-10/11/12 diterapkan: lokus temporal dengan akar TERVALIDASI → saksi; T murni fungsi tanpa akar → BUKAN saksi.
+
+**Saksi 516:** 32:10 *ʿindika* = N (lema *ʿinda*, akar ʿ-n-d TERVALIDASI) — ẓarf makan, DINOMORI saksi mengikuti putusan R-QS8-08 (DIPUTUSKAN pengguna 2026-12-09); klaim lama 'bukan LOC (bukan ẓarf)' untuk lokus ini dicabut.
 
 **BUKAN saksi:**
 - 8:31:1 *wa-idhā* — kelas **T** (fungsi, tanpa akar; preseden 7:47:1) → Q316.
 - 8:32:1 *wa-idh* — kelas **T** (fungsi, tanpa akar; preseden 7:47:1) → Q316.
-- 8:32:10 *ʿindika* — kelas **N**, bukan LOC (bukan ẓarf).
+- 8:32:10 *ʿindika* — kelas **N**, bukan LOC (bukan ẓarf) [per R-QS8-06] — DINOMORI saksi 516 per R-QS8-08 (DIPUTUSKAN pengguna 2026-12-09).
 
 ### §4.5 Lema (D-13125)
 
@@ -330,7 +333,7 @@ Panjang Shihab 2.096 kar / 289 kata (417 / 239 / 321 / 833 / 286 kar per ayat); 
 - **T7 — D-1472 rentang-lokal 5/5 (D-13132):** "( 1 )" 0× di kelima ayat — teks utuh Shihab/Muntakhab sama dengan bagian terjemahan; tidak ada sisipan tafsir seperti di QS 5. Muntakhab hanya menambah titik penutup (+1 kar/ayat; +2 di 8:31/8:32).
 - **T8 — Shihab/Muntakhab bernada tafsir (P882):** rasio Shihab/R33 1,59 / 1,14 / 1,79 / 2,91 / 2,10 — terutama 8:34 (2,91×) karena Shihab menguraikan siapa yang berhak menguasai Masjidil Haram. Lanjutan P506.
 - **T9 — Lema baru 5 (D-13125):** *amṭara*, *mukāʾ*, *muʿadhdhib*, *taṣdiyah*, *ḥijārah* benar-benar baru vs QS 3–6; *awwal*, *masjid*, *muttaqī*, *ḥarām* sudah ada di QS 5; *awwal*, *usṭūrah* sudah ada di QS 6.
-- **T10 — Saksi 409 vs T-fungsi (D-13124, Q316):** 8:31:1 *wa-idhā* dan 8:32:1 *wa-idh* tetap T-fungsi tanpa akar (preseden 7:47:1) — bukan saksi; hanya *ʿinda* 35:4 yang menjadi saksi. Garis R-QS7-10/11/12 ditegakkan lagi.
+- **T10 — Saksi 409 vs T-fungsi (D-13124, Q316):** 8:31:1 *wa-idhā* dan 8:32:1 *wa-idh* tetap T-fungsi tanpa akar (preseden 7:47:1) — bukan saksi; hanya *ʿinda* 35:4 yang menjadi saksi [per R-QS7-10/11/12] — *ʿindika* 32:10 DINOMORI saksi 516 per R-QS8-08 (DIPUTUSKAN pengguna 2026-12-09). Garis R-QS7-10/11/12 ditegakkan lagi.
 - **T11 — Jebakan adaptasi skrip (D-13138):** adaptasi skrip QS 7 ke rentang ini dilakukan dengan transformasi Python eksplisit (bukan sed buta) + grep verifikasi `surahquran-7|qurano-7|7-1-5|range(1, 6)` = 0 sisa di semua skrip adaptasi (kecuali sebutan pola di docstring); loop tag Mishbah `('AYAT 1', ...)` diperbaiki ke `('AYAT 31', ...)` dst. dengan batas kata `(?!\d)`; label `D-1472` dipertahankan; `range(1,6)` → `range(31,36)`; NTOK `{31:17, 32:19, 33:12, 34:21, 35:13}` ditulis baru; skrip paralel: `WQ(v, ...)` tanpa potong basmalah (bukan pembuka surah); skrip analisis: label "7:" di dua print diperbaiki ke "8:" sesudah run pertama.
 - **T12 — Batas mushaf (D-13119):** halaman 180 (31–33) → 181 (34–35); rukuk 149; hizb 18; rubʿ 72; juz 9 (QC + AQC sepakat 5/5).
 
@@ -355,7 +358,7 @@ Paralel kuat (2 ayat): *mith'la hādhā* (5:31, 8:31); *kāna hādhā* (8:32, 10
 | morph-table | 82 baris = token rentang |
 | Akar baru | 2 (m-k-w, ṣ-d-y), terverifikasi 3 lapis |
 | Lokus DRAF | 7 |
-| Saksi ẓarf | 1 baru — saksi 409 (35:4 *ʿinda*) |
+| Saksi ẓarf | 1 baru — saksi 409 (35:4 *ʿinda*); +516 (*ʿindika* 32:10, R-QS8-08, 2026-12-09 — di luar hitungan QS 8) |
 | Waqf | 4 (dengan dan tanpa ۞ sama) |
 | D-1472 | 5/5 terjemahan-saja; 5/5 teks-utuh |
 | D-1503 | tidak berubah (98/773, 97/772) |
