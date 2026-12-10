@@ -556,7 +556,7 @@ sekunder QuranCodex, belum diverifikasi langsung). Status: DRAF (lapisan pasanga
   Hanya pembacaan linear bertahap. Posting Heavenly Order untuk keduanya ada tetapi
   belum diperiksa satu per satu.
 - **QS 106 Quraisy — terlalu lemah.** Satu-satunya jejak adalah kutipan sekunder
-  ("tiga cabang dengan asas bentuk cincin (Cuypers, 2018, hlm. 114)") tanpa rentang
+  ("tiga cabang dengan asas bentuk cincin (Cuypers, 2018, hlm. 258–261)") tanpa rentang
   segmen; surah hanya 4 ayat sehingga "cincin" hampir trivial.
 - **QS 46 Al-Ahqaf — tidak ada skema.** Hanya judul yang terverifikasi (Ditta Maya
   Yudantia, *AL QUDS* 8, no. 2 (2024)), tanpa abstrak/skema yang diperoleh.
