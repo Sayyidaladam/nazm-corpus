@@ -1,0 +1,16 @@
+# Prompt cross-check OpenClaw — Dossier QS 15 Al-Hijr 15:11–15
+
+**Status: DITULIS saja — JANGAN dikirim oleh pekerja dossier. Hanya koordinator yang memutuskan pengiriman.**
+
+Periksa 10 klaim berikut dari dossier `dossier-al-hijr-15-11-15.md` (rentang 15:11–15, 2026-12-10). Untuk tiap klaim: BENAR / SALAH / TIDAK DAPAT DIPERIKSA, beserta bukti (sumber primer yang kamu baca langsung — Tanzil, QAC Leeds, Quran.com, surahquran.com, qurano.com — bukan dari ingatan). Cross-check adalah perbandingan saja, BUKAN validasi.
+
+1. NTOK rentang 15:11–15 adalah 8/5/7/9/8 = 37 token; waqf berdiri sendiri 1 (15:13 ۖ ×1); batas mushaf halaman 262 semua, rukuk 218, hizb 27, rubʿ 105, Juz 14 (QC + AQC sepakat 5/5).
+2. SHA-256 per ayat (Tanzil): 15:11 `49bb296987ecaebfa84d9afcc8de7a7ed2be6ff06e3c3eca764a7b517be9386b`; 15:12 `2382469da2c0a8375811da8710caacae66013d5072ea6d7e8646c3a160353abd`; 15:13 `c2872f31f2b1de031cc9ec986abcfe388aefb75261925c9fa3da12e2d872cf1c`; 15:14 `66c7db8e2360f731cde9ac4626c8d494c3b0d0cfbb74b7bac2990d6d0a7aef6e`; 15:15 `0fc14ad712841f9ea34c8eecf1f7e0d9ebf5e723bf345d86cdc72e34cc55d9e2`.
+3. Tidak ada codepoint baru vs Surah 2 di rentang ini (`[]`); tidak ada tanda sajdah; tatweel Tanzil 0×; tatweel QC 1 (15:15 kata 4 *abṣārunā*); QC `text_uthmani` strict 4/5 dan 5/5 sesudah strip tatweel.
+4. Komposisi morfologi rentang: berkonten 21 (20 TERVALIDASI + 1 DRAF), fungsi 16, total 37; 1 lokus DRAF yaitu 13:7 *l-awalīna* (lema *awwal*, akar ʾ-w-l, mengikuti A5); akar berbeda 21, lema berbeda 21; akar berlema ganda 0; kelas berkonten V 11, N 10.
+5. Kelas-kelas yang terbelah: *l-muj'rimīna* 12:5 dicatat N (tag pertama QAC; preseden N 12× / ADJ 5×); *waqad* 13:4 dicatat CONJ (tag pertama QAC di sini CONJ; QS 14 12:7 dicatat CIRC karena QAC di sana memberi tag pertama CIRC); *laqālū* 15:1 dicatat V, lema *qāla* dan *faẓallū* 14:7 dicatat V, lema *ẓalla* (prefiks mengikuti kata konten; tanpa preseden kata persis).
+6. Bimas gagal (web-api 403, 34 byte, md5 `733f2b119fcb5a31e3b9656575ebee4a`) dan Bayna.co mati (404, 5.419 byte, md5 `d73d4b60edd949e3ff473b09b0898909`) untuk rentang ini; quran.kemenag.go.id 000.
+7. AQC vs Tanzil: 15:11, 15:12, 15:13 identik; 15:14 beda U+06ED ×1 (kata 4 *bāban*); 15:15 beda U+06ED ×1 (kata 7 *qawmun*); strip U+06ED saja 5/5, strip U+06ED+U+06E2 5/5, normBOTH 5/5; residu pasca-strip [] semua.
+8. Qurano "Tafsir Ringkas Kemenag" vs Wajiz surahquran: rasio difflib 0,9670 / 0,9767 / 0,9153 / 1,0000 / 0,8571 (15:14 same-norm True) — Qurano = Wajiz yang sama dengan perbedaan spasi/tanda baca; Qurano 15:15 diawali huruf kecil "mereka tentulah…" vs Wajiz "Mereka tentulah…".
+9. D-1503 tidak berubah: strip-rub 98 grup / 773 pasang; keep-rub 97 grup / 772 pasang (DIPUTUSKAN pengguna 2026-12-10, R-QS14-07; 99/774, 98/773 nilai pra-koreksi); kelima ayat utuh-unik (maximal 4+ = ayat penuh). Tautan terkuat: 15:11 ↔ 36:30 (*yatīhim min rasūlin*), 15:12 ↔ 26:200 (*qulūbi l-muj'rimīna*), 15:13 ↔ 26:201 (*lā yu'minūna bihi*) dan ↔ 18:55 (*sunnatu l-awalīna*), 15:14 ↔ 23:77 (*fataḥnā ʿalayhim bāban*).
+10. Hamka dan Mishbah TIDAK ADA untuk QS 15 di sumber lokal (`hamka02.txt` berakhir di penutup QS 4; `mishbah2.txt` berakhir di tengah ayat 153 QS 4) — sehingga F-334 tidak terukur dan tetap 95; 'Hijr'/'Al-Hijr' 0× sesudah akhir QS 4 di hamka02.txt.
