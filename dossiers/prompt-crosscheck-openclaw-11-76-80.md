@@ -1,0 +1,16 @@
+# Prompt Crosscheck — Dossier QS 11 Hud 11:76–80 (OpenClaw)
+
+Tugas: verifikasi 10 klaim di bawah ini terhadap sumber primer yang dapat diakses publik (Tanzil, Quran.com/QAC, Kemenag 2019, Saheeh International). Jawab per klaim: BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI, beserta bukti (kutipan atau angka yang dihitung ulang). Jangan menambah klaim baru. Ditulis saja — prompt ini TIDAK dikirim oleh pekerja dossier.
+
+## Klaim
+
+1. **SHA Arab:** SHA-256 teks Tanzil per ayat adalah: 11:76 `6b9792024c694aefc9baa3431fdab47d6cd581cb9f5f6b998c5f43d511e538ad`; 11:77 `6945b8a0e8f6e9519a49759fa460e569ff5070e6d80984dbef1cc490d4884c09`; 11:78 `79645fb0d1a58608d5ee314fed39790f15e5d47c01364e2ad6fac90ec87f9010`; 11:79 `52d936e6a5919cd33a4103306fb1e0fd726509aee1db9e9ea8e399c7c2803e0b`; 11:80 `c52d28e567025b67018cbf661baa298c2970e211983cbcd1c08ca85a255d46fa`. Periksa dengan menghitung SHA-256 atas teks ayat dari berkas Tanzil quran-uthmani-txt2.txt.
+2. **Akar baru h-r-ʿ dan ḍ-y-f:** akar `h-r-ʿ` (lema `haraʿa`, kata `yuh'raʿūna`, 11:78:3) dan akar `ḍ-y-f` (lema `ḍayf`, kata `ḍayfī`, 11:78:22) adalah akar baru di lab korpus — tidak muncul di QS 2–10. Periksa apakah kedua akar ini muncul di surah-surah sebelumnya dalam bentuk apa pun.
+3. **Akar baru ʿ-ṣ-b:** akar `ʿ-ṣ-b` (lema `ʿaṣīb`, kata `ʿaṣībun`, 11:77:13, ADJ) adalah akar baru di lab korpus. Periksa apakah akar ini muncul di QS 2–10, dan apakah kata `ʿaṣībun` di 11:77:13 memang kelas ADJ.
+4. **Bukan saksi — `yawmun`:** `yawmun` di 11:77:12 (N, akar y-w-m TERVALIDASI) BUKAN saksi ẓarf, mengikuti keputusan lab bahwa `yawm` sebagai kata benda bukan saksi. Periksa kelas kata dan akar `yawmun` di 11:77:12.
+5. **QC v4 vs Tanzil:** teks QC v4 cocok dengan Tanzil 2/5 secara strict (11:79, 11:80) dan 5/5 setelah strip tatweel; tatweel QC total 6 vs Tanzil 1 (11:76 kata 1 dan 4; 11:77 kata 11; 11:78 kata 9, 11, 12). Periksa posisi tatweel pada teks QC v4 tiap ayat.
+6. **AQC vs Tanzil:** teks AQC berbeda dari Tanzil di kelima ayat karena U+06ED (total 5: 11:77×3, 11:78×2) dan U+06E2 (total 4: 11:76×1, 11:79×1, 11:80×2); setelah strip kedua codepoint plus tatweel, AQC cocok 5/5 dengan residu TIDAK ADA. Periksa hitungan codepoint tersebut.
+7. **D-5839/D-6039:** kedua sumber (QC dan AQC) sepakat pada U+0621 di 7 lokus (indeks QAC): 76:7 `jāa`, 76:11 `ātīhim`, 77:2 `jāat`, 77:5 `sīa`, 78:1 `wajāahu`, 78:12 `hāulāi`, 80:8 `āwī` — total 7 kemunculan U+0621 di kedua sumber. Periksa ketujuh lokus pada teks Uthmani.
+8. **Saheeh bersih:** terjemahan Saheeh International (tr20) bersih dari `<sup>` berjumlah 167 / 146 / 258 / 153 / 89 = 813 karakter (mentah 900 karakter; `<sup>` 0 / 1 / 2 / 0 / 0). Periksa panjang teks Saheeh per ayat setelah menghapus catatan kaki.
+9. **Juz 12:** Juz 12 dimulai di 11:6, dan Juz 12 s.d. 11:80 berjumlah 1.226 token (Tanzil 11:6–80). Periksa dengan menghitung token Tanzil QS 11 ayat 6–80, dan konfirmasi bahwa 11:1–5 (75 token) masih Juz 11 (Juz 11 FINAL = 2.586 token).
+10. **Jalalayn 11:80 terpotong:** tafsir Jalalayn untuk 11:80 berakhir di tengah kalimat ("Maka tatkala para malaikat itu melihat hal tersebut, lalu mereka mengatakan:") dan kelanjutannya berada di ayat 81. Periksa akhir teks Jalalayn 11:80 dan awal teks Jalalayn 11:81.
