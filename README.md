@@ -32,6 +32,12 @@ Every word and claim is labelled **TERVALIDASI** (validated) or **DRAF** (draft)
 
 Summaries and short attributed quotations only. Hamka is protected until 2051; Al-Mishbah is protected; Kemenag texts need a copyright-page check; Saheeh International is non-commercial.
 
+## Catatan bacaan & riset UCR
+
+- [Catatan bacaan UCR — klaster Qur'an](dossiers/catatan-bacaan-ucr-quran.md) — Klar (ed.), El-Awa, Mir; relevansinya ke nazm-corpus dan geometryqu.
+- [Bibliografi UCR — klaster Qur'an](dossiers/bibliografi-ucr-quran.bib) — BibTeX 3 entri.
+- [Skema field 'amud (tema poros) per surah](dossiers/amud-tema-poros.md) — gelombang pertama 6 surah berstatus draf.
+
 ## License
 
 This repository is dual-licensed — see [LICENSE](LICENSE) for the full texts:
