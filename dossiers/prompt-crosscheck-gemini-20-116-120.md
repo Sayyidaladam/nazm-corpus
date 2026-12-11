@@ -1,0 +1,16 @@
+# Prompt Crosscheck Gemini — QS 20 Ṭāhā 20:116–120
+
+Konteks: Kamu memeriksa dossier korpus Al-Qur'an rentang QS 20 Ṭāhā ayat 116–120 (kisah Adam dan Iblis, Juz 16) yang disusun dari teks Arab Tanzil (quran-uthmani-txt2.txt, SHA-256 terverifikasi), QAC Leeds (corpus.quran.com), Quran.com API v4, AlQuranCloud, surahquran.com, dan qurano.com. Transliterasi memakai SKB 1987; terjemahan Kemenag 2019 + Saheeh International; Bimas TIDAK dapat dibaca pada rentang ini (gagal), sehingga terjemahan Kemenag diganti Quran.com resource 33 (R33, redaksi ketiga, DRAF). Periksa 10 klaim berikut satu per satu; untuk tiap klaim beri putusan BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI beserta bukti singkat (kutip angka atau ayat yang relevan). Jangan menambah klaim baru.
+
+## Klaim
+
+1. **NTOK dan karakter.** Token QAC per ayat 20:116–120 adalah 9 / 12 / 7 / 6 / 13 = 47; karakter Arab Tanzil 91 / 113 / 47 / 46 / 115 = 412. Baseline QS 20: mentah 1.395 kata − 4 basmalah − 56 waqf − 0 sajdah = 1.335 token harapan; ۜ/ۘ/۩ 0× di QS 20.
+2. **Akar baru: 1; lema baru: 5.** Akar baru ʿ-r-y (118:7 *taʿrā*) — 0-hit pola eksak atas .md dan tidak ada di JSON lain; d-l-l dan w-s-w-s 0-hit .md tetapi sudah ada di JSON, bukan akar baru. Lima lema baru vs QS 3–19 + QS 20 paralel: *dalla, jāʿa, ʿariya, ḍaḥiya, ẓamiʾa*.
+3. **Lokus DRAF: 1; saksi ẓarf baru: 0.** 22 TERVALIDASI + 1 DRAF (120:3 *l-shayṭānu* PN sh-ṭ-n) + 4 nama diri (Ādam ×3, Iblīs ×1) + 20 fungsi. Penolakan saksi 1: 116:1 *wa-idh* (segmen T fungsi tanpa akar); blok saksi 2660–2669 tidak terpakai.
+4. **Waqf: 0.** Tidak ada token waqf mandiri, ۞, atau sajdah di rentang ini. Waqf kumulatif token mandiri s.d. 19:98 = 2.720 (hitungan karakter 2.722).
+5. **Batas mushaf.** Kelima ayat: halaman 320, rukuk 276, hizb 32, rubʿ 128, Juz 16 (QC + AQC sepakat 5/5). Seluruh QS 20 di Juz 16, berakhir tepat 20:135.
+6. **QC v4 dan AQC.** QC kata murni cocok 5/5 (= NTOK); strict 2/5 (118, 119); 5/5 sesudah strip tatweel; tatweel QC 8 vs Tanzil 3. AQC: U+06ED 1 (117:5), U+06E2 1 (120:11), U+0621 1 vs 0, U+0654 2 vs 3; strip-06ED+06E2+tatweel 4/5; norm0621+strip 5/5; residu 1 lokus. D-5839/D-6039: DIVERGENSI 1 lokus (116:5 *liādama*); HIDUP 0.
+7. **Qurano.** Slug brief `20-taha` 404 pada percobaan pertama (548 byte, kelima ayat); slug benar `20-ta-ha` 200 untuk kelima ayat; rasio Qurano/Wajiz 1,0041 / 1,0096 / 1,0000 / 1,0000 / 1,0032; tidak ada BLEED; Arab Qurano imla'i, kesesuaian via judul+nomor+ringkas=Wajiz.
+8. **D-1503 tidak berubah.** Frasa unik 2-kata 27, 3-kata 30, total 57; 20:116 unik 0/0; kelima ayat grup 1. Paralel: 20:116 ↔ 2:34/7:11/17:61/18:50 (kisah sujud), 20:120 ↔ 7:20 (*fawaswasa*), 20:120 ↔ 2:33 (*qāla yāādamu*).
+9. **Rujukan Tahlili BENAR (3 kutipan) + duplikat parsed.** Tahlili 20:116 mengutip QS 38:73–76 utuh, 20:118 mengutip QS 41:31–32 utuh dan QS 43:71 paruh kedua — ketiganya terverifikasi terhadap Tanzil (metode skel). **Duplikat tafsir: 1 klaster — Wajiz 118 = Wajiz 119 byte-identik (520 kar / 83 kata)**; 29/30 sel unik; sel tidak dikosongkan.
+10. **D-1472, asbab, qiraat, E8.** D-1472 terjemahan-saja 5/5 strong; teks utuh 5/5; Muntakhab +1 kar di 116–118, +2 kar di 119–120. Asbab: 0 kandidat (hanya 'sebab' kausal ×6). Qiraat: 1 lokus (Jalalayn 119 *wa-annaka* Annaka/Innaka, DRAF). E8 TERBUKA ('malaikat' hanya di tafsir 116; 'Jibril' 0×).
