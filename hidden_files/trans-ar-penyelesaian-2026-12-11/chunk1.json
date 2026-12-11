@@ -1,0 +1,1182 @@
+[
+ {
+  "model": "ahzab1",
+  "idx": 0,
+  "ref": "33:1",
+  "lab": "N",
+  "theme_ar": "الآية 1: أمر التقوى والنهي عن طاعة الكافرين والمنافقين",
+  "note_ar": "طرف N — قرينته المرآوية N′ ‏(73) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Ayat pembuka surah: 'Wahai Nabi, bertakwalah kepada Allah dan janganlah menaati orang kafir dan orang munafik; sungguh Allah Maha Mengetahui lagi Mahabijaksana' (1).",
+  "trans_en": "The surah's opening verse: 'O Prophet, be conscious of Allah and do not obey the disbelievers and the hypocrites; indeed Allah is Knowing, Wise' (1)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 1,
+  "ref": "33:2–3",
+  "lab": "O",
+  "theme_ar": "اتباع الوحي والتوكل على الله",
+  "note_ar": "طرف O — قرينته المرآوية O′ ‏(72) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Ikutilah apa yang diwahyukan kepadamu dari Tuhanmu; sungguh Allah Maha Teliti atas apa yang kamu kerjakan' (2); 'dan bertawakallah kepada Allah; cukuplah Allah sebagai pelindung' (3).",
+  "trans_en": "'Follow what is revealed to you from your Lord; indeed Allah is Aware of what you do' (2); 'and trust in Allah; Allah suffices as a Guardian' (3)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 2,
+  "ref": "33:4–6",
+  "lab": "P",
+  "theme_ar": "القلبان والظهار والتبني وأولوية النبي بالمؤمنين",
+  "note_ar": "طرف P — قرينته المرآوية P′ ‏(70-71) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Bantahan dua hati, zhihar, dan anak angkat (4–5); Nabi lebih utama bagi orang beriman daripada diri mereka sendiri, istri-istrinya adalah ibu mereka, dan kerabat lebih berhak satu sama lain dalam Kitab Allah (6).",
+  "trans_en": "The rebuttal of two hearts, zihar, and adopted sonship (4–5); the Prophet is closer to the believers than their own selves, his wives are their mothers, and kin have prior claim on one another in Allah's Book (6)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 3,
+  "ref": "33:7–8",
+  "lab": "Q",
+  "theme_ar": "ميثاق النبيين وسؤال الصادقين",
+  "note_ar": "طرف Q — قرينته المرآوية Q′ ‏(69) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Perjanjian dengan para nabi — Nuh, Ibrahim, Musa, dan Isa — sebuah perjanjian yang teguh (7); maksudnya agar Allah menanyakan orang-orang yang benar tentang kebenaran mereka; dan bagi orang kafir disediakan azab yang pedih (8).",
+  "trans_en": "The covenant with the prophets — Nuh, Ibrahim, Musa, and Isa — a solemn covenant (7); its purpose: that He may question the truthful about their truthfulness; and for the disbelievers a painful punishment is prepared (8)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 4,
+  "ref": "33:9–27",
+  "lab": "R",
+  "theme_ar": "كتلة الأحزاب الكبرى: الحصار والابتلاء والنصر",
+  "note_ar": "طرف R — قرينته المرآوية R′ ‏(60-68) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu blok panjang perang gabungan (al-Ahzab/Khandaq): pengepungan dari atas dan bawah serta ujian iman (9–11), ucapan orang munafik dan lemah hati (12–20), teladan Rasulullah (21), keteguhan orang beriman (22–24), dan kemenangan — musuh dipukul mundur dan Ahli Kitab diturunkan dari bentengnya (25–27).",
+  "trans_en": "One long block of the confederate war (al-Ahzab/the Trench): the siege from above and below and the trial of faith (9–11), the words of the hypocrites and the faint-hearted (12–20), the Messenger as exemplar (21), the believers' steadfastness (22–24), and victory — the enemy repelled and the People of the Book brought down from their fortresses (25–27)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 5,
+  "ref": "33:28–35",
+  "lab": "S",
+  "theme_ar": "أزواج النبي حتى آية المسلمين والمسلمات",
+  "note_ar": "طرف S — قرينته المرآوية S′ ‏(53-59) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Pilihan bagi istri-istri Nabi, adab mereka, dan penyucian Ahlulbait (28–34), ditutup ayat 35: 'sungguh laki-laki dan perempuan muslim, mukmin, taat, benar, sabar, khusyuk, bersedekah, berpuasa, menjaga kehormatan, dan banyak mengingat Allah — Allah menyediakan bagi mereka ampunan dan pahala yang besar'.",
+  "trans_en": "The choice offered to the Prophet's wives, their conduct, and the Household's purification (28–34), closing at verse 35: 'indeed Muslim men and Muslim women, believing, obedient, truthful, patient, humble, charitable, fasting, chaste, and remembering Allah much — Allah has prepared for them forgiveness and a great reward'."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 6,
+  "ref": "33:36–37",
+  "lab": "T",
+  "theme_ar": "لا خيار خلاف القضاء وافتتاح قضية زيد",
+  "note_ar": "طرف T — قرينته المرآوية T′ ‏(49-52) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Larangan memilih melawan keputusan Allah dan Rasul-Nya (36); dan dibukanya kasus Zayd: 'dan (ingatlah) ketika engkau berkata kepada orang yang Allah telah memberi nikmat kepadanya dan engkau pun memberi nikmat…' (37).",
+  "trans_en": "The ban on choosing against the decision of Allah and His Messenger (36); and the opening of Zayd's case: 'and when you said to the one on whom Allah had bestowed favour and you had bestowed favour…' (37)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 7,
+  "ref": "33:38–40",
+  "lab": "U",
+  "theme_ar": "خاتمة قضية زيد ومحمد خاتم النبيين",
+  "note_ar": "طرف U — قرينته المرآوية U′ ‏(45-48) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Tidak ada keberatan bagi Nabi atas apa yang Allah tetapkan (38); para rasul adalah penyampai risalah Allah yang hanya takut kepada-Nya (39); dan 'Muhammad bukanlah ayah salah seorang laki-laki di antara kamu, tetapi Rasul Allah dan penutup para nabi; Allah Maha Mengetahui segala sesuatu' (40).",
+  "trans_en": "No blame attaches to the Prophet for what Allah has ordained for him (38); the messengers were deliverers of Allah's messages who feared Him alone (39); and 'Muhammad is not the father of any man among you, but the Messenger of Allah and the Seal of the Prophets; Allah knows all things' (40)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 8,
+  "ref": "33:41–44",
+  "lab": "V",
+  "theme_ar": "منطقة المركز 41–44: الذكر وصلاة الله على المؤمنين والسلام",
+  "note_ar": "مركز المخطط 1: V ‏41–44 — منطقة المركز نفسها في النموذج الرئيس المخطط 2 ‏(L ‏41–42 + M ‏43–44) وزوج مركز W–AK ‏(AK/AK′): الذكر المتبادل الله ↔ المؤمنون وتحية السلام. وموضوع المركز كما سجله مصدر المخطط 1 (سامين): دور المؤمن اليومي يدور على منطقة الآيات هذه.",
+  "trans_id": "Zikir yang banyak dan tasbih pagi-petang (41–42); Dialah yang bershalawat atas orang beriman — Dia dan para malaikat-Nya — untuk mengeluarkan mereka dari kegelapan kepada cahaya, dan Dia Maha Penyayang kepada orang beriman (43); salam penghormatan mereka pada hari mereka menemui-Nya adalah 'salām', dan Dia menyediakan pahala yang mulia bagi mereka (44).",
+  "trans_en": "Abundant remembrance and glorification morning and evening (41–42); it is He who blesses the believers — He and His angels — to bring them out of darkness into light, and He is Merciful to the believers (43); their greeting on the Day they meet Him is 'salām' (peace), and He has prepared for them a noble reward (44)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 9,
+  "ref": "33:45–48",
+  "lab": "U′",
+  "theme_ar": "النبي شاهدًا ومبشرًا وسراجًا والنهي عن طاعة الكافرين والمنافقين",
+  "note_ar": "طرف U′ — قرينته المرآوية U ‏(38-40) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Nabi diutus sebagai saksi, pembawa kabar gembira, pemberi peringatan, penyeru kepada Allah dengan izin-Nya, dan pelita yang menerangi (45–46); sampaikan kabar gembira kepada mukmin bahwa bagi mereka karunia yang besar dari Allah (47); dan janganlah menaati orang kafir dan munafik, jangan hiraukan gangguan mereka, dan bertawakallah kepada Allah (48).",
+  "trans_en": "The Prophet is sent as a witness, a bearer of glad tidings, a warner, a caller to Allah by His leave, and a shining lamp (45–46); give the believers glad tidings that they will have great bounty from Allah (47); and do not obey the disbelievers and hypocrites, disregard their harm, and trust in Allah (48)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 10,
+  "ref": "33:49–52",
+  "lab": "T′",
+  "theme_ar": "الطلاق قبل المسيس وأحكام زواج النبي",
+  "note_ar": "طرف T′ — قرينته المرآوية T ‏(36-37) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Hukum talak sebelum disentuh (49); ketentuan pernikahan Nabi: perempuan-perempuan yang dihalalkan baginya (50), kelonggaran mengatur giliran di antara istri-istrinya (51), dan penutup: 'tidak halal bagimu perempuan-perempuan sesudah itu dan tidak boleh engkau mengganti mereka dengan istri-istri lain' (52).",
+  "trans_en": "The ruling on divorce before consummation (49); the rules of the Prophet's marriages: the women made lawful for him (50), the latitude in arranging turns among his wives (51), and the close: 'women are not lawful for you beyond that, nor may you exchange them for other wives' (52)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 11,
+  "ref": "33:53–59",
+  "lab": "S′",
+  "theme_ar": "من آداب بيوت النبي إلى أمر الجلباب",
+  "note_ar": "طرف S′ — قرينته المرآوية S ‏(28-35) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Adab rumah Nabi dan hijab (53–56); larangan menyakiti Allah dan Rasul-Nya (57); larangan menyakiti mukmin laki-laki dan perempuan tanpa sebab (58); dan perintah: 'hendaklah mereka mengulurkan jilbabnya ke seluruh tubuh mereka' (59).",
+  "trans_en": "The Prophet's household etiquette and the screen (53–56); the ban on harming Allah and His Messenger (57); the ban on harming believing men and women without cause (58); and the command: 'let them draw their outer garments (jilbab) over themselves' (59)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 12,
+  "ref": "33:60–68",
+  "lab": "R′",
+  "theme_ar": "من وعيد المدينة إلى ندم الأتباع على سادتهم المضلين",
+  "note_ar": "طرف R′ — قرينته المرآوية R ‏(9-27) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Ancaman bagi munafik dan penyebar kabar bohong di Madinah (60–62); pertanyaan manusia tentang hari Kiamat (63); laknat dan azab kekal bagi orang kafir (64–65); dan penyesalan para pengikut pemimpin penyesat yang meminta azab berlipat bagi mereka (66–68).",
+  "trans_en": "The threat against the hypocrites and rumour-mongers of Medina (60–62); people's question about the Hour (63); the curse and eternal punishment of the disbelievers (64–65); and the regret of the followers of misguiding leaders, asking that they be given doubled punishment (66–68)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 13,
+  "ref": "33:69",
+  "lab": "Q′",
+  "theme_ar": "لا تكونوا كالذين آذوا موسى",
+  "note_ar": "طرف Q′ — قرينته المرآوية Q ‏(7-8) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (69): 'wahai orang-orang beriman, janganlah kamu menjadi seperti orang-orang yang menyakiti Musa; lalu Allah membersihkannya dari tuduhan yang mereka katakan; dan ia mempunyai kedudukan terhormat di sisi Allah'.",
+  "trans_en": "A single verse (69): 'O you who believe, do not be like those who harmed Musa; Allah cleared him of what they said, and he was honoured in Allah's sight'."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 14,
+  "ref": "33:70–71",
+  "lab": "P′",
+  "theme_ar": "التقوى والقول السديد: إصلاح الأعمال ومغفرة الذنوب",
+  "note_ar": "طرف P′ — قرينته المرآوية P ‏(4-6) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Wahai orang beriman, bertakwalah kepada Allah dan ucapkanlah perkataan yang benar (qaulan sadīdan); niscaya Allah akan memperbaiki amal-amalmu dan mengampuni dosa-dosamu; dan siapa menaati Allah dan Rasul-Nya, sungguh ia telah menang dengan kemenangan yang agung' (70–71).",
+  "trans_en": "'O you who believe, be conscious of Allah and speak right speech (qawlan sadidan); He will set right your deeds for you and forgive you your sins; and whoever obeys Allah and His Messenger has won a great triumph' (70–71)."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 15,
+  "ref": "33:72",
+  "lab": "O′",
+  "theme_ar": "عرض الأمانة على السماوات والأرض والجبال وحمل الإنسان لها",
+  "note_ar": "طرف O′ — قرينته المرآوية O ‏(2-3) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (72): 'sungguh Kami telah menawarkan amanah kepada langit, bumi, dan gunung-gunung, tetapi semuanya enggan memikulnya dan mereka khawatir akan mengkhianatinya; lalu dipikullah amanah itu oleh manusia — sungguh manusia itu sangat zalim dan sangat bodoh'.",
+  "trans_en": "A single verse (72): 'indeed We offered the Trust to the heavens, the earth, and the mountains, but they declined to bear it and feared it; man undertook it — indeed he is unjust and ignorant'."
+ },
+ {
+  "model": "ahzab1",
+  "idx": 16,
+  "ref": "33:73",
+  "lab": "N′",
+  "theme_ar": "المصير: عذاب المنافقين والمشركين وتوبة المؤمنين",
+  "note_ar": "طرف N′ — قرينته المرآوية N ‏(1) في المخطط 1 (صيغة مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Ayat penutup (73): 'agar Allah mengazab laki-laki dan perempuan munafik dan laki-laki dan perempuan musyrik, dan agar Allah menerima tobat laki-laki dan perempuan mukmin; dan Allah Maha Pengampun lagi Maha Penyayang'.",
+  "trans_en": "The closing verse (73): 'so that Allah may punish the hypocrite men and women and the polytheist men and women, and that Allah may turn in mercy to the believing men and women; and Allah is Forgiving, Merciful'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 0,
+  "ref": "33:1a",
+  "lab": "W",
+  "theme_ar": "الشطر 1a: أمر التقوى والنهي عن طاعة الكافرين والمنافقين",
+  "note_ar": "طرف W — قرينته المرآوية W′ ‏(73b) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Paruh pertama ayat 1: 'Wahai Nabi, bertakwalah kepada Allah dan janganlah menaati orang kafir dan orang munafik'. Belahan klausa ayat 1 hanya ada pada varian W–AK.",
+  "trans_en": "The first half of verse 1: 'O Prophet, be conscious of Allah and do not obey the disbelievers and the hypocrites'. The clause split of verse 1 exists only in the W–AK variant."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 1,
+  "ref": "33:1b",
+  "lab": "X",
+  "theme_ar": "الشطر 1b: إن الله كان عليمًا حكيمًا",
+  "note_ar": "طرف X — قرينته المرآوية X′ ‏(73a) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Paruh kedua ayat 1: 'sungguh Allah Maha Mengetahui lagi Mahabijaksana'. Belahan klausa ayat 1 hanya ada pada varian W–AK.",
+  "trans_en": "The second half of verse 1: 'indeed Allah is Knowing, Wise'. The clause split of verse 1 exists only in the W–AK variant."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 2,
+  "ref": "33:2–3",
+  "lab": "Y",
+  "theme_ar": "اتباع الوحي والتوكل على الله",
+  "note_ar": "طرف Y — قرينته المرآوية Y′ ‏(72) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Ikutilah apa yang diwahyukan kepadamu dari Tuhanmu; sungguh Allah Maha Teliti atas apa yang kamu kerjakan' (2); 'dan bertawakallah kepada Allah; cukuplah Allah sebagai pelindung' (3).",
+  "trans_en": "'Follow what is revealed to you from your Lord; indeed Allah is Aware of what you do' (2); 'and trust in Allah; Allah suffices as a Guardian' (3)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 3,
+  "ref": "33:4–6",
+  "lab": "Z",
+  "theme_ar": "القلبان والظهار والتبني وأولوية النبي بالمؤمنين",
+  "note_ar": "طرف Z — قرينته المرآوية Z′ ‏(70-71) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Bantahan dua hati, zhihar, dan anak angkat (4–5); Nabi lebih utama bagi orang beriman daripada diri mereka sendiri, istri-istrinya adalah ibu mereka, dan kerabat lebih berhak satu sama lain dalam Kitab Allah (6).",
+  "trans_en": "The rebuttal of two hearts, zihar, and adopted sonship (4–5); the Prophet is closer to the believers than their own selves, his wives are their mothers, and kin have prior claim on one another in Allah's Book (6)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 4,
+  "ref": "33:7–8",
+  "lab": "AA",
+  "theme_ar": "ميثاق النبيين وسؤال الصادقين",
+  "note_ar": "طرف AA — قرينته المرآوية AA′ ‏(69) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Perjanjian dengan para nabi — Nuh, Ibrahim, Musa, dan Isa — sebuah perjanjian yang teguh (7); maksudnya agar Allah menanyakan orang-orang yang benar tentang kebenaran mereka; dan bagi orang kafir disediakan azab yang pedih (8).",
+  "trans_en": "The covenant with the prophets — Nuh, Ibrahim, Musa, and Isa — a solemn covenant (7); its purpose: that He may question the truthful about their truthfulness; and for the disbelievers a painful punishment is prepared (8)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 5,
+  "ref": "33:9–11",
+  "lab": "AB",
+  "theme_ar": "الأحزاب: نعمة الله والريح والجنود الخفية",
+  "note_ar": "طرف AB — قرينته المرآوية AB′ ‏(63-68) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Wahai orang beriman, ingatlah nikmat Allah atasmu ketika datang kepadamu tentara (gabungan), lalu Kami kirimkan angin dan tentara yang tidak kamu lihat' (9); ketika mereka datang dari atas dan dari bawah, mata terbelalak dan hati sampai ke tenggorokan (10); 'di situlah orang beriman diuji dan diguncang dengan guncangan yang hebat' (11).",
+  "trans_en": "'O believers, remember Allah's favour upon you when armies came against you, and We sent against them a wind and soldiers you did not see' (9); when they came from above and below, eyes swerved and hearts reached the throats (10); 'there the believers were tried and shaken with a mighty shaking' (11)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 6,
+  "ref": "33:12–20",
+  "lab": "AC",
+  "theme_ar": "المنافقون ومرضى القلوب في الأحزاب: الشك والأعذار وإرادة الفرار",
+  "note_ar": "طرف AC — قرينته المرآوية AC′ ‏(60-62) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Orang munafik dan yang berpenyakit hati berkata: 'Allah dan Rasul-Nya tidak menjanjikan apa-apa selain tipuan' (12); sebagian meminta izin pulang dengan alasan rumah mereka terbuka (13); mereka kikir, diliputi ketakutan, dan andai tentara gabungan datang lagi mereka berharap berada di pedalaman bersama orang Arab dusun (14–20).",
+  "trans_en": "The hypocrites and those with diseased hearts said: 'Allah and His Messenger promised us only delusion' (12); some asked leave to go home, claiming their houses were exposed (13); they were stingy, gripped by fear, and had the confederates come again they would have wished to be out in the desert among the Bedouin (14–20)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 7,
+  "ref": "33:21",
+  "lab": "AD",
+  "theme_ar": "الأسوة الحسنة في رسول الله",
+  "note_ar": "طرف AD — قرينته المرآوية AD′ ‏(59) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Sungguh pada Rasulullah ada teladan yang baik bagimu — bagi orang yang mengharap (rahmat) Allah dan (kedatangan) hari akhir dan yang banyak mengingat Allah' (21).",
+  "trans_en": "'Indeed in the Messenger of Allah you have an excellent exemplar — for whoever hopes in Allah and the Last Day and remembers Allah much' (21)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 8,
+  "ref": "33:22–24",
+  "lab": "AE",
+  "theme_ar": "ثبات المؤمنين: «هذا ما وعدنا الله» ورجال صدقوا العهد",
+  "note_ar": "طرف AE — قرينته المرآوية AE′ ‏(58) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Ketika orang beriman melihat tentara gabungan, mereka berkata: 'inilah yang dijanjikan Allah dan Rasul-Nya; Allah dan Rasul-Nya benar' — hal itu hanya menambah iman dan penyerahan mereka (22); di antara mukmin ada lelaki yang menepati apa yang mereka janjikan kepada Allah (23); agar Allah membalas orang yang benar dan mengazab orang munafik atau menerima tobat mereka (24).",
+  "trans_en": "When the believers saw the confederates they said: 'this is what Allah and His Messenger promised us; Allah and His Messenger spoke truly' — it only increased them in faith and submission (22); among the believers are men true to what they pledged to Allah (23); so that Allah may reward the truthful and punish the hypocrites or turn to them in mercy (24)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 9,
+  "ref": "33:25–27",
+  "lab": "AF",
+  "theme_ar": "النصر: رد الكافرين ووراثة أرض أهل الكتاب",
+  "note_ar": "طرف AF — قرينته المرآوية AF′ ‏(57) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Allah memukul mundur orang kafir dengan kemarahan mereka, tanpa memperoleh kebaikan apa pun (25); Ahli Kitab yang membantu mereka diturunkan dari benteng-bentengnya dan rasa takut dicampakkan ke hati mereka (26); dan Allah mewariskan kepada mukmin tanah, rumah, dan harta mereka (27).",
+  "trans_en": "Allah repelled the disbelievers in their rage, having gained no good (25); He brought down from their fortresses the People of the Book who had backed them, and cast terror into their hearts (26); and He made the believers inherit their land, homes, and wealth (27)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 10,
+  "ref": "33:28–34",
+  "lab": "AG",
+  "theme_ar": "أزواج النبي: التخيير والأدب وتطهير أهل البيت",
+  "note_ar": "طرف AG — قرينته المرآوية AG′ ‏(53-56) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Istri-istri Nabi diberi pilihan: perhiasan kehidupan dunia atau Allah, Rasul-Nya, dan negeri akhirat (28–29); pahala besar bagi yang berbuat baik dan azab berlipat bagi yang berbuat keji (30–31); 'wahai istri-istri Nabi, kamu tidak seperti perempuan lain' (32); tetaplah di rumah, jangan bertabarruj, dirikan salat, tunaikan zakat, taatilah Allah dan Rasul — Allah hendak menghilangkan dosa dari Ahlulbait dan menyucikan mereka sebenar-benar penyucian (33); dan ingatlah ayat Allah dan hikmah yang dibacakan di rumah-rumah (34).",
+  "trans_en": "The Prophet's wives are given the choice: the adornment of worldly life, or Allah, His Messenger, and the abode of the Hereafter (28–29); a great reward for the righteous and doubled punishment for open indecency (30–31); 'O wives of the Prophet, you are not like other women' (32); stay in your homes, do not display yourselves, establish prayer, give zakat, obey Allah and His Messenger — Allah only wishes to remove defilement from the Household and purify them completely (33); and remember the verses of Allah and the wisdom recited in your homes (34)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 11,
+  "ref": "33:35",
+  "lab": "AH",
+  "theme_ar": "المسلمون والمسلمات: الصفات العشر والمغفرة والأجر العظيم",
+  "note_ar": "طرف AH — قرينته المرآوية AH′ ‏(50-52) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Ayat 35 merangkai sepuluh sifat bagi laki-laki dan perempuan — muslim, mukmin, taat, benar, sabar, khusyuk, bersedekah, berpuasa, menjaga kehormatan, dan banyak mengingat Allah: 'Allah menyediakan bagi mereka ampunan dan pahala yang besar'.",
+  "trans_en": "Verse 35 strings together ten qualities for men and women alike — Muslim, believing, obedient, truthful, patient, humble, charitable, fasting, chaste, and remembering Allah much: 'Allah has prepared for them forgiveness and a great reward'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 12,
+  "ref": "33:36",
+  "lab": "AI",
+  "theme_ar": "لا خيار خلاف قضاء الله ورسوله",
+  "note_ar": "طرف AI — قرينته المرآوية AI′ ‏(48-49) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (36): 'tidaklah patut bagi laki-laki mukmin dan perempuan mukmin, apabila Allah dan Rasul-Nya telah menetapkan suatu ketetapan, akan ada pilihan (lain) bagi mereka tentang urusan mereka; siapa mendurhakai Allah dan Rasul-Nya, sungguh ia telah sesat dengan kesesatan yang nyata'.",
+  "trans_en": "A single verse (36): 'it is not for a believing man or a believing woman, when Allah and His Messenger have decided a matter, to have any choice in their affair; whoever disobeys Allah and His Messenger has strayed into clear error'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 13,
+  "ref": "33:37–40",
+  "lab": "AJ",
+  "theme_ar": "قضية زيد ومحمد خاتم النبيين",
+  "note_ar": "طرف AJ — قرينته المرآوية AJ′ ‏(45-47) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Kisah Zayd: nasihat Nabi agar ia mempertahankan istrinya, perceraiannya, dan pernikahan Nabi dengannya agar tidak ada keberatan bagi mukmin atas istri anak angkat mereka (37); ketetapan bagi Nabi dan sunnah Allah pada rasul-rasul terdahulu (38–39); dan penegasan: Muhammad bukan ayah salah seorang laki-laki, melainkan Rasul Allah dan penutup para nabi (40).",
+  "trans_en": "The case of Zayd: the Prophet's counsel that he keep his wife, the divorce, and the Prophet's marriage to her so that believers face no difficulty over the wives of their adopted sons (37); the ordinance for the Prophet and Allah's way with earlier messengers (38–39); and the affirmation: Muhammad is not the father of any man, but the Messenger of Allah and the Seal of the Prophets (40)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 14,
+  "ref": "33:41–42",
+  "lab": "AK",
+  "theme_ar": "الذكر الكثير والتسبيح بكرة وأصيلًا",
+  "note_ar": "زوج المركز AK/AK′ (الطرف الأول): AK ‏41–42 — أمر الذكر الكثير والتسبيح بكرة وأصيلًا؛ وقرينته AK′ ‏43–44 (صلاة الله وتحية السلام). ومنطقة المركز 41–44 واحدة في صيغ الأحزاب الثلاث.",
+  "trans_id": "'Wahai orang-orang yang beriman, berzikirlah kepada Allah dengan zikir yang banyak, dan bertasbihlah kepada-Nya pada waktu pagi dan petang' (41–42).",
+  "trans_en": "'O you who believe, remember Allah with much remembrance, and glorify Him morning and evening' (41–42)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 15,
+  "ref": "33:43–44",
+  "lab": "AK′",
+  "theme_ar": "المركز M: صلاة الله على المؤمنين وتحية السلام",
+  "note_ar": "زوج المركز AK/AK′ (الطرف الثاني): AK′ ‏43–44 — الله يصلي على المؤمنين ويحييهم بالسلام؛ وقرينته AK ‏41–42 (ذكر المؤمنين لله): الذكر المتبادل الله ↔ المؤمنون في قلب السورة.",
+  "trans_id": "'Dialah yang bershalawat kepadamu — Dia dan para malaikat-Nya — agar Dia mengeluarkan kamu dari kegelapan kepada cahaya; dan Dia Maha Penyayang kepada orang-orang beriman. Salam penghormatan mereka pada hari mereka menemui-Nya ialah salām; dan Dia menyediakan bagi mereka pahala yang mulia' (43–44).",
+  "trans_en": "'It is He who blesses you — He and His angels — to bring you out of darkness into light; and He is Merciful to the believers. Their greeting on the Day they meet Him will be salām (peace); and He has prepared for them a noble reward' (43–44)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 16,
+  "ref": "33:45–47",
+  "lab": "AJ′",
+  "theme_ar": "النبي شاهدًا وسراجًا وبشارة الفضل الكبير",
+  "note_ar": "طرف AJ′ — قرينته المرآوية AJ ‏(37-40) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Nabi sebagai saksi, pembawa kabar gembira, pemberi peringatan, penyeru kepada Allah dengan izin-Nya, dan pelita yang menerangi (45–46); 'dan sampaikanlah kabar gembira kepada orang-orang beriman bahwa sesungguhnya bagi mereka karunia yang besar dari Allah' (47).",
+  "trans_en": "The Prophet as witness, bearer of glad tidings, warner, caller to Allah by His leave, and a shining lamp (45–46); 'and give the believers glad tidings that they will have great bounty from Allah' (47)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 17,
+  "ref": "33:48–49",
+  "lab": "AI′",
+  "theme_ar": "النهي عن طاعة الكافرين والمنافقين وحكم الطلاق قبل المسيس",
+  "note_ar": "طرف AI′ — قرينته المرآوية AI ‏(36) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Larangan menaati orang kafir dan munafik, perintah mengabaikan gangguan mereka dan bertawakal (48); dan hukum: siapa menikahi perempuan mukmin lalu menceraikannya sebelum menyentuhnya, tidak ada masa idah atasnya — berilah mut'ah dan lepaskanlah dengan cara yang baik (49).",
+  "trans_en": "The ban on obeying the disbelievers and hypocrites, the command to disregard their harm and trust in Allah (48); and the ruling: whoever marries believing women then divorces them before touching them owes no waiting period — give them a provision and release them graciously (49)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 18,
+  "ref": "33:50–52",
+  "lab": "AH′",
+  "theme_ar": "أحكام زواج النبي وحدّها",
+  "note_ar": "طرف AH′ — قرينته المرآوية AH ‏(35) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Perempuan-perempuan yang dihalalkan bagi Nabi — istri-istrinya, hamba yang diberikan Allah, anak perempuan paman dan bibi, dan perempuan mukmin yang menyerahkan diri (50); kelonggaran menunda atau menerima giliran istri (51); dan 'tidak halal bagimu perempuan sesudah itu, dan tidak boleh engkau mengganti mereka dengan istri lain, sekalipun kecantikan mereka menarik hatimu' (52).",
+  "trans_en": "The women made lawful for the Prophet — his wives, those Allah granted him, the daughters of his paternal and maternal uncles and aunts, and a believing woman who offers herself (50); latitude to defer or receive the turns of his wives (51); and 'women are not lawful for you beyond that, nor may you exchange them for other wives, even if their beauty pleases you' (52)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 19,
+  "ref": "33:53–56",
+  "lab": "AG′",
+  "theme_ar": "آداب بيوت النبي والحجاب والصلاة على النبي",
+  "note_ar": "طرف AG′ — قرينته المرآوية AG ‏(28-34) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Adab memasuki rumah-rumah Nabi dan adab jamuan — jangan masuk tanpa izin, jangan berlama-lama berbincang, dan mintalah sesuatu kepada istri-istrinya dari balik hijab (53); larangan menyakiti Rasul dan menikahi istri-istrinya sesudah wafatnya (53); keringanan bagi kerabat perempuan tertentu (55); dan 'sungguh Allah dan para malaikat-Nya bershalawat atas Nabi — wahai orang beriman, bershalawatlah atasnya dan ucapkanlah salam dengan penuh penghormatan' (56).",
+  "trans_en": "Etiquette for entering the Prophet's houses and for meals — do not enter without permission, do not linger in conversation, and ask his wives for anything from behind a screen (53); the ban on harming the Messenger and on marrying his wives after him (53); the exemption for certain female relatives (55); and 'indeed Allah and His angels bless the Prophet — O believers, bless him and greet him with peace' (56)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 20,
+  "ref": "33:57",
+  "lab": "AF′",
+  "theme_ar": "إيذاء الله ورسوله: لعنة الدنيا والآخرة",
+  "note_ar": "طرف AF′ — قرينته المرآوية AF ‏(25-27) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (57): 'sungguh orang-orang yang menyakiti Allah dan Rasul-Nya, Allah akan melaknat mereka di dunia dan di akhirat, dan menyediakan bagi mereka azab yang menghinakan'.",
+  "trans_en": "A single verse (57): 'indeed those who harm Allah and His Messenger — Allah has cursed them in this world and the Hereafter, and prepared for them a humiliating punishment'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 21,
+  "ref": "33:58",
+  "lab": "AE′",
+  "theme_ar": "إيذاء المؤمنين بغير سبب: بهتان وإثم مبين",
+  "note_ar": "طرف AE′ — قرينته المرآوية AE ‏(22-24) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (58): 'dan orang-orang yang menyakiti orang mukmin laki-laki dan perempuan tanpa kesalahan yang mereka perbuat, sungguh mereka telah memikul kebohongan dan dosa yang nyata'.",
+  "trans_en": "A single verse (58): 'and those who harm believing men and believing women for other than what they have earned have taken upon themselves slander and manifest sin'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 22,
+  "ref": "33:59",
+  "lab": "AD′",
+  "theme_ar": "أمر الجلباب",
+  "note_ar": "طرف AD′ — قرينته المرآوية AD ‏(21) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (59): 'Wahai Nabi, katakanlah kepada istri-istrimu, anak-anak perempuanmu, dan istri-istri orang mukmin: hendaklah mereka mengulurkan jilbabnya ke seluruh tubuh mereka — yang demikian itu agar mereka lebih mudah dikenal dan tidak diganggu; dan Allah Maha Pengampun lagi Maha Penyayang'.",
+  "trans_en": "A single verse (59): 'O Prophet, tell your wives, your daughters, and the women of the believers to draw their outer garments (jilbab) over themselves — that is more suitable so that they will be known and not abused; and Allah is Forgiving, Merciful'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 23,
+  "ref": "33:60–62",
+  "lab": "AC′",
+  "theme_ar": "وعيد المنافقين ومرضى القلوب والمرجفين في المدينة",
+  "note_ar": "طرف AC′ — قرينته المرآوية AC ‏(12-20) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Jika orang munafik, orang berpenyakit hati, dan penyebar kabar bohong di Madinah tidak berhenti, Nabi sungguh akan diberi kuasa atas mereka dan mereka tidak akan tinggal lama (60–61); dan itulah sunnah Allah pada umat-umat terdahulu — 'engkau tidak akan menemukan perubahan pada sunnah Allah' (62).",
+  "trans_en": "If the hypocrites, those with diseased hearts, and the rumour-mongers in Medina do not stop, the Prophet will surely be empowered against them and they will not remain long (60–61); and that was Allah's way with those before — 'you will find no change in Allah's way' (62)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 24,
+  "ref": "33:63–68",
+  "lab": "AB′",
+  "theme_ar": "السؤال عن الساعة ولعن الكافرين والسادة المضلين",
+  "note_ar": "طرف AB′ — قرينته المرآوية AB ‏(9-11) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Manusia bertanya tentang hari Kiamat — katakan: ilmunya hanya pada Allah (63); Allah melaknat orang kafir dan menyediakan bagi mereka api yang menyala-nyala, kekal di dalamnya (64–65); pada hari wajah mereka dibolak-balik dalam api, mereka menyesali ketaatan kepada pemimpin dan pembesar penyesat dan meminta azab dua kali lipat bagi mereka (66–68).",
+  "trans_en": "People ask about the Hour — say: its knowledge is only with Allah (63); Allah has cursed the disbelievers and prepared for them a Blaze, abiding therein forever (64–65); on the Day their faces are turned over in the Fire, they will regret obeying their misguiding leaders and chiefs and ask that they be given double punishment (66–68)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 25,
+  "ref": "33:69",
+  "lab": "AA′",
+  "theme_ar": "لا تكونوا كالذين آذوا موسى",
+  "note_ar": "طرف AA′ — قرينته المرآوية AA ‏(7-8) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (69): 'wahai orang-orang beriman, janganlah kamu menjadi seperti orang-orang yang menyakiti Musa; lalu Allah membersihkannya dari tuduhan yang mereka katakan; dan ia mempunyai kedudukan terhormat di sisi Allah'.",
+  "trans_en": "A single verse (69): 'O you who believe, do not be like those who harmed Musa; Allah cleared him of what they said, and he was honoured in Allah's sight'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 26,
+  "ref": "33:70–71",
+  "lab": "Z′",
+  "theme_ar": "التقوى والقول السديد: إصلاح الأعمال ومغفرة الذنوب",
+  "note_ar": "طرف Z′ — قرينته المرآوية Z ‏(4-6) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "'Wahai orang beriman, bertakwalah kepada Allah dan ucapkanlah perkataan yang benar (qaulan sadīdan); niscaya Allah akan memperbaiki amal-amalmu dan mengampuni dosa-dosamu; dan siapa menaati Allah dan Rasul-Nya, sungguh ia telah menang dengan kemenangan yang agung' (70–71).",
+  "trans_en": "'O you who believe, be conscious of Allah and speak right speech (qawlan sadidan); He will set right your deeds for you and forgive you your sins; and whoever obeys Allah and His Messenger has won a great triumph' (70–71)."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 27,
+  "ref": "33:72",
+  "lab": "Y′",
+  "theme_ar": "عرض الأمانة على السماوات والأرض والجبال وحمل الإنسان لها",
+  "note_ar": "طرف Y′ — قرينته المرآوية Y ‏(2-3) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Satu ayat (72): 'sungguh Kami telah menawarkan amanah kepada langit, bumi, dan gunung-gunung, tetapi semuanya enggan memikulnya dan mereka khawatir akan mengkhianatinya; lalu dipikullah amanah itu oleh manusia — sungguh manusia itu sangat zalim dan sangat bodoh'.",
+  "trans_en": "A single verse (72): 'indeed We offered the Trust to the heavens, the earth, and the mountains, but they declined to bear it and feared it; man undertook it — indeed he is unjust and ignorant'."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 28,
+  "ref": "33:73a",
+  "lab": "X′",
+  "theme_ar": "الشطر 73a: عذاب المنافقين والمشركين",
+  "note_ar": "طرف X′ — قرينته المرآوية X ‏(1b) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Paruh pertama ayat 73: 'agar Allah mengazab laki-laki dan perempuan munafik dan laki-laki dan perempuan musyrik'. Belahan klausa ayat 73 hanya ada pada varian W–AK.",
+  "trans_en": "The first half of verse 73: 'so that Allah may punish the hypocrite men and women and the polytheist men and women'. The clause split of verse 73 exists only in the W–AK variant."
+ },
+ {
+  "model": "ahzabWak",
+  "idx": 29,
+  "ref": "33:73b",
+  "lab": "W′",
+  "theme_ar": "الشطر 73b: توبة المؤمنين والله غفور رحيم",
+  "note_ar": "طرف W′ — قرينته المرآوية W ‏(1a) في صيغة W–AK (مسودة)؛ والنطاق يتبع مخطط المصدر الموثّق (انظر ملاحظة النموذج).",
+  "trans_id": "Paruh kedua ayat 73: 'dan agar Allah menerima tobat laki-laki dan perempuan mukmin; dan Allah Maha Pengampun lagi Maha Penyayang'. Belahan klausa ayat 73 hanya ada pada varian W–AK.",
+  "trans_en": "The second half of verse 73: 'and that Allah may turn in mercy to the believing men and women; and Allah is Forgiving, Merciful'. The clause split of verse 73 exists only in the W–AK variant."
+ },
+ {
+  "model": "qalam",
+  "idx": 0,
+  "ref": "68:1–7",
+  "lab": "P1",
+  "theme_ar": "المقطع 1 · A (الجزء 1): القسم بالقلم — النبي ليس بمجنون، ذو خلق عظيم",
+  "note_ar": "طرف A في بناء AB/x/B'A': الدفاع عن النبي يُفتتح بالقسم بالقلم. والملاحظة القديمة بأن تقسيم الجزء 1 الداخلي لا يشمل الآية 7 حُسمت من جدول المقال: الجزء 1 يشمل الآية 7.",
+  "trans_id": "'Nūn. Demi pena dan apa yang mereka tuliskan' (1); 'engkau, berkat nikmat Tuhanmu, bukan orang gila' (2); bagimu pahala yang tidak terputus (3); 'sungguh engkau benar-benar berakhlak agung' (4); 'maka kelak engkau akan melihat dan mereka pun akan melihat, siapa di antara kamu yang gila' (5–7).",
+  "trans_en": "'Nūn. By the pen and what they write' (1); 'you, by your Lord's favour, are not mad' (2); yours is an unending reward (3); 'indeed you are of a great moral character' (4); 'soon you will see and they will see which of you is the afflicted one' (5–7)."
+ },
+ {
+  "model": "qalam",
+  "idx": 1,
+  "ref": "68:8–15",
+  "lab": "P2",
+  "theme_ar": "المقطع 1 · B (الجزء 2): لا تطع المكذب — صورة خلق المكذب",
+  "note_ar": "طرف B — جزء واحد؛ ومرآته في المقطع 3 هي B' المكونة من جزأين (P6–P7): عدم التناظر هذا مذكور كما هو بحسب المصدر.",
+  "trans_id": "'Maka janganlah engkau taati orang-orang yang mendustakan' (8); mereka ingin engkau bersikap lunak, lalu mereka pun lunak (9); jangan taati setiap orang yang banyak bersumpah lagi hina, pencela, penyebar fitnah, penghalang kebaikan, pelampau batas lagi banyak dosa, kasar, dan sesudah itu terkenal kejahatannya (10–13); sekalipun ia kaya dan banyak anak (14–15).",
+  "trans_en": "'So do not obey the deniers' (8); they wish you would soften, so they would soften (9); do not obey every worthless swearer, slanderer, spreader of calumny, preventer of good, transgressing sinner, crude and moreover infamous (10–13); even if he is wealthy and has sons (14–15)."
+ },
+ {
+  "model": "qalam",
+  "idx": 2,
+  "ref": "68:16–20",
+  "lab": "P3",
+  "theme_ar": "المركز x (الجزء 3): قصة أصحاب الجنة تبدأ — الابتلاء وقسم الحصاد صباحًا",
+  "note_ar": "الطرف الأول من المركز 16–32 (المقطع 2): مثل أصحاب الجنة هو قلب السورة في بناء المصدر. وحد الجزء 3 هنا 16–20؛ وتداخل الآية 20 المدوّن سابقًا حُسم الآن (القطعة 7 = 21–22) — انظر ملاحظة النموذج.",
+  "trans_id": "'Sungguh Kami menguji mereka sebagaimana Kami menguji pemilik kebun, ketika mereka bersumpah akan memetik (buah)nya di pagi hari' (17), dan tidak mengecualikan (18); maka bencana dari Tuhanmu menimpa kebun itu di malam hari (19); di pagi hari kebun itu menjadi hitam seperti malam yang gelap (20).",
+  "trans_en": "'Indeed We tried them as We tried the owners of the garden, when they swore to harvest it in the morning' (17), making no exception (18); so a calamity from your Lord struck the garden by night (19); and by morning it was black like a dark night (20)."
+ },
+ {
+  "model": "qalam",
+  "idx": 3,
+  "ref": "68:21–24",
+  "lab": "P4",
+  "theme_ar": "المركز x (الجزء 4): الانطلاق فجرًا — التخافت لمنع المسكين",
+  "note_ar": "استمرار المركز: عزم الأصحاب مقرر داخل القصة. وتداخل الآية 20 المدوّن سابقًا حُسم من جدول المقال: القطعة 7 = 21–22، فالجزء 4 = 21–24 بلا تداخل مع الجزء 3.",
+  "trans_id": "'Maka mereka saling memanggil di pagi hari: berangkatlah pagi-pagi ke kebunmu jika kamu hendak memetik' (21–22); mereka berjalan dengan berbisik-bisik (23): 'pada hari ini janganlah ada seorang miskin pun masuk ke dalamnya' (24).",
+  "trans_en": "'So they called one another at morning: go early to your crop if you would harvest' (21–22); they went, whispering (23): 'let no poor person enter it today' (24)."
+ },
+ {
+  "model": "qalam",
+  "idx": 4,
+  "ref": "68:25–32",
+  "lab": "P5",
+  "theme_ar": "المركز x (الجزء 5): الجنة محترقة — التلاوم والندم ورجاء البدل",
+  "note_ar": "خاتمة المركز: ندم الأصحاب ينهي المقطع 2؛ والمقطع 3 يُفتتح بحكم العذاب (33) — وحد المقطع 32|33 يتبع بناء المصدر.",
+  "trans_id": "Mereka berangkat dengan kemampuan menahan (orang miskin) (25); ketika melihat kebun (yang hangus) mereka berkata: 'sungguh kita tersesat — bahkan kita tidak memperoleh apa-apa' (26–27); yang terbaik di antara mereka berkata: 'bukankah aku telah mengatakan kepadamu: mengapa kamu tidak bertasbih?' (28); mereka bertasbih dan mengakui kezaliman diri (29); lalu saling menyalahkan (30); 'celakalah kami, sungguh kami melampaui batas' (31); 'mudah-mudahan Tuhan kami memberi ganti yang lebih baik; sungguh kami berharap kepada Tuhan kami' (32).",
+  "trans_en": "They went early, able to withhold (from the poor) (25); when they saw the (burnt) garden they said: 'indeed we are lost — rather, we are deprived' (26–27); the most moderate of them said: 'did I not tell you: why do you not glorify?' (28); they glorified and confessed their wrongdoing (29); then they turned on one another in blame (30); 'woe to us, indeed we were transgressors' (31); 'perhaps our Lord will give us better in exchange; indeed to our Lord we turn in hope' (32)."
+ },
+ {
+  "model": "qalam",
+  "idx": 5,
+  "ref": "68:33–39",
+  "lab": "P6",
+  "theme_ar": "المقطع 3 · B' (الجزء 6): حكم العذاب وجنات المتقين وتحدي الحجة",
+  "note_ar": "الطرف الأول من B' (جزآن: P6–P7) — مرآة B (الجزء 2): صورة خلق المكذب في B جوابها هنا حكم العذاب وتحدي الحجة.",
+  "trans_id": "'Demikianlah azab (dunia); dan azab akhirat lebih besar, jika mereka mengetahui' (33); 'sungguh bagi orang bertakwa ada surga-surga kenikmatan di sisi Tuhan mereka' (34); 'apakah Kami menjadikan orang muslim sama dengan orang yang berdosa? Mengapa kamu berbuat demikian? Bagaimana kamu mengambil keputusan?' (35–36); 'atau adakah kitab bagimu yang kamu pelajari? Atau kamu memperoleh janji yang mengikat dari Kami sampai hari Kiamat?' (37–39).",
+  "trans_en": "'Such is the punishment (of this world); and the punishment of the Hereafter is greater, if they only knew' (33); 'indeed for the God-fearing are gardens of bliss with their Lord' (34); 'shall We treat the muslims like the criminals? What is wrong with you — how do you judge?' (35–36); 'or do you have a scripture you study? Or do you have a binding oath from Us until the Day of Resurrection?' (37–39)."
+ },
+ {
+  "model": "qalam",
+  "idx": 6,
+  "ref": "68:40–45",
+  "lab": "P7",
+  "theme_ar": "المقطع 3 · B' (الجزء 7): تحدي الزعيم والشركاء — يوم يُكشف عن ساق",
+  "note_ar": "الطرف الثاني من B' — مع P6 مرآة B (الجزء 2): تحدي المكذبين يُختم قبل أن تختم A' السورة.",
+  "trans_id": "'Tanyakanlah kepada mereka: siapa di antara mereka yang menjamin hal itu?' (40); 'atau apakah mereka mempunyai sekutu-sekutu? Maka hendaklah mereka mendatangkan sekutu-sekutunya jika mereka orang yang benar' (41); pada hari betis disingkapkan dan mereka diseru untuk bersujud, tetapi mereka tidak mampu (42); pandangan mereka tertunduk dan kehinaan meliputi mereka (43); 'maka biarkanlah Aku (menangani) orang yang mendustakan perkataan ini; Kami akan menarik mereka bertahap dari arah yang tidak mereka ketahui' (44); 'dan Aku memberi tangguh kepada mereka; sungguh rencana-Ku sangat kokoh' (45).",
+  "trans_en": "'Ask them: which of them guarantees that?' (40); 'or do they have partners? Then let them bring their partners, if they are truthful' (41); on the Day the shin is laid bare and they are called to prostrate but cannot (42); their eyes humbled, disgrace covering them (43); 'so leave to Me whoever denies this word; We will draw them on gradually from where they do not know' (44); 'and I grant them respite; indeed My plan is firm' (45)."
+ },
+ {
+  "model": "qalam",
+  "idx": 7,
+  "ref": "68:46–52",
+  "lab": "P8",
+  "theme_ar": "المقطع 3 · A' (الجزء 8): الصبر كيونس والخاتمة — ذكر للعالمين",
+  "note_ar": "مرآة A: الدفاع عن النبي في A (قسم القلم والخلق العظيم) مختوم في A' بأمر الصبر وبكون القرآن ذكرًا للعالمين — حلقة المصدر تُغلق.",
+  "trans_id": "'Ataukah engkau meminta upah kepada mereka, lalu mereka dibebani hutang?' (46); ataukah mereka mengetahui yang gaib lalu menuliskannya (47); 'maka bersabarlah terhadap ketetapan Tuhanmu, dan janganlah seperti (Yunus) penghuni ikan' (48); sekiranya bukan karena nikmat dari Tuhannya, ia akan tercampak (49–50); 'orang-orang kafir hampir saja menggelincirkanmu dengan pandangan mereka' (51); 'dan ia (Al-Qur'an) tidak lain adalah peringatan bagi seluruh alam' (52).",
+  "trans_en": "'Or do you ask them a wage, so they are burdened with debt?' (46); or do they know the unseen and write it down (47); 'so be patient for your Lord's judgement, and do not be like the companion of the fish (Yunus)' (48); had not a favour from his Lord reached him, he would have been cast out (49–50); 'the disbelievers almost trip you up with their glances' (51); 'and it (the Qur'an) is nothing but a reminder for the worlds' (52)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 0,
+  "ref": "68:1–7",
+  "lab": "A",
+  "theme_ar": "A: القسم بالقلم — النبي ليس بمجنون، ذو خلق عظيم",
+  "note_ar": "طرف A في مخطط AyahGuide — النطاق 1–7 هو الجزء 1 نفسه في نموذج SRA: المخططان متفقان على هذا الإطار الافتتاحي. ومرآته A′ ‏(48–52).",
+  "trans_id": "'Nūn. Demi pena dan apa yang mereka tuliskan' (1); 'engkau, berkat nikmat Tuhanmu, bukan orang gila' (2); bagimu pahala yang tidak terputus (3); 'sungguh engkau benar-benar berakhlak agung' (4); 'maka kelak engkau akan melihat dan mereka pun akan melihat, siapa di antara kamu yang gila' (5–7).",
+  "trans_en": "'Nūn. By the pen and what they write' (1); 'you, by your Lord's favour, are not mad' (2); yours is an unending reward (3); 'indeed you are of a great moral character' (4); 'soon you will see and they will see which of you is the afflicted one' (5–7)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 1,
+  "ref": "68:8–16",
+  "lab": "B",
+  "theme_ar": "B: لا تطع المكذب — صورة خلق المكذب حتى وعيد الوسم على الخرطوم (16)",
+  "note_ar": "طرف B عند AyahGuide يمتد 8–16: صورة المكذب (الجزء 2 عند SRA ‏= 8–15) مضافًا إليها الآية 16. والآية 16 هي الحافة المنزاحة: عند SRA تفتتح المركز 16–32، وهنا تختم B — جزء من نزاع حافة المركز (انظر ملاحظة النموذج). ومرآته B′ ‏(42–47).",
+  "trans_id": "'Maka janganlah engkau taati orang-orang yang mendustakan' (8); mereka ingin engkau bersikap lunak, lalu mereka pun lunak (9); jangan taati setiap orang yang banyak bersumpah lagi hina, pencela, penyebar fitnah, penghalang kebaikan, pelampau batas lagi banyak dosa, kasar, dan sesudah itu terkenal kejahatannya (10–13); sekalipun ia kaya dan banyak anak (14–15); 'akan Kami beri cap pada belalainya (hidungnya)' (16).",
+  "trans_en": "'So do not obey the deniers' (8); they wish you would soften, so they would soften (9); do not obey every worthless swearer, slanderer, spreader of calumny, preventer of good, transgressing sinner, crude and moreover infamous (10–13); even if he is wealthy and has sons (14–15); 'We will brand him on the snout' (16)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 2,
+  "ref": "68:17–33",
+  "lab": "C",
+  "theme_ar": "المركز C: قصة أصحاب الجنة — قسم الحصاد صباحًا، الجنة محترقة، ونقطة التحول 26–27 (محرومون)",
+  "note_ar": "المركز (الطرف الأول من زوج C/C′): قصة الجنة هي مركز السورة عند AyahGuide — مؤكدةً أطروحة «الجنة هي المركز» التي يتبناها SRA أيضًا، لكن بحافتين مختلفتين: C ‏= 17–33 هنا مقابل مركز SRA ‏16–32 (نزاع حافة — انظر ملاحظة النموذج). ونقطة التحول داخل C هي 26–27: «بل نحن محرومون». والآية 33 (حكم العذاب) هنا ما زالت من المركز؛ وعند SRA الآية 33 تفتتح المقطع 3.",
+  "trans_id": "'Sungguh Kami menguji mereka sebagaimana Kami menguji pemilik kebun, ketika mereka bersumpah akan memetik (buah)nya di pagi hari' (17), tanpa mengecualikan (18); bencana dari Tuhan menimpa kebun itu di malam hari hingga menjadi hitam (19–20); mereka berangkat pagi-pagi sambil berbisik agar tidak ada orang miskin masuk (21–24); ketika melihat kebun yang hangus mereka berkata: 'sungguh kita tersesat — bahkan kita tidak memperoleh apa-apa (maḥrūmūn)' (26–27); yang terbaik di antara mereka mengingatkan soal tasbih (28); mereka bertasbih, mengakui kezaliman, saling menyalahkan, dan berharap ganti yang lebih baik (29–32); 'demikianlah azab (dunia); dan azab akhirat lebih besar' (33).",
+  "trans_en": "'Indeed We tried them as We tried the owners of the garden, when they swore to harvest it in the morning' (17), making no exception (18); a calamity from the Lord struck the garden by night until it was black (19–20); they set out at dawn, whispering that no poor person should enter (21–24); when they saw the burnt garden they said: 'indeed we are lost — rather, we are deprived (maḥrūmūn)' (26–27); the most moderate of them recalled the matter of glorification (28); they glorified, confessed their wrongdoing, blamed one another, and hoped for a better exchange (29–32); 'such is the punishment (of this world); and the punishment of the Hereafter is greater' (33)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 3,
+  "ref": "68:34–41",
+  "lab": "C′",
+  "theme_ar": "المركز C′: جنات المتقين (34) وتحدي الحجة — الكتاب والعهود والزعيم والشركاء",
+  "note_ar": "المركز (الطرف الثاني من زوج C/C′). وآيته الأولى — 34 — هي الآية المتنازعة من ثلاث جهات: هنا تفتتح C′؛ وعند SRA هي داخل B′ ‏(الجزء 6، 33–39)؛ وعند Heavenly Order/Gold Mine هي المركز E نفسه (الجنات). وهذا النزاع مدوّن، لا محسوم (انظر ملاحظة النموذج).",
+  "trans_id": "'Sungguh bagi orang-orang bertakwa ada surga-surga kenikmatan di sisi Tuhan mereka' (34); 'apakah Kami menjadikan orang muslim sama dengan orang yang berdosa? Mengapa kamu (berbuat demikian)? Bagaimana kamu mengambil keputusan?' (35–36); 'atau adakah kitab bagimu yang kamu pelajari, yang di dalamnya kamu dapat memilih apa yang kamu sukai? Atau kamu memperoleh janji yang mengikat dari Kami sampai hari Kiamat bahwa kamu mendapat apa yang kamu putuskan?' (37–39); 'tanyakanlah kepada mereka: siapa di antara mereka yang menjamin hal itu? Atau apakah mereka mempunyai sekutu-sekutu? Maka hendaklah mereka mendatangkan sekutu-sekutunya jika mereka orang yang benar' (40–41).",
+  "trans_en": "'Indeed for the God-fearing are gardens of bliss with their Lord' (34); 'shall We treat the muslims like the criminals? What is wrong with you — how do you judge?' (35–36); 'or do you have a scripture you study, in which you may choose whatever you like? Or do you have a binding oath from Us until the Day of Resurrection that you shall have whatever you decide?' (37–39); 'ask them: which of them guarantees that? Or do they have partners? Then let them bring their partners, if they are truthful' (40–41)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 4,
+  "ref": "68:42–47",
+  "lab": "B′",
+  "theme_ar": "B′: يوم يُكشف عن ساق — يُدعون إلى السجود فلا يستطيعون؛ الاستدراج والإملاء وسؤالا الأجر والغيب",
+  "note_ar": "مرآة B ‏(8–16): صورة المكذب ووعيده جوابهما مشهد يوم يُكشف عن ساق والاستدراج. وفرق تقطيع عن SRA: ‏B′ هنا مقطع واحد (42–47) — قارن B′ عند SRA من جزأين (الجزء 6 ‏33–39 + الجزء 7 ‏40–45) — والآيتان 46–47 هنا ما زالتا داخل B′، بينما عند SRA هما داخلتان في A′ ‏(الجزء 8، 46–52).",
+  "trans_id": "Pada hari betis disingkapkan dan mereka diseru untuk bersujud, tetapi mereka tidak mampu (42); pandangan mereka tertunduk dan kehinaan meliputi mereka — padahal dahulu mereka diseru bersujud dalam keadaan sehat (43); 'maka biarkanlah Aku (menangani) orang yang mendustakan perkataan ini; Kami akan menarik mereka bertahap (istidraj) dari arah yang tidak mereka ketahui' (44); 'dan Aku memberi tangguh kepada mereka; sungguh rencana-Ku sangat kokoh' (45); 'ataukah engkau meminta upah kepada mereka, lalu mereka dibebani hutang? Ataukah mereka mengetahui yang gaib lalu mereka menuliskannya?' (46–47).",
+  "trans_en": "On the Day the shin is laid bare and they are called to prostrate but cannot (42); their eyes humbled, disgrace covering them — though they were called to prostrate while they were sound (43); 'so leave to Me whoever denies this word; We will draw them on gradually (istidrāj) from where they do not know' (44); 'and I grant them respite; indeed My plan is firm' (45); 'or do you ask them a wage, so they are burdened with debt? Or do they know the unseen, so they write it down?' (46–47)."
+ },
+ {
+  "model": "qalamAyahGuide",
+  "idx": 5,
+  "ref": "68:48–52",
+  "lab": "A′",
+  "theme_ar": "A′: الصبر كيونس والخاتمة — ذكر للعالمين",
+  "note_ar": "مرآة A: الدفاع عن النبي في A (قسم القلم والخلق العظيم) مختوم بأمر الصبر وبكون القرآن ذكرًا للعالمين — إطار ختامي مضمونه مضمون SRA ‏(الجزء 8) نفسه، إنما يبدأ متأخرًا (48 لا 46). وحلقة AyahGuide تُغلق؛ وحالتها تبقى صيغةً مسودة منافسة لنموذج SRA الرئيس.",
+  "trans_id": "'Maka bersabarlah terhadap ketetapan Tuhanmu, dan janganlah seperti (Yunus) penghuni ikan, ketika ia berdoa dalam keadaan marah' (48); sekiranya bukan karena nikmat dari Tuhannya, ia akan tercampak ke tanah tandus dalam keadaan tercela (49); tetapi Tuhannya memilihnya dan menjadikannya termasuk orang-orang saleh (50); 'orang-orang kafir hampir saja menggelincirkanmu dengan pandangan mereka ketika mendengar peringatan itu' (51); 'dan ia (Al-Qur'an) tidak lain adalah peringatan bagi seluruh alam' (52).",
+  "trans_en": "'So be patient for your Lord's judgement, and do not be like the companion of the fish, when he called out in distress' (48); had not a favour from his Lord reached him, he would have been cast onto the bare shore, blameworthy (49); but his Lord chose him and made him among the righteous (50); 'the disbelievers almost trip you up with their glances when they hear the Reminder' (51); 'and it (the Qur'an) is nothing but a reminder for the worlds' (52)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 0,
+  "ref": "51:1–14",
+  "lab": "A",
+  "theme_ar": "المقطع 1 · A (الجزء 1): القسم بالذاريات ويقين يوم الدين",
+  "note_ar": "طرف A في صيغة ABC/x/C'B'A'. وحد المقطع 1 الخارجي عند SRA هو 37|38 — نقطة النزاع الوحيدة مع فارين؛ انظر الجزء 5. وتقسيم الجزء 1 الداخلي (A/B) الآن مسودة — الحد 4|5 متنازع: الجدول 1/الشكل 1 يعطي A ‏= 1–3، B ‏= 4–6، ونثر المقال يقتضي A ‏= 1–4، B ‏= 5–6 (مقارنة القسم 1–4 ↔ 7–9)؛ ونطاق الجزء 1 ‏(1–14) لا يتغير — انظر ملاحظة النموذج.",
+  "trans_id": "Sumpah beruntun — angin yang menerbangkan, awan pembawa beban, kapal yang berlayar, malaikat pembagi urusan — bahwa janji itu benar dan hari pembalasan pasti terjadi (1–6); langit yang penuh jalur-jalur (7); 'sungguh kamu berada dalam pendapat yang simpang siur' (8–9); terkutuklah para pendusta yang berada dalam kelalaian (10–11); mereka bertanya: 'kapankah hari pembalasan itu?' (12–14).",
+  "trans_en": "A chain of oaths — the scattering winds, the load-bearing clouds, the sailing ships, the angels apportioning affairs — that the promise is true and the Day of Recompense will surely occur (1–6); the heaven full of pathways (7); 'indeed you are in discordant speech' (8–9); cursed be the liars who are in heedlessness (10–11); they ask: 'when is the Day of Recompense?' (12–14)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 1,
+  "ref": "51:15–19",
+  "lab": "B",
+  "theme_ar": "المقطع 1 · B (الجزء 2): المتقون — قلة النوم واستغفار الأسحار وحق السائل",
+  "note_ar": "طرف B — صورة المتقين داخل المقطع 1؛ ومرآته B' (الجزء 6) فيها آيات الخلق وأمر الفرار إلى الله.",
+  "trans_id": "'Sungguh orang-orang bertakwa berada dalam surga dan mata air' (15–16); dahulu di dunia mereka sedikit tidur di malam hari (17), beristighfar di waktu sahur (18), dan pada harta mereka ada hak bagi orang yang meminta dan yang tidak meminta (19).",
+  "trans_en": "'Indeed the God-fearing are in gardens and springs' (15–16); in the world they slept little at night (17), sought forgiveness at dawn (18), and in their wealth was a right for the asker and the deprived (19)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 2,
+  "ref": "51:20–23",
+  "lab": "C",
+  "theme_ar": "المقطع 1 · C (الجزء 3): آيات في الأرض والأنفس والرزق في السماء",
+  "note_ar": "طرف C — آخر مقطع قبل المركز. والحد 23|24 متفق عليه مع فارين: قصة إبراهيم تبدأ هنا في النموذجين.",
+  "trans_id": "'Di bumi terdapat tanda-tanda bagi orang yang yakin, dan pada dirimu sendiri — maka tidakkah kamu memperhatikan?' (20–21); 'dan di langit terdapat rezekimu dan apa yang dijanjikan kepadamu' (22); maka demi Tuhan langit dan bumi, sungguh itu benar sebagaimana kamu berbicara (23).",
+  "trans_en": "'On earth are signs for the certain, and in yourselves — do you not see?' (20–21); 'and in heaven is your provision and what you are promised' (22); then by the Lord of heaven and earth, it is true, just as you speak (23)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 3,
+  "ref": "51:24–37",
+  "lab": "x",
+  "theme_ar": "المركز x (الجزء 4): ضيف إبراهيم وهلاك قوم لوط",
+  "note_ar": "مركز صيغة SRA ‏(24–37). وفارين يضم هذه الكتلة إلى مركزه الأوسع (B ‏24–46)؛ ونزاع الحد 37|38 يبدأ عند نهاية هذا المقطع تمامًا.",
+  "trans_id": "'Sudahkah sampai kepadamu cerita tamu Ibrahim yang dimuliakan?' (24) — kabar gembira seorang anak yang berilmu (28); Ibrahim merasa takut dan dibebaskan dari ketakutan (28–30); para utusan menyampaikan tugas mereka: menghancurkan kaum Luth yang melampaui batas (31–37).",
+  "trans_en": "'Has there reached you the story of Ibrahim's honoured guests?' (24) — tidings of a knowing son (28); Ibrahim felt fear and was reassured (28–30); the envoys state their mission: to destroy the transgressing people of Luth (31–37)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 4,
+  "ref": "51:38–46",
+  "lab": "C'",
+  "theme_ar": "المقطع 2 · C' (الجزء 5): فرعون وعاد وثمود ونوح — افتتاح المقطع 2 عند SRA",
+  "note_ar": "المقطع الأشد نزاعًا: عند SRA هذا افتتاح المقطع 2 ‏(C')؛ وعند فارين هذه الكتلة ما زالت من المركز B ‏24–46. ومقاطعه الداخلية الآن موثّقة: A ‏= 38–40 (فرعون)، B ‏= 41–42 (عاد)، A' ‏= 43–45 (ثمود)، B' ‏= 46 (نوح) — توازي AB/A'B'. ويبقى هذا المقطع مسودةً بوصفه صيغة نموذج، لكن داخله موثّق.",
+  "trans_id": "'Dan pada (kisah) Musa ketika Kami mengutusnya kepada Fir'aun dengan bukti yang nyata' (38–40); pada 'Ad ketika angin yang membinasakan dikirimkan kepada mereka (41–42); pada Tsamud yang diperintah bersenang-senang sebentar lalu disambar petir (43–45); dan pada kaum Nuh sebelum itu (46).",
+  "trans_en": "'And in Musa, when We sent him to Pharaoh with clear authority' (38–40); in 'Ad, when the barren wind was sent against them (41–42); in Thamud, told to enjoy themselves for a while, then seized by the thunderbolt (43–45); and in Nuh's people before that (46)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 5,
+  "ref": "51:47–51",
+  "lab": "B'",
+  "theme_ar": "المقطع 2 · B' (الجزء 6): بناء السماء وفرش الأرض — فروا إلى الله",
+  "note_ar": "طرف B' — مرآة B. وحده الافتتاحي 46|47 متفق عليه مع فارين: ففي نموذج فارين هذه الكتلة تفتتح A' ‏47–60.",
+  "trans_id": "'Langit Kami bangun dengan kekuatan dan sungguh Kami meluaskannya' (47); bumi Kami hamparkan — sebaik-baik yang menghamparkan (48); segala sesuatu Kami ciptakan berpasangan agar kamu mengingat (49); 'maka larilah kepada Allah; sungguh aku pemberi peringatan yang nyata' (50); jangan adakan tuhan lain bersama Allah (51).",
+  "trans_en": "'The heaven We built with strength, and indeed We are its expander' (47); the earth We spread out — excellent is the spreading (48); all things We created in pairs, that you may remember (49); 'so flee to Allah; indeed I am a clear warner to you from Him' (50); set up no other god with Allah (51)."
+ },
+ {
+  "model": "dhariyatSra",
+  "idx": 6,
+  "ref": "51:52–60",
+  "lab": "A'",
+  "theme_ar": "المقطع 2 · A' (الجزء 7): الرسل سحرة أو مجانين — الذكرى وغاية الخلق",
+  "note_ar": "مرآة A: القسم ويقين الجزاء في A مختومان في A' بغاية الخلق والوعيد الختامي — حلقة SRA تُغلق وتبقى صيغةً منافسة (النسبة موثّقة، والمخطط يبقى مسودة).",
+  "trans_id": "'Demikianlah, tidak ada seorang rasul pun yang datang kepada orang-orang sebelum mereka melainkan mereka berkata: penyihir atau orang gila' (52); apakah mereka saling mewasiatkan itu? Bahkan mereka kaum yang melampaui batas (53); maka berpalinglah dari mereka, engkau tidak tercela (54); dan beri peringatanlah, karena peringatan bermanfaat bagi orang beriman (55); 'jin dan manusia tidak Kuciptakan melainkan agar mereka beribadah kepada-Ku' (56); ditutup ancaman bagi orang zalim (57–60).",
+  "trans_en": "'Likewise, no messenger came to those before them but they said: a sorcerer or a madman' (52); did they bequeath this to one another? Rather, they are a transgressing people (53); so turn away from them; you are not blameworthy (54); and remind, for the reminder benefits the believers (55); 'I did not create jinn and mankind except to worship Me' (56); closing with a threat to the wrongdoers (57–60)."
+ },
+ {
+  "model": "haqqah",
+  "idx": 0,
+  "ref": "69:1–3",
+  "lab": "Judul",
+  "theme_ar": "مقطع العنوان: الحاقة — السؤال المتكرر المسمي للسورة",
+  "note_ar": "مقطع العنوان قائم وحده خارج البدن المتحد المركز 4–52 — لذا لا تُقسم السورة مباشرة 1–12 / 13–37 / 38–52. وجذر Ḥ-Q-Q يؤطر السورة من هنا: الحاقة (1–3) جوابها الحق في ختام البدن (51). وهذا الإطار يبحثه كويبرس في §185–§187.",
+  "trans_id": "'Al-Haqqah! Apakah Al-Haqqah itu? Dan tahukah kamu apakah Al-Haqqah itu?' (1–3) — satu morceau pertanyaan yang menjadi judul seluruh séquence.",
+  "trans_en": "'Al-Haqqah! What is Al-Haqqah? And what can make you know what Al-Haqqah is?' (1–3) — a single question morceau forming the title of the whole séquence."
+ },
+ {
+  "model": "haqqah",
+  "idx": 1,
+  "ref": "69:4–12",
+  "lab": "A",
+  "theme_ar": "الجزء 1 (A): هلاك المكذبين وسفينة نوح تذكرة",
+  "note_ar": "طرف A من البدن المتحد المركز. وجذر K-Dh-B يُفتتح في أول آية من هذا الجزء (كذّبت، 4) ويُختم في A′ ‏(49) — أحد إطارَي كويبرس. وتقسيم بديل لهذا الجزء (4–10 / 11–12) نظر فيه كويبرس لكنه لم يستعمله في الخلاصة النهائية. والاستشهاد: الجزء 1 منقح في §60؛ وإحالة الآية 8 إلى ثمود وعاد (الآية 4) في §68.",
+  "trans_id": "Bagian ini sendiri ABA′: 4–7 (Thamud dan 'Ad mendustakan hari itu dan dihancurkan — angin tujuh malam delapan hari) / 8 (pusat bagian: pertanyaan 'apakah engkau melihat sisa-sisa mereka?') / 9–12 (Fir'aun dan kaum Luth; bahtera Nuh diselamatkan 'agar Kami jadikan ia peringatan bagimu').",
+  "trans_en": "This part is itself ABA′: 4–7 (Thamud and 'Ad denied that Day and were destroyed — a wind of seven nights and eight days) / 8 (the part's centre: the question 'do you see any remnant of them?') / 9–12 (Pharaoh and the people of Luth; Noah's ark saved 'that We might make it a reminder for you')."
+ },
+ {
+  "model": "haqqah",
+  "idx": 2,
+  "ref": "69:13–37",
+  "lab": "B",
+  "theme_ar": "المركز B: أخروي — النفخ والمحاكمة والكتاب باليمين والشمال",
+  "note_ar": "محور السورة عند كويبرس: الكتلة الأخروية 13–37، وقلبها مقابلة تسليم الكتاب (19–32). والآيات 33–37 مدوّنة إضافةً تحريرية محتملة عند بل، لكنها مندمجة جيدًا فبقي المخطط. والاستشهاد: إضافة الآيات 33–37 التحريرية المحتملة (بل) في §145 — وصياغة 2024 «À supposer que les v. 33-37 soient un ajout rédactionnel…» تختلف قليلًا عن نسخة 2017 «Même si les v. 33-37 sont un ajout rédactionnel…» (والمضمون واحد)؛ وخلاصة التسلسل في §179–§184 وتفسير المركز الأخروي في §196–§200.",
+  "trans_id": "Bagian pusat ini sendiri ABA′: 13–18 (satu tiupan sangkakala; bumi dan gunung diangkat dan dihancurkan; langit terbelah; para malaikat di sekeliling Arasy) / 19–32 (pusat bagian: kitab dari kanan — 'bacalah kitabku!' — vs kitab dari kiri — 'seandainya kitabku tidak diberikan kepadaku') / 33–37 (ia tidak beriman kepada Allah Yang Mahaagung dan tidak menganjurkan memberi makan orang miskin).",
+  "trans_en": "This central part is itself ABA′: 13–18 (a single Trumpet blast; earth and mountains lifted and crushed; heaven split; angels around the Throne) / 19–32 (the part's centre: the book in the right hand — 'read my book!' — vs the book in the left — 'would that my book had not been given me') / 33–37 (he did not believe in Allah the Most Great and did not urge feeding the poor)."
+ },
+ {
+  "model": "haqqah",
+  "idx": 3,
+  "ref": "69:38–52",
+  "lab": "A′",
+  "theme_ar": "الجزء 3 (A′): صدق الوحي ووعيد المفتري وختم الحق",
+  "note_ar": "مرآة A: جذر K-Dh-B يُختم هنا (49 — «المكذبين») وḤ-Q-Q يختم الإطار (51 — الحق) مقابل الحاقة في مقطع العنوان (1–3): إطارا كويبرس، K-Dh-B ‏(4/49) وḤQQ ‏(1–3/51). والاستشهاد: الجزء 3 في §172؛ والإطاران في §185–§187.",
+  "trans_id": "Bagian ini sendiri ABA′: 38–43 (sumpah atas yang terlihat dan tak terlihat: wahyu adalah perkataan rasul yang mulia, bukan ucapan penyair atau dukun) / 44–47 (pusat bagian: ancaman hipotetis — andai ia mengada-ada, Kami pegang tangan kanannya lalu Kami potong urat jantungnya) / 48–52 (peringatan bagi orang bertakwa; penyesalan orang kafir; 'sungguh ia adalah al-ḥaqq al-yaqīn'; tasbih penutup).",
+  "trans_en": "This part is itself ABA′: 38–43 (oaths by what you see and what you do not see: the revelation is the word of a noble messenger, not a poet's or a soothsayer's speech) / 44–47 (the part's centre: the hypothetical threat — had he fabricated, We would have seized his right hand and cut his aorta) / 48–52 (a reminder for the God-fearing; the disbelievers' remorse; 'indeed it is al-ḥaqq al-yaqīn'; a closing glorification)."
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 0,
+  "ref": "69:1–3",
+  "lab": "P1",
+  "theme_ar": "المقطع 1 · عنوان السورة: «ما الحاقة؟» (1–3)",
+  "note_ar": "المقطع 1 — عنوان السورة. قصير جدًّا، بحجم مقطع واحد؛ يعمل سؤالًا يجيب عنه المقطع الثاني كله (§179، §§196–198). والجواب في الآية 4 («الحاقة هي القارعة») وبصورة أوسع المقطع الثاني كله، بالمرادفين «الواقعة» (15) و«الحق» (51). بلا مقابل مرآوي — فهو خارج ABA' للمقطع 2.",
+  "trans_id": "Al-Haqqah — apakah al-Haqqah itu, dan tahukah kamu apakah al-Haqqah itu? (ay. 1–3). (Ringkasan isi — DRAF)",
+  "trans_en": "Al-Ḥāqqa — what is al-Ḥāqqa, and what will make you know what al-Ḥāqqa is? (vv. 1–3). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 1,
+  "ref": "69:4–7",
+  "lab": "A1",
+  "theme_ar": "الجزء A، المقطع 1 · الأقوام المكذبة: ثمود وعاد وفرعون (4–7)",
+  "note_ar": "المقطع الأول من الجزء A ‏(4–12). وك-ذ-ب «كذّبت» (الآية 4) تربط بـ«يكذّبون» (الآية 49)؛ و«القارعة» (4) تجيب العنوان وتقابل «الواقعة» (15). مرآة مقطع 9–12.",
+  "trans_id": "Thamud dan 'Ad mendustakan al-Qari'ah; mereka dibinasakan dengan suara yang sangat keras dan angin yang dahsyat (ay. 4–7). (Ringkasan isi — DRAF)",
+  "trans_en": "Thamūd and ʿĀd denied al-Qāriʿa; they were destroyed by the overpowering blast and the furious wind (vv. 4–7). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 2,
+  "ref": "69:8",
+  "lab": "A2",
+  "theme_ar": "الجزء A، المقطع 2 (المركز) · السؤال في المركز: «هل ترى لهم من باقية؟» (8)",
+  "note_ar": "مركز الجزء الفرعي الأول من الجزء A: مقطع السؤال أحادي العضو (الآية 8) في نهاية المقطع الثاني (4–8) — «سؤال في المركز» (§60؛ CC ص 133–136). ولذلك قُطّع 4–12 ثلاثة مقاطع لا مقطعين. وهذا السؤال نحويًّا يشير إلى ثمود وعاد (الآية 4) لكنه يخص المقطع السابق واللاحق (§68). مقطع مركزي بلا مقابل مرآوي.",
+  "trans_id": "Maka adakah kamu melihat seorang pun yang tersisa dari mereka? (ay. 8). (Ringkasan isi — DRAF)",
+  "trans_en": "So do you see any survivor left of them? (v. 8). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 3,
+  "ref": "69:9–12",
+  "lab": "A3",
+  "theme_ar": "الجزء A، المقطع 3 · فرعون والأقوام قبله؛ والفلك تذكرة (9–12)",
+  "note_ar": "المقطع الثالث من الجزء A. و«رسول ربهم» (الآية 10) يقابل «رسول كريم» (الآية 40)؛ و«تذكرة» (12a) تقابل «التذكرة» (48). مرآة مقطع 4–7.",
+  "trans_id": "Fir'aun dan kaum-kaum sebelumnya mendurhakai utusan Tuhan mereka; bahtera Nuh menjadi pengingat (ay. 9–12). (Ringkasan isi — DRAF)",
+  "trans_en": "Pharaoh and the peoples before him disobeyed the messenger of their Lord; Noah's Ark became a reminder (vv. 9–12). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 4,
+  "ref": "69:13–18",
+  "lab": "B1",
+  "theme_ar": "الجزء B (المركز)، المقطع 1 · النفخ في الصور وانشقاق السماء (13–18)",
+  "note_ar": "المقطع الأول من الجزء B (مركز السورة). و«الواقعة» (الآية 15) تجيب «القارعة» (الآية 4)؛ والملائكة الثمانية (17b) تردّد «سبع ليال وثمانية أيام» (7a). مرآة مقطع 33–37. (مقارنة بـAyahGuide — مصدر خارجي، ليس النموذج الحالي — يضع نقطة تحوّل عند الآية 18؛ وكويبرس لا يستعمل نقطة تحوّل هنا؛ فـ13–18 مقطع افتتاحي واحد للجزء B.)",
+  "trans_id": "Bila sangkakala ditiup sekali tiupan, bumi dan gunung diangkat lalu dihancurkan; langit terbelah, malaikat di sisinya (ay. 13–18). (Ringkasan isi — DRAF)",
+  "trans_en": "When the trumpet is blown with one blast, the earth and mountains are lifted and crushed; the heaven splits, the angels at its sides (vv. 13–18). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 5,
+  "ref": "69:19–32",
+  "lab": "B2",
+  "theme_ar": "الجزء B (المركز)، المقطع 2 (المركز) · الكتاب باليمين مقابل الشمال (19–32)",
+  "note_ar": "مركز الجزء B — ومن ثم المركز الداخلي لمركز السورة: تقابل نجاة المؤمنين (19–20) وعذاب الأشرار (25–26) (§184، §198). مقطع مركزي بلا مقابل مرآوي. (مقارنة بـAyahGuide — مصدر خارجي، ليس النموذج الحالي — يقسّم هذا المدى D 19–24 / D' 25–37 مع نقطة تحوّل عند الآية 18؛ وكويبرس يجعله مقطعًا مركزيًّا واحدًا 19–32.)",
+  "trans_id": "Siapa yang diberi kitabnya di tangan kanan bergembira; siapa yang diberi di tangan kiri menyesal dan diseret ke Neraka (ay. 19–32). (Ringkasan isi — DRAF)",
+  "trans_en": "Whoever is given his book in his right hand rejoices; whoever is given it in his left hand regrets and is dragged to the Fire (vv. 19–32). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 6,
+  "ref": "69:33–37",
+  "lab": "B3",
+  "theme_ar": "الجزء B (المركز)، المقطع 3 · الأشرار الذين لم يؤمنوا ولم يطعموا (33–37)",
+  "note_ar": "المقطع الختامي للجزء B. مرآة مقطع 13–18. وتحفّظ: الآيات 33–37 يذكرها كويبرس كإضافة تحريرية لاحقة محتملة عند ر. بل (‏The Qur'ān، ص 600) لكنها مندمجة جيدًا، فيبقى ‏A' ‏= 33–37 في المخطط النهائي.",
+  "trans_id": "Ia dahulu tidak beriman kepada Allah Yang Maha Agung dan tidak menganjurkan memberi makan orang miskin (ay. 33–37). (Ringkasan isi — DRAF)",
+  "trans_en": "He did not believe in Allah, the Most Great, and did not urge feeding the poor (vv. 33–37). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 7,
+  "ref": "69:38–43",
+  "lab": "A'1",
+  "theme_ar": "الجزء A'، المقطع 1 · القسم: القرآن قول رسول كريم (38–43)",
+  "note_ar": "المقطع الأول من الجزء A': ثلاثة مقاطع (38–40 ثلاثي الأعضاء؛ 41–42 مقطعان ثنائيا الأعضاء متوازيان؛ 43 أحادي العضو) (§§165–167). و«رب» حدٌّ ختامي (الآية 43) يقابل الآية 52 (§172). و«رسول كريم» (40) يقابل «رسول ربهم» (10). مرآة مقطع 48–52.",
+  "trans_id": "Aku bersumpah demi yang kamu lihat dan yang tidak kamu lihat: Qur'an ini perkataan utusan yang mulia, dari Tuhan semesta alam (ay. 38–43). (Ringkasan isi — DRAF)",
+  "trans_en": "I swear by what you see and what you do not see: this Qur'an is the word of a noble messenger, from the Lord of the worlds (vv. 38–43). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 8,
+  "ref": "69:44–47",
+  "lab": "A'2",
+  "theme_ar": "الجزء A'، المقطع 2 (المركز) · التهديد الافتراضي ضد النبي (44–47)",
+  "note_ar": "مركز الجزء A': التهديد الافتراضي، ثلاثي الأعضاء ABB' ‏(44–46) + أحادي العضو (47)، والضمير «lui» في 45 و46 و47 يشير إلى «رسول كريم» (40) (§§165–167، §172). و«تهديد (بلاغي!) شديد العنف» (§184). مقطع مركزي بلا مقابل مرآوي. وعبارة «منكم» (47 و49) حدٌّ وسطي بين الجزأين الفرعيين الثاني والثالث من الجزء ‏A' ‏(§172).",
+  "trans_id": "Seandainya ia mengada-adakan perkataan atas Kami, Kami pegang tangan kanannya dan Kami putuskan urat nadinya (ay. 44–47). (Ringkasan isi — DRAF)",
+  "trans_en": "Had he invented sayings against Us, We would have seized him by the right hand and cut his life-artery (vv. 44–47). (Content summary — DRAFT)"
+ },
+ {
+  "model": "haqqahCuypers",
+  "idx": 9,
+  "ref": "69:48–52",
+  "lab": "A'3",
+  "theme_ar": "الجزء A'، المقطع 3 · الختام: تذكرة للمتقين (48–52)",
+  "note_ar": "المقطع الختامي للجزء A' وللسورة. و«التذكرة» (48) تقابل «تذكرة» (12a)؛ و«رب» حدٌّ ختامي (الآية 52) يقابل الآية 43 (§172)؛ و«يكذّبون» (49) تردّد ك-ذ-ب الآية 4. مرآة مقطع 38–43.",
+  "trans_id": "Sungguh Qur'an ini pengingat bagi orang bertakwa; maka sucikanlah nama Tuhanmu Yang Maha Agung (ay. 48–52). (Ringkasan isi — DRAF)",
+  "trans_en": "Truly this Qur'an is a reminder for the God-fearing; so glorify the name of your Lord, the Most Great (vv. 48–52). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muzzammil",
+  "idx": 0,
+  "ref": "73:1–8",
+  "lab": "A",
+  "theme_ar": "A: قيام الليل والترتيل والتبتل — الأمر بقيام الليل والقول الثقيل",
+  "note_ar": "الجانب A: أمر قيام الليل (1–4)، والقول الثقيل (5)، وفضل الليل (6–7)، والذكر والتبتل (8). ومرآته A′ ‏(20): الأمر نفسه مخففًا — فالله يعلم أنهم لا يحصونه، فـ«اقرأوا ما تيسر من القرآن». والحلقة الفرعية داخل A ‏(Islamicneekah/HO): C ‏1–3 ↔ C′ ‏8ب؛ D ‏4 (الترتيل) ↔ D′ ‏8أ (الذكر)؛ E ‏5 (القول الثقيل) ↔ E′ ‏7 (النهار المشغول)؛ والمركز F ‏6 (الليل أشد وطئًا).",
+  "trans_id": "'Wahai orang yang berselimut (Muhammad)! Bangunlah (untuk salat) pada malam hari, kecuali sebagian kecil, (yaitu) separuhnya atau kurang sedikit dari itu, atau lebih dari (separuh) itu. Dan bacalah Al-Qur'an itu dengan perlahan-lahan. Sesungguhnya Kami akan menurunkan perkataan yang berat kepadamu. Sungguh, bangun malam itu lebih kuat (mengisi jiwa) dan (bacaan di waktu itu) lebih berkesan. Sesungguhnya pada siang hari engkau sangat sibuk dengan urusan-urusan yang panjang. Dan sebutlah nama Tuhanmu, dan beribadahlah kepada-Nya dengan sepenuh hati.' (1–8)",
+  "trans_en": "'O you who wraps himself [in clothing], Arise [to pray] the night, except for a little – Half of it – or subtract from it a little Or add to it, and recite the Qur'an with measured recitation. Indeed, We will cast upon you a heavy word. Indeed, the hours of the night are more effective for concurrence [of heart and tongue] and more suitable for words. Indeed, for you by day is prolonged occupation. And remember the name of your Lord and devote yourself to Him with [complete] devotion.' (1–8)"
+ },
+ {
+  "model": "muzzammil",
+  "idx": 1,
+  "ref": "73:9–19",
+  "lab": "B",
+  "theme_ar": "المركز B: التوكل على الله أو مواجهة العاقبة — الصبر ووعيد جهنم وفرعون والسبيل المفتوح",
+  "note_ar": "محور السورة عند Heavenly Order: B ‏9–19 مركزًا (BCTR). والحلقة الفرعية داخل B ‏(Islamicneekah/HO): G ‏9 (رب المشرق والمغرب، فاتخذه وكيلًا) ↔ G′ ‏19 (التذكرة — فمن شاء اتخذ إلى ربه سبيلًا)؛ H ‏10–14 (الصبر، وذر المكذبين، والأنكال والجحيم، والرجفة) ↔ H′ ‏17–18 (اليوم الذي يشيّب الولدان، وانفطار السماء)؛ والمركز I/I′ ‏15–16 (الرسول الشاهد ↔ عصيان فرعون للرسول). تنبيه: SRA 2025 (أسناوي وآخرون) يجعل المركز القطعتين 3–4 (12–19) لا 9–19 — مركزان متنافسان، فلا يُدمجا؛ وانظر بديل SRA في الملف. وQuran Architecture يقسم 1–9 / 10–19 / 20 (الحد 8|9 يختلف عن HO ‏1–8/9–19).",
+  "trans_id": "'Dialah Tuhan timur dan barat, tidak ada tuhan selain Dia, maka jadikanlah Dia sebagai pelindung. Dan bersabarlah (Muhammad) terhadap apa yang mereka katakan dan tinggalkanlah mereka dengan cara yang baik. Dan biarkanlah Aku (yang bertindak) terhadap orang-orang yang mendustakan, orang-orang yang mempunyai kemewahan, dan berilah mereka penangguhan sebentar. Sungguh, di sisi Kami ada belenggu-belenggu (yang berat) dan neraka yang menyala-nyala, dan (ada) makanan yang menyumbat di kerongkongan dan azab yang pedih. (Ingatlah) pada hari (ketika) bumi dan gunung-gunung berguncang keras, dan menjadilah gunung-gunung itu seperti onggokan pasir yang dicurahkan. Sesungguhnya Kami telah mengutus seorang Rasul (Muhammad) kepada kamu sebagai saksi terhadapmu, sebagaimana Kami telah mengutus seorang Rasul kepada Fir'aun. Namun Fir'aun mendurhakai Rasul itu, maka Kami siksa dia dengan siksaan yang berat. Lalu bagaimanakah kamu akan dapat menyelamatkan dirimu jika kamu tetap kafir kepada hari yang menjadikan anak-anak beruban. Langit terbelah pada hari itu. Janji Allah pasti terlaksana. Sungguh, ini adalah peringatan. Barangsiapa menghendaki, niscaya dia mengambil jalan (yang lurus) kepada Tuhannya.' (9–19)",
+  "trans_en": "'[He is] the Lord of the East and the West; there is no deity except Him, so take Him as Disposer of [your] affairs. And be patient over what they say and avoid them with gracious avoidance. And leave Me with [the matter of] the deniers, those of ease [in life], and allow them respite a little. Indeed, with Us [for them] are shackles and burning fire And food that chokes and a painful punishment – On the Day the earth and the mountains will convulse and the mountains will become a heap of sand pouring down. Indeed, We have sent to you a Messenger as a witness upon you just as We sent to Pharaoh a messenger. But Pharaoh disobeyed the messenger, so We seized him with a ruinous seizure. Then how can you fear, if you disbelieve, a Day that will make the children white-haired? The heaven will break apart therefrom; ever is His promise fulfilled. Indeed, this is a reminder, so whoever wills may take to his Lord a way.' (9–19)"
+ },
+ {
+  "model": "muzzammil",
+  "idx": 2,
+  "ref": "73:20",
+  "lab": "A′",
+  "theme_ar": "A′: قيام الليل شاق — والتخفيف من الله: اقرأوا ما تيسر وأقيموا الصلاة وآتوا الزكاة",
+  "note_ar": "مرآة A: الأمر الليلي نفسه مخففًا — فالله يعلم أنهم لا يحصونه. والحلقة الفرعية داخل الآية 20 ‏(Islamicneekah/HO): J ‏20أ (الله يعلم أنهم يقومون) ↔ J′ ‏20ز (استغفروا الله — غفور رحيم)؛ K ‏20ج الأولى (اقرأوا ما تيسر) ↔ K′ ‏20و (الخير تجدونه عند الله)؛ L ‏20د (المرضى والضاربون في الأرض والمجاهدون) ↔ L′ ‏20هـ (الصلاة والزكاة والقرض الحسن)؛ والمركز M ‏(اقرأوا ما تيسر، الثانية). وSRA 2025 يقسّم الآية 20 إلى ثلاث قطع (20أ–ج، 20د، 20هـ–ز) — تقسيم دون مستوى الآية، فلم يُنمذج في النموذج الأولي (التبليط على مستوى الآية الكاملة). وخبر نزول الآية 20 بعد سنة من 1–19 (المودودي؛ ومنهم من يراها مدنية) مسجل مسودة.",
+  "trans_id": "'Sesungguhnya Tuhanmu mengetahui bahwa engkau (Muhammad) berdiri (salat) kurang dari dua pertiga malam, atau seperdua malam atau sepertiganya dan (demikian pula) segolongan dari orang-orang yang bersamamu. Allah menetapkan ukuran malam dan siang. Allah mengetahui bahwa kamu tidak dapat menentukan batas-batas waktu itu, maka Dia memberi keringanan kepadamu. Karena itu bacalah apa yang mudah (bagimu) dari Al-Qur'an. Dia mengetahui bahwa akan ada di antara kamu orang-orang yang sakit, dan yang lain berjalan di bumi mencari sebagian karunia Allah, dan yang lain berperang di jalan Allah, maka bacalah apa yang mudah (bagimu) dari Al-Qur'an dan laksanakanlah salat, tunaikanlah zakat, dan berikanlah pinjaman kepada Allah pinjaman yang baik. Kebaikan apa saja yang kamu perbuat untuk dirimu, niscaya kamu akan memperoleh (balasan)nya di sisi Allah sebagai balasan yang paling baik dan yang paling besar pahalanya. Dan mohonlah ampunan kepada Allah; sungguh, Allah Maha Pengampun, Maha Penyayang.' (20)",
+  "trans_en": "'Indeed, your Lord knows, [O Muhammad], that you stand [in prayer] almost two-thirds of the night or half of it or a third of it, and [so do] a group of those with you. And Allah determines [the extent of] the night and the day. He has known that you [Muslims] will not be able to do it, so He has turned to you in forgiveness, so recite what is easy [for you] of the Qur'an. He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah. So recite what is easy from it and establish prayer and give zakah and loan Allah a goodly loan. And whatever good you put forward for yourselves – you will find it with Allah. It is better and greater in reward. And seek forgiveness of Allah. Indeed, Allah is Forgiving and Merciful.' (20)"
+ },
+ {
+  "model": "muddaththir",
+  "idx": 0,
+  "ref": "74:1–30",
+  "lab": "A",
+  "theme_ar": "الجزء 1 (A): أمر القيام والإنذار وصورة المكذب بالآيات",
+  "note_ar": "طرف A في مخطط AXA′. والروابط الثلاثة بين الأجزاء تبدأ هنا: جذر N-DH-R ‏(أنذر، 2) وسقر (26–27) وكلّا (16، 23) — وكلها تعود في A′.",
+  "trans_id": "Dua sub-bagian konsentris. Sub-bagian 1–15: morceau 1–7 ('wahai orang yang berkemul — bangkitlah, berilah peringatan; agungkan Tuhanmu; sucikan pakaianmu') / 8–10 (sangkakala ditiup — hari yang sulit bagi orang kafir) / 11–15 ('biarkan Aku dengan orang yang Kuciptakan sendiri' — diberi harta dan anak, ia berharap ditambah). Sub-bagian 16–30: morceau 16–23 (kallā — ia mengingkari ayat-ayat Kami; akan Kudaki ia ke pendakian yang berat) / 24–25 (ia berpikir dan menetapkan: 'ini hanya sihir yang dipelajari; ini hanya perkataan manusia') / 26–30 ('akan Kumasukkan ia ke Saqar' — yang tidak menyisakan dan tidak membiarkan; penjaganya sembilan belas).",
+  "trans_en": "Two concentric sub-parts. Sub-part 1–15: morceau 1–7 ('O you who covers himself — arise and warn; magnify your Lord; purify your garments') / 8–10 (the Trumpet is blown — a hard day for the disbelievers) / 11–15 ('leave Me with the one I created alone' — given wealth and sons, he hopes for more). Sub-part 16–30: morceau 16–23 (kallā — he rejected Our signs; I will burden him with a steep ascent) / 24–25 (he thought and determined: 'this is only learned magic; this is only human speech') / 26–30 ('I will cast him into Saqar' — which neither leaves nor spares; its keepers are nineteen)."
+ },
+ {
+  "model": "muddaththir",
+  "idx": 1,
+  "ref": "74:31",
+  "lab": "X",
+  "theme_ar": "المركز X: آية واحدة — عدد 19 فتنة، وسؤال «ماذا أراد الله بهذا مثلًا؟»",
+  "note_ar": "محور السورة: الآية 31. وملاحظة صادقة: هذه الآية إضافة لاحقة (بلاشير: إضافة مدنية 623/624) — ووسم مدنية 623/624 رأي بلاشير (Le Coran، 1949، II، 108) الذي اقتبسه المقال في ص 2، لا اكتشاف كويبرس. وعبارة كويبرس وآخرين أنفسهم (ص 16): «le v. 31 apparaît comme un ajout postérieur au reste de la sourate»، لكنه «tout à fait à sa place» بلاغيًا مركزًا.",
+  "trans_id": "Satu ayat panjang (31a–i) yang di dalamnya tersusun tiga morceau konsentris di sekitar pertanyaan pusatnya (31f–g): «Que veut Dieu par ce symbole ?» — 'apa yang Allah kehendaki dengan perumpamaan (simbol) ini?' Para penjaga neraka adalah malaikat; bilangan mereka (19) menjadi ujian bagi orang kafir, keyakinan bagi ahli kitab, dan tambahan iman bagi orang beriman — dan tidak ada yang mengetahui tentara Tuhanmu selain Dia.",
+  "trans_en": "One long verse (31a–i) within which three concentric morceaux are arranged around its central question (31f–g): 'Que veut Dieu par ce symbole ?' — 'what does Allah intend by this symbol (parable)?' The Fire's keepers are angels; their number (19) is a trial for the disbelievers, certainty for the People of the Book, and added faith for the believers — and none knows your Lord's hosts but He."
+ },
+ {
+  "model": "muddaththir",
+  "idx": 2,
+  "ref": "74:32–56",
+  "lab": "A′",
+  "theme_ar": "الجزء 3 (A′): القسم بالقمر وحوار الجنة وسقر وختم الذكرى",
+  "note_ar": "مرآة A: الروابط الثلاثة تعود — N-DH-R ‏(36: نذر، «نذيرًا للبشر») وسقر (35، 42) وكلّا في افتتاح الجزء (32، ثم 53–54) — وهي قائمة روابط المقال نفسها (ص 16).",
+  "trans_id": "Tiga sub-bagian konsentris 32–37 / 38–53 / 54–56; keseluruhan bagian ini sendiri A–B–X–B′–A′ = 32–37 (kallā — sumpah bulan, malam yang berlalu, subuh yang terang; Saqar 'salah satu bencana yang besar, peringatan (nudhur) bagi manusia') / 38–42 (tiap jiwa tergadai atas usahanya; penghuni surga bertanya tentang orang berdosa: 'apa yang memasukkan kamu ke Saqar?') / 43–47 (pusat bagian: pengakuan penghuni Saqar — kami tidak salat, tidak memberi makan orang miskin, bergumul dalam kebatilan, mendustakan hari pembalasan) / 48–53 (syafaat tidak berguna bagi mereka; mereka berpaling dari peringatan seperti keledai liar yang lari dari singa) / 54–56 (penutup: 'sekali-kali tidak! Sungguh ia adalah peringatan — siapa menghendaki, ia mengambil pelajaran darinya').",
+  "trans_en": "Three concentric sub-parts 32–37 / 38–53 / 54–56; the whole part is itself A–B–X–B′–A′ = 32–37 (kallā — oaths by the moon, the departing night, the bright dawn; Saqar 'one of the greatest calamities, a warning (nudhur) to mankind') / 38–42 (every soul is pledged for what it earned; Paradise's people ask about the criminals: 'what led you into Saqar?') / 43–47 (the part's centre: the confession of Saqar's people — we did not pray, did not feed the poor, indulged in falsehood, denied the Day of Recompense) / 48–53 (intercession avails them nothing; they turn from the reminder like wild donkeys fleeing a lion) / 54–56 (the close: 'no indeed! It is a reminder — whoever wills, takes heed of it')."
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 0,
+  "ref": "74:1–7",
+  "lab": "A1",
+  "theme_ar": "الجزء الفرعي A1، المقطع 1 · الأمر بالقيام والإنذار (1–7)",
+  "note_ar": "المقطع الأول من الجزء الفرعي 1–15. والأمر «قم» (الآية 2، «فأنذر»، الجذر ن-ذ-ر) يقابل «ذرني» (الآية 11) في المقطع الخارجي المقابل؛ وفعل الطمع في الآية 6 يقابل الآية 15.",
+  "trans_id": "Perintah kepada Nabi yang berselimut: bangkit, beri peringatan, agungkan Tuhanmu (ay. 1–7). (Ringkasan isi — DRAF)",
+  "trans_en": "Command to the enwrapped Prophet: rise, warn, magnify your Lord (vv. 1–7). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 1,
+  "ref": "74:8–10",
+  "lab": "A2",
+  "theme_ar": "الجزء الفرعي A1، المقطع 2 (المركز) · النفخ في الصور يوم القيامة (8–10)",
+  "note_ar": "مركز الجزء الفرعي 1–15: يوم القيامة، النفخ في الصور (نُقر في الناقور، الآية 8). مقطع مركزي بلا مقابل مرآوي.",
+  "trans_id": "Bila sangkakala ditiup — hari yang berat bagi orang kafir (ay. 8–10). (Ringkasan isi — DRAF)",
+  "trans_en": "When the trumpet is blown — a hard day for the disbelievers (vv. 8–10). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 2,
+  "ref": "74:11–15",
+  "lab": "A3",
+  "theme_ar": "الجزء الفرعي A1، المقطع 3 · المنعَم عليه ثم يطمع (11–15)",
+  "note_ar": "المقطع الخارجي الثالث من الجزء الفرعي 1–15؛ مرآة 1–7 («ذرني» الآية 11 ↔ «قم» الآية 2؛ «يطمع» الآية 15 ↔ الآية 6). والعضوان الوسطيان الآيتان 15–16 يربطان الجزأين الفرعيين للجزء 1.",
+  "trans_id": "«Biarkan Aku» menghadapi orang yang Kuciptakan sendirian, yang diberi harta dan anak lalu masih tamak (ay. 11–15). (Ringkasan isi — DRAF)",
+  "trans_en": "“Leave Me” to deal with the one I created alone, given wealth and children yet still coveting more (vv. 11–15). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 3,
+  "ref": "74:16–23",
+  "lab": "B1",
+  "theme_ar": "الجزء الفرعي A2، المقطع 1 · معاند آيات الله (16–23)",
+  "note_ar": "المقطع الأول من الجزء الفرعي 16–30؛ مفتتح بـ«كلّا» (الآية 16) — وهي إحدى الكلّات الأربع التي تعلّم بداية/نهاية الأجزاء الفرعية للأجزاء الخارجية. مرآة 26–30.",
+  "trans_id": "Sekali-kali tidak: ia menentang ayat-ayat Kami, lalu berpikir dan menetapkan (ay. 16–23). (Ringkasan isi — DRAF)",
+  "trans_en": "No indeed: he opposed Our signs, then pondered and decided (vv. 16–23). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 4,
+  "ref": "74:24–25",
+  "lab": "B2",
+  "theme_ar": "الجزء الفرعي A2، المقطع 2 (المركز) · قول الكافر: «إن هذا إلا سحر يؤثر» (24–25)",
+  "note_ar": "مركز الجزء الفرعي 16–30: قول الكافر — «اقتباس في المركز» (القانون الخامس للوند). و«بشر» (الآية 25) تربط أجزاء السورة الثلاثة (25، 29 / 31k / 36).",
+  "trans_id": "Ia berkata: ini tidak lain sihir yang dipelajari, dan tidak lain perkataan manusia (ay. 24–25). (Ringkasan isi — DRAF)",
+  "trans_en": "He said: this is nothing but sorcery handed down, the word of a human being (vv. 24–25). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 5,
+  "ref": "74:26–30",
+  "lab": "B3",
+  "theme_ar": "الجزء الفرعي A2، المقطع 3 · سقر وتسعة عشر عليها (26–30)",
+  "note_ar": "المقطع الخارجي الثالث من الجزء الفرعي 16–30؛ مرآة 16–23. وسؤال الآية 27 نقطة تحوّل؛ و«سقر» حدٌّ وسطي (26، 27 / 35، 42)؛ والآية 30 «عليها تسعة عشر» — العدد الذي يصير لغز الآية المركزية 31.",
+  "trans_id": "Aku akan memasukkannya ke Saqar — di atasnya sembilan belas (ay. 26–30). (Ringkasan isi — DRAF)",
+  "trans_en": "I shall cast him into Saqar — over it are nineteen (vv. 26–30). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 6,
+  "ref": "74:31",
+  "lab": "X",
+  "theme_ar": "مركز السورة · الآية 31: تسعة عشر ملائكة أصحاب النار (31)",
+  "note_ar": "مركز السورة كلها ‏(pivotIndex 6). ثلاثة مقاطع متحدة المركز حول السؤال المركزي «ماذا أراد الله بهذا مثلًا؟» (31g). و«ملائكة» (31a) / «البشر» (31k) تؤطران؛ و«أصحاب النار» (a) / «جنود ربك» (j)؛ وثلاثة ألفاظ تشير إلى التسعة عشر (31b، g، k). وهذه الآية «تبدو إضافة لاحقة» شكلًا وموضوعًا (بلاشير: إضافة مدنية مؤرخة 623/624)، لكنها بلاغيًا «في مكانها تمامًا» — ولغزها: حكمة الله التي لا تُدرك، سرّ العدد 19.",
+  "trans_id": "Penjaga Neraka hanyalah malaikat; bilangan mereka ujian bagi orang kafir, keyakinan bagi Ahli Kitab dan orang beriman — «Apakah yang Allah maksud dengan perumpamaan ini?» (ay. 31). (Ringkasan isi — DRAF)",
+  "trans_en": "The Fire's guardians are only angels; their number is a trial for the disbelievers, certainty for the People of the Book and the believers — “What does God mean by this parable?” (v. 31). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 7,
+  "ref": "74:32–37",
+  "lab": "C1",
+  "theme_ar": "الجزء الفرعي A'1 · القسم بالقمر والإنذار بـ«إحدى الكبر» (32–37)",
+  "note_ar": "الجزء الفرعي الأول من الجزء 3: مقطع واحد، ثلاثة مقاطع فرعية، صيغة ABB' (أقسام 32–34؛ إنذار 35–37 / المخاطبون 37a–b، والحد الوسطي «لِـ»)، مفتتح بـ«كلّا» (الآية 32). و«نذيرًا» (الآية 36، الجذر ن-ذ-ر) تردّد «أنذر» (الآية 2). مرآة الجزء الفرعي 54–56.",
+  "trans_id": "Demi bulan — sungguh Neraka salah satu yang terbesar, peringatan bagi manusia (ay. 32–37). (Ringkasan isi — DRAF)",
+  "trans_en": "By the moon — truly the Fire is one of the greatest, a warning to humankind (vv. 32–37). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 8,
+  "ref": "74:38–42",
+  "lab": "C2a",
+  "theme_ar": "الجزء الفرعي A'2، المقطع 1 · كل نفس بما كسبت رهينة (38–42)",
+  "note_ar": "المقطع الأول من الجزء الفرعي 38–53. مفتتح بعضو مرادف لمقطع 48 («المسؤولية»): الآية 38 / الآية 48. و«سقر» تُذكر ثانية (الآية 42) — حدٌّ وسطي مع 26–27. مرآة مقطع 48–53.",
+  "trans_id": "Tiap jiwa tergadai oleh apa yang dikerjakannya — kecuali golongan kanan, yang bertanya tentang para pendosa (ay. 38–42). (Ringkasan isi — DRAF)",
+  "trans_en": "Every soul is held in pledge by what it earned — except the companions of the right, who ask about the sinners (vv. 38–42). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 9,
+  "ref": "74:43–47",
+  "lab": "C2b",
+  "theme_ar": "الجزء الفرعي A'2، المقطع 2 (المركز) · اعتراف المجرمين (43–47)",
+  "note_ar": "مركز الجزء الفرعي 38–53: اعتراف المجرمين اقتباسًا (43–47) — أحد الاقتباسات الثلاثة في مراكز الأجزاء الفرعية لهذه السورة (24–25؛ 42–47؛ مركز الجزء الأوسط). مقطع مركزي بلا مقابل مرآوي.",
+  "trans_id": "Mereka menjawab: kami dahulu bukan orang yang salat, tidak memberi makan orang miskin, dan mendustakan Hari Pembalasan (ay. 43–47). (Ringkasan isi — DRAF)",
+  "trans_en": "They answer: we were not among those who prayed, we did not feed the poor, and we denied the Day of Recompense (vv. 43–47). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 10,
+  "ref": "74:48–53",
+  "lab": "C2c",
+  "theme_ar": "الجزء الفرعي A'2، المقطع 3 · الشفاعة لا تنفع؛ حمر مستنفرة فرّت من قسورة (48–53)",
+  "note_ar": "المقطع الأخير من الجزء الفرعي 38–53، وهو نفسه متحد المركز (48؛ 49–51؛ 52–53)، ومركزه مثل الحمر المستنفرة الفرّارة من قسورة. مفتتح بعضو مرادف لمقطع 38 (المسؤولية). ومختوم بـ«كلّا» (الآية 53) — وهي إحدى الكلّات الأربع التي تعلّم الأجزاء الفرعية. مرآة مقطع 38–42.",
+  "trans_id": "Syafaat para pemberi syafaat tak berguna bagi mereka; mereka berpaling seperti keledai liar lari dari singa (ay. 48–53). (Ringkasan isi — DRAF)",
+  "trans_en": "The intercession of intercessors will not benefit them; they turn away like wild onagers fleeing a lion (vv. 48–53). (Content summary — DRAFT)"
+ },
+ {
+  "model": "muddaththirCuypers",
+  "idx": 11,
+  "ref": "74:54–56",
+  "lab": "C3",
+  "theme_ar": "الجزء الفرعي A'3 · الختام: التذكرة والمشيئة ومغفرة الله (54–56)",
+  "note_ar": "الجزء الفرعي الأخير من الجزء 3: ثلاثة مقاطع فرعية تربطها حدود وسطية («يتذكر» 55/56؛ «يشاء» 55/56b؛ «الله»/«هو» 56b/56c)؛ والمقطع الفرعي الأخير هو الخاتمة اللاهوتية. مفتتح بـ«كلّا» (الآية 54). مرآة الجزء الفرعي 32–37.",
+  "trans_id": "Sungguh ini peringatan — siapa menghendaki mengambil pelajaran; hanya Allah yang berhak ditakuti dan mengampuni (ay. 54–56). (Ringkasan isi — DRAF)",
+  "trans_en": "Truly this is a reminder — whoever wills may take heed; only God is worthy of fear and of forgiveness (vv. 54–56). (Content summary — DRAFT)"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 0,
+  "ref": "75:1–6",
+  "lab": "A",
+  "theme_ar": "A: القسم بيوم القيامة والنفس اللوامة — «أيحسب الإنسان ألن نجمع عظامه؟»",
+  "note_ar": "الجانب A: قسمان (1–2)، ودفع «أيحسب» (3–4: البنان)، ودافع المعصية وسؤال «متى؟» (5–6). ومرآته A′ ‏(36–40): «أيحسب» تعود (36)، والخلق من النطفة والعلقة (37–39)، والسؤال الخاتم (40).",
+  "trans_id": "'Aku bersumpah demi hari Kiamat, dan Aku bersumpah demi jiwa yang selalu menyesali (dirinya sendiri). Apakah manusia mengira, bahwa Kami tidak akan mengumpulkan (kembali) tulang-belulangnya? (Bahkan) Kami mampu menyusun (kembali) jari-jemarinya dengan sempurna. Tetapi manusia hendak membuat maksiat terus-menerus. Dia bertanya, 'Kapankah hari Kiamat itu?' (1–6)",
+  "trans_en": "'I swear by the Day of Resurrection And I swear by the reproaching soul [to the certainty of resurrection]. Does man think that We will not assemble his bones? Yes. [We are] Able [even] to proportion his fingertips. But man desires to continue in sin. He asks, 'When is the Day of Resurrection?' (1–6)"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 1,
+  "ref": "75:7–15",
+  "lab": "B",
+  "theme_ar": "B: اليوم — البصر يبرق، والقمر يخسف، والشمس والقمر يُجمعان؛ ولا مفر",
+  "note_ar": "الجانب B: الزلزال الكوني (7–9)، و«أين المفر؟» (10)، و«كلا لا وزر» (11)، و«إلى ربك المستقر» (12)، والإنسان شاهد على نفسه (13–15). ومرآته B′ ‏(22–35): طائفتا الوجوه (22–25) + السكرات (26–30) مختومة بـ«إلى ربك المساق» (30) + صورة المكذب (31–35).",
+  "trans_id": "'Maka apabila mata terbelalak (ketakutan), dan bulan pun telah hilang cahayanya, dan matahari dan bulan dikumpulkan, pada hari itu manusia berkata, 'Ke mana tempat lari?' Sekali-kali tidak! Tidak ada tempat berlindung! Hanya kepada Tuhanmu sajalah pada hari itu tempat kembali. Pada hari itu diberitakan kepada manusia apa yang telah dikerjakannya dan apa yang dilalaikannya. Bahkan manusia menjadi saksi atas dirinya sendiri, dan dia tidak dapat mengemukakan alasannya.' (7–15)",
+  "trans_en": "'So when vision is dazzled And the moon darkens And the sun and the moon are joined, Man will say on that Day, 'Where is the [place of] escape?' No! There is no refuge. To your Lord, that Day, is the [place of] permanence. Man will be informed that Day of what he sent ahead and kept back. Rather, man, against himself, will be a witness, Even if he presents his excuses.' (7–15)"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 2,
+  "ref": "75:16–19",
+  "lab": "C",
+  "theme_ar": "C: لا تحرك به لسانك لتعجل به — جمعه وقرآنه وبيانه علينا",
+  "note_ar": "المحور (الزوج C/C′): «لا تعجل» (16–19) ↔ «تحبون العاجلة» (20–21) — الجذر نفسه ع-ج-ل بمخاطبين مختلفين: عجلة النبي في تلقي الوحي مقابل حب الإنسان للدنيا. وQuran Architecture يؤكد الجذر المشترك «دون مساواة» بين العجلتين؛ فلا تساوِ بينهما. وAyahGuide يسمي 16–19 «استطرادًا» و«مفصلًا بنيويًّا» بين الكلي (الكوني) والجزئي (الموت).",
+  "trans_id": "'Janganlah engkau (Muhammad) gerakkan lidahmu (untuk membaca Al-Qur'an) karena hendak cepat-cepat (menguasai)nya. Sesungguhnya Kami yang akan mengumpulkannya (di dadamu) dan membacakannya. Apabila Kami telah selesai membacakannya maka ikutilah bacaannya itu. Kemudian sesungguhnya Kami yang akan menjelaskannya.' (16–19)",
+  "trans_en": "'Move not your tongue with it, [O Muhammad], to hasten with it [i.e., recitation of the Qur'an]. Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation. So when We have recited it [through Gabriel], then follow its recitation. Then upon Us is its clarification [to you].' (16–19)"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 3,
+  "ref": "75:20–21",
+  "lab": "C′",
+  "theme_ar": "C′: تحبون العاجلة وتذرون الآخرة",
+  "note_ar": "شريك المحور C: «كلا بل تحبون العاجلة» (20) — ويجاب بـ«وتذرون الآخرة» (21). والحد 21|22 من HO: فـQuran Architecture يجمع 20–25 في مرحلة واحدة (طائفتا الوجوه)، ففصل C′/B′ عند 21|22 من HO وحدها — والتحقق البصري من مخطط HO تمّ 2026-12-01 وبقي هذا الحد من HO وحدها.",
+  "trans_id": "'Sekali-kali tidak! Bahkan kamu (manusia) mencintai kehidupan dunia, dan meninggalkan (kehidupan) akhirat.' (20–21)",
+  "trans_en": "'No! But you love the immediate And leave the Hereafter.' (20–21)"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 4,
+  "ref": "75:22–35",
+  "lab": "B′",
+  "theme_ar": "B′: وجوه ناضرة إلى ربها ناظرة / وجوه باسرة — ثم سكرات الموت، ثم المكذب المختال والويل",
+  "note_ar": "مرآة B: الوجوه (22–25) ثم الموت (26–30: «كلا» الثالثة، 26؛ و«إلى ربك المساق»، 30) ثم صورة المكذب (31–35: لا تصديق ولا صلاة واختيال؛ والويل المزدوج 34–35). وتصحيح المخطط 2026-12-01: الآيات 31–35 صارت في B′ لا في A′ — فالحد القديم 30|31 كان إعادة بناء نثرية صححها المخطط؛ والحد الجديد 35|36 يوافق Quran Architecture (المرحلتان 31–35 / 36–40). وهذه B′ تمتد الآن على ثلاث مراحل عند QA ‏(20–25 جزئيًّا + 26–30 + 31–35).",
+  "trans_id": "‘Wajah-wajah (orang mukmin) pada hari itu berseri-seri. Kepada Tuhanmulah mereka melihat. Dan wajah-wajah (orang kafir) pada hari itu muram, mereka yakin bahwa akan ditimpakan kepadanya malapetaka yang sangat dahsyat. Sekali-kali tidak! Apabila (nyawa) telah sampai ke kerongkongan, dan dikatakan (kepadanya), 'Siapa yang dapat menyembuhkan?' Dan dia yakin bahwa itulah waktu perpisahan (dengan dunia), dan bertautlah betis (kiri) dengan betis (kanan), kepada Tuhanmulah pada hari itu (manusia) dihalau. Karena dia (dahulu) tidak mau membenarkan (Al-Qur'an dan Rasul) dan tidak mau melaksanakan salat, tetapi dia mendustakan (Rasul) dan berpaling (dari kebenaran), kemudian dia pergi kepada keluarganya dengan sombong. Celakalah kamu! Maka celakalah! Sekali lagi, celakalah kamu (manusia)! Maka celakalah!' (22–35) [Terjemahan ID DRAF — diiris ulang dari terjemahan model saat ini (Kemenag 2019), belum diverifikasi ke cetakan resmi.]",
+  "trans_en": "‘[Some] faces, that Day, will be radiant, Looking at their Lord. And [some] faces, that Day, will be contorted, Expecting that there will be done to them [something] backbreaking. No! When the soul has reached the collar bones And it is said, 'Who will cure [him]?' And he [the dying one] is certain that it is the [time of] separation And the leg is wound about the leg, To your Lord, that Day, will be the procession. And he [the disbeliever] had not believed, nor had he prayed. But [instead], he denied and turned away. And then he went to his people, swaggering [in pride]. Woe to you, and woe! Then woe to you, and woe!' (22–35) [EN translation DRAFT — re-sliced from the current model’s translation (Saheeh International), not yet verified against the official print.]"
+ },
+ {
+  "model": "qiyamah",
+  "idx": 5,
+  "ref": "75:36–40",
+  "lab": "A′",
+  "theme_ar": "A′: «أيحسب الإنسان أن يترك سدى؟» — والخلق الأول دليلًا",
+  "note_ar": "مرآة A: «أيحسب» الثانية (36) ثم دليل الخلق (37–40: النطفة والعلقة والزوجان الذكر والأنثى والقدرة على إحياء الموتى). وتصحيح المخطط 2026-12-01: صورة المكذب 31–35 صارت في B′؛ وA′ ‏36–40 فقط — وهذه A′ تحوي آية مركز SRA ‏36 (توافق جزئي مع صيغة qiyamahSRA، لا اتفاق تقسيم: فالقطعة 6 عند SRA ‏= 34–40). والآيات 36–40 تُغلق المرآة بسؤال على صيغة الآية 3 نفسها — والسيوطي: السورة تُختم بمثل ما افتُتحت به (إحياء الموتى).",
+  "trans_id": "‘Apakah manusia mengira, bahwa dia akan dibiarkan begitu saja (tanpa pertanggungjawaban)? Bukankah dia dahulu setetes mani yang ditumpahkan (ke dalam rahim)? Kemudian (mani itu) menjadi segumpal darah, lalu Allah menciptakannya, dan menyempurnakannya, lalu Dia menjadikan darinya sepasang laki-laki dan perempuan. Bukankah (Allah yang berbuat) demikian berkuasa (pula) menghidupkan orang mati?' (36–40) [Terjemahan ID DRAF — diiris ulang dari terjemahan model saat ini (Kemenag 2019), belum diverifikasi ke cetakan resmi.]",
+  "trans_en": "‘Does man think that he will be left neglected? Had he not been a sperm from semen emitted? Then he was a clinging clot, and [Allah] created [his form] and proportioned [him] And made of him two mates, the male and the female. Is not that [Creator] Able to give life to the dead?' (36–40) [EN translation DRAFT — re-sliced from the current model’s translation (Saheeh International), not yet verified against the official print.]"
+ },
+ {
+  "model": "insan",
+  "idx": 0,
+  "ref": "76:1–4",
+  "lab": "A",
+  "theme_ar": "A: الإنسان من العدم — خُلق من نطفة أمشاج، وهُدي السبيل: شاكر أو كفور؛ والسلاسل والأغلال والسعير للكافرين",
+  "note_ar": "الجانب A: «هل أتى» (1)، و«خلقنا — لنبتليه — فجعلناه» (2)، و«هديناه السبيل — شاكرًا أو كفورًا» (3)، و«سلاسل وأغلالًا وسعيرًا» (4). ومرآته A′ ‏(23–31): «نزلنا القرآن» (23)، والسبيل نفسه يُتخذ الآن (29: «فمن شاء اتخذ إلى ربه سبيلًا»)، و«خلقناهم» (28) تردد «خلقنا» (2)، وخاتمة الرحمة/العذاب (31) تردد الآية 4.",
+  "trans_id": "'Bukankah telah datang atas manusia satu waktu dari masa, sedang dia ketika itu belum merupakan sesuatu yang dapat disebut? Sungguh, Kami telah menciptakan manusia dari setetes mani yang bercampur (benih laki-laki dengan perempuan) yang Kami hendak mengujinya (dengan perintah dan larangan), karena itu Kami jadikan dia mendengar dan melihat. Sungguh, Kami telah menunjukkan kepadanya jalan yang lurus; ada yang bersyukur dan ada pula yang kufur. Sungguh, Kami telah menyediakan bagi orang-orang kafir rantai, belenggu dan neraka yang menyala-nyala.' (1–4)",
+  "trans_en": "'Has there [not] come upon man a period of time when he was not a thing [even] mentioned? Indeed, We created man from a sperm-drop mixture that We may try him; and We made him hearing and seeing. Indeed, We guided him to the way, be he grateful or be he ungrateful. Indeed, We have prepared for the disbelievers chains and shackles and a blaze.' (1–4)"
+ },
+ {
+  "model": "insan",
+  "idx": 1,
+  "ref": "76:5–6",
+  "lab": "B",
+  "theme_ar": "B: الجزاء العام للأبرار — الشرب من عين الكافور",
+  "note_ar": "الجانب B: الكأس والكافور (5)، والعين يفجرونها (6). ومرآته B′ ‏(11–22): الكأس الثانية بالزنجبيل (17)، وعين سلسبيل (18)، و«سقاهم ربهم» (21) — والله نفسه يسقيهم.",
+  "trans_id": "'Sungguh, orang-orang yang berbuat kebajikan akan minum dari gelas (berisi minuman) yang campurannya adalah air kafur, (yaitu) mata air (dalam surga) yang dari padanya hamba-hamba Allah minum, yang mereka dapat mengalirkannya dengan sebaik-baiknya.' (5–6)",
+  "trans_en": "'Indeed, the righteous will drink from a cup [of wine] whose mixture is of Kafur, A spring of which the [righteous] servants of Allah will drink; they will make it gush forth in force [and abundance].' (5–6)"
+ },
+ {
+  "model": "insan",
+  "idx": 2,
+  "ref": "76:7–10",
+  "lab": "C",
+  "theme_ar": "المركز C: صفات الأبرار — الوفاء بالنذر، وخوف اليوم، وإطعام المسكين واليتيم والأسير لوجه الله وحده",
+  "note_ar": "محور السورة عند Heavenly Order: صفات الأبرار (7–10) — النذر، وخوف اليوم، وإطعام الفئات الثلاث دون انتظار جزاء أو شكر. والحد 6|7 من HO: فـQuran Architecture يجمع 5–10 في مرحلة واحدة (العين الموعودة ← الأعمال)، ففصل B/C عند 6|7 من HO وحدها — والتحقق البصري من مخطط HO تمّ 2026-12-01 وتأكد هذا الحد من المخطط.",
+  "trans_id": "'Mereka memenuhi nazar dan takut akan suatu hari yang azabnya merata di mana-mana. Dan mereka memberikan makanan yang disukainya kepada orang miskin, anak yatim dan orang yang ditawan, (sambil berkata), 'Sesungguhnya kami memberi makanan kepadamu hanyalah karena mengharapkan keridaan Allah, kami tidak mengharap balasan dan ucapan terima kasih dari kamu. Sungguh, kami takut akan (azab) Tuhan kami pada suatu hari (yang di hari itu) orang-orang bermuka masam penuh kesulitan.' (7–10)",
+  "trans_en": "'They [are those who] fulfill [their] vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive, [Saying], 'We feed you only for the countenance of Allah. We wish not from you reward or gratitude. Indeed, We fear from our Lord a Day austere and distressful.' (7–10)"
+ },
+ {
+  "model": "insan",
+  "idx": 3,
+  "ref": "76:11–22",
+  "lab": "B′",
+  "theme_ar": "B′: الجزاء المفصل للأبرار — الحرير، وآنية الفضة، وسلسبيل، والولدان المخلدون، والملك الكبير؛ والله نفسه يسقيهم",
+  "note_ar": "مرآة B: الجزاء المفصل 11–22. والحلقة الفرعية داخل B′ ‏(HO Substack؛ والنطاقات مستنتجة من اقتباسات النثر): B1/B1′ «جزاهم» (12) ↔ «جزاءً لكم» (22)؛ B2/B2′ الثياب والأرائك والمناخ والظلال والثمار (13–14) ↔ النعيم والملك الكبير والحرير وأساور الفضة (20–21)؛ والمركز B3/B3′ «يُطاف عليهم» (15–16) ↔ «يطوف عليهم ولدان» (19). وهذه الحلقة الفرعية مسجلة، لا نموذجًا مستقلًا.",
+  "trans_id": "'Maka Allah memelihara mereka dari kesusahan hari itu, dan memberikan kepada mereka keceriaan dan kegembiraan. Dan Dia memberi balasan kepada mereka karena kesabarannya (berupa) surga dan (pakaian) sutera. Di sana mereka duduk bersandar di atas dipan, mereka tidak melihat (merasakan teriknya) matahari dan tidak pula dingin yang berlebihan. Dan naungan (pohon-pohon surga itu) dekat di atas mereka dan buahnya dimudahkan memetiknya semudah-mudahnya. Dan diedarkan kepada mereka bejana-bejana dari perak dan piala-piala yang bening laksana kaca, (yaitu) kaca-kaca (yang terbuat) dari perak yang telah diukur mereka dengan sebaik-baiknya. Dan di sana mereka diberi segelas minuman yang campurannya adalah jahe. (Yang didatangkan dari) sebuah mata air (di surga) yang dinamakan Salsabil. Dan mereka dikelilingi oleh para pemuda-pemuda yang tetap muda. Apabila kamu melihatnya, kamu akan mengira mereka itu mutiara yang bertaburan. Dan apabila kamu melihat (keadaan) di sana (surga), niscaya kamu akan melihat berbagai macam kenikmatan dan kerajaan yang besar. Mereka memakai pakaian sutera halus yang hijau dan sutera tebal dan dipakaikan kepada mereka gelang terbuat dari perak, dan Tuhan memberikan kepada mereka minuman yang bersih (dan suci). Inilah balasan untukmu, dan segala usahamu diterima dan diakui (Allah).' (11–22)",
+  "trans_en": "'So Allah will protect them from the evil of that Day, and give them radiance and happiness And will reward them for what they patiently endured [with] a garden [in Paradise] and silk [garments]. [They will be] reclining therein on adorned couches. They will not see therein any [burning] sun or [freezing] cold. And near above them are its shades, and its [fruit] to be picked will be lowered in compliance. And there will be circulated among them vessels of silver and cups having been [created] clear [as] glass, Clear glasses [made] from silver of which they have determined the measure. And they will be given to drink a cup [of wine] whose mixture is of ginger [From] a fountain within Paradise named Salsabil. There will circulate among them young boys made eternal. When you see them, you would think them [as] scattered pearls. And when you look there [in Paradise], you will see pleasure and great dominion. Upon them [i.e., the inhabitants] will be green garments of fine silk and brocade. And they will be adorned with bracelets of silver, and their Lord will give them a purifying drink. [And it will be said], 'Indeed, this is for you a reward, and your effort has been appreciated.' (11–22)"
+ },
+ {
+  "model": "insan",
+  "idx": 4,
+  "ref": "76:23–31",
+  "lab": "A′",
+  "theme_ar": "A′: اتبع القرآن — فمن شاء اتخذ سبيلًا؛ والله يُدخل من يشاء في رحمته؛ والعذاب الأليم للظالمين",
+  "note_ar": "مرآة A: أمرا الصبر والذكر (23–26)، وحب العاجلة (27) مقابل اليوم الثقيل المتروك، و«خلقناهم» (28)، والتذكرة والسبيل (29–30)، والرحمة/العذاب (31). وAyahGuide يقسم 1–3 / 4–22 / 23–26 / 27–31 (بلا دعوى حلقة)؛ وQuran Architecture ‏1–22 / 23–31.",
+  "trans_id": "'Sesungguhnya Kamilah yang menurunkan Al-Qur'an kepadamu (Muhammad) secara berangsur-angsur. Maka bersabarlah untuk (melaksanakan) ketetapan Tuhanmu, dan janganlah engkau ikuti orang yang berdosa dan orang yang kafir di antara mereka. Dan sebutlah nama Tuhanmu pada (waktu) pagi dan petang. Dan pada sebagian dari malam, maka bersujudlah kepada-Nya dan bertasbihlah kepada-Nya pada bagian yang panjang di malam hari. Sesungguhnya mereka (orang kafir) itu mencintai kehidupan (dunia) yang segera dan meninggalkan hari yang berat (di belakangnya). Kami telah menciptakan mereka dan menguatkan persendian tubuh mereka. Apabila Kami menghendaki, Kami dapat mengganti (mereka) dengan yang serupa. Sesungguhnya (ayat-ayat) ini adalah suatu peringatan, maka barangsiapa menghendaki (kebaikan bagi dirinya) tentu dia mengambil jalan menuju Tuhannya. Tetapi kamu tidak mampu (menempuh jalan itu) kecuali apabila dikehendaki Allah. Sungguh, Allah adalah Maha Mengetahui, Maha Bijaksana. Dia memasukkan siapa pun yang Dia kehendaki ke dalam rahmat-Nya (surga). Adapun bagi orang-orang zalim disediakan-Nya azab yang pedih.' (23–31)",
+  "trans_en": "'Indeed, it is We who have sent down to you, [O Muhammad], the Qur'an progressively. So be patient for the decision of your Lord and do not obey from among them a sinner or ungrateful [disbeliever]. And remember the name of your Lord morning and evening And during the night prostrate to Him and exalt [Him] a long [part of the] night. Indeed, these [disbelievers] love the immediate and leave behind them a grave Day. We have created them and strengthened their forms, and when We will, We can change their likenesses with [complete] alteration. Indeed, this is a reminder, so he who wills may take to his Lord a way. And you do not will except that Allah wills. Indeed, Allah is ever Knowing and Wise. He admits whom He wills into His mercy; but the wrongdoers – He has prepared for them a painful punishment.' (23–31)"
+ },
+ {
+  "model": "buruj",
+  "idx": 0,
+  "ref": "85:1–3",
+  "lab": "A",
+  "theme_ar": "A: ثلاثة أقسام — السماء ذات البروج واليوم الموعود وشاهد ومشهود",
+  "note_ar": "طرف A في مخطط ABC/x/C′B′A′. وموضوع الشهادة يُفتتح هنا (شاهد ومشهود، 3) ويُختم عند مقطع C ‏(9ب: «والله على كل شيء شهيد»).",
+  "trans_id": "'Demi langit yang mempunyai gugusan bintang, demi Hari yang dijanjikan, demi yang menyaksikan dan yang disaksikan' (1–3) — tiga sumpah pembuka surah.",
+  "trans_en": "'By the heaven of the constellations, by the Promised Day, by the witness and the witnessed' (1–3) — the surah's three opening oaths."
+ },
+ {
+  "model": "buruj",
+  "idx": 1,
+  "ref": "85:4–7",
+  "lab": "B",
+  "theme_ar": "B: أصحاب الأخدود — خندق النار ذات الوقود والمؤمنون يُحرقون",
+  "note_ar": "طرف B: جريمة تاريخية ضد المؤمنين في الأرض. ومرآته B′ ‏(17–18) تعود إلى النمط نفسه في التاريخ: فرعون وثمود.",
+  "trans_id": "'Terlaknatlah para pembuat parit — api yang mempunyai bahan bakar' (4–5); mereka duduk di sekitarnya (6) dan menyaksikan apa yang mereka perbuat terhadap orang beriman (7).",
+  "trans_en": "'Cursed be the makers of the trench — the fire full of fuel' (4–5); they sat around it (6), witnessing what they did to the believers (7)."
+ },
+ {
+  "model": "buruj",
+  "idx": 2,
+  "ref": "85:8–9",
+  "lab": "C",
+  "theme_ar": "C: العقيدة — ما نقموا منهم إلا أن يؤمنوا بالله العزيز الحميد",
+  "note_ar": "طرف C يختم A على مستوى السورة (1–9). والجملة 9ب — «Dieu est de toute chose témoin» — هي المفصل إلى المركز: شهادة الله على جريمة الأخدود تمهّد للحكم الأخروي في x.",
+  "trans_id": "'Dan mereka tidak membenci orang beriman kecuali karena mereka beriman kepada Allah Yang Mahaperkasa lagi Maha Terpuji, yang mempunyai kerajaan langit dan bumi' (8–9a); klausul penutup bagian pertama: 'dan Allah Maha Menyaksikan segala sesuatu' (9b).",
+  "trans_en": "'And they resented the believers only because they believed in Allah, the Exalted in Might, the Praiseworthy, to whom belongs the dominion of the heavens and the earth' (8–9a); the first part's closing clause: 'and Allah is witness over all things' (9b)."
+ },
+ {
+  "model": "buruj",
+  "idx": 3,
+  "ref": "85:10–11",
+  "lab": "x",
+  "theme_ar": "المركز x: مقابلة المصيرين — عذاب جهنم والحريق وجنات تجري من تحتها الأنهار، «le grand succès»",
+  "note_ar": "محور السورة عند كويبرس: المقابلة الأخروية 10–11. والنقد التاريخي (بلاشير/نويفيرت) عدّ هاتين الآيتين إقحامًا لطولهما وانحراف قافيتهما؛ ويجيب كويبرس (ص 34، 39) بأنهما تؤديان دور المركز المتحد تمامًا وتسلّمان الحكم الأخروي — مفتاح فهم السورة كلها.",
+  "trans_id": "Ayat 10: 'sungguh orang yang membakar orang beriman laki-laki dan perempuan lalu tidak bertobat — bagi mereka azab Jahannam dan azab pembakaran.' Ayat 11: 'sungguh orang yang beriman dan beramal saleh — bagi mereka surga yang mengalir di bawahnya sungai-sungai; itulah kemenangan yang besar (al-fawz al-kabīr) — «le grand succès».'",
+  "trans_en": "Verse 10: 'indeed those who persecuted the believing men and women and then did not repent — for them is Jahannam's punishment and the punishment of burning.' Verse 11: 'indeed those who believe and do righteous deeds — for them are gardens beneath which rivers flow; that is the great success (al-fawz al-kabīr) — 'le grand succès'.'"
+ },
+ {
+  "model": "buruj",
+  "idx": 4,
+  "ref": "85:12–16",
+  "lab": "C′",
+  "theme_ar": "C′: بطش ربك شديد — هو يبدئ ويعيد، الغفور الودود، ذو العرش",
+  "note_ar": "مرآة C: عقيدة C (العزيز الحميد، مالك السماوات والأرض) جوابها سلسلة الأسماء والقدرة هنا. وهذه الكتلة أيضًا افتتاح النمط المتحد الداخلي للجزء الثالث (12–16 / 17–18 / 19–22). وملاحظة صيغة: AyahGuide يضع مركز السورة في هذه الكتلة (الودود) — صيغة مسودة مدوّنة في ملاحظة النموذج، لا جزء من مخطط كويبرس.",
+  "trans_id": "'Sungguh siksa Tuhanmu sangat keras' (12); 'Dialah yang memulai (penciptaan) dan mengulanginya' (13); 'Dia Maha Pengampun lagi Maha Pengasih (al-Wadud)' (14); 'Penguasa Arasy yang Mahamulia' (15); 'Mahakuasa berbuat apa yang Dia kehendaki' (16).",
+  "trans_en": "'Indeed your Lord's grip is most severe' (12); 'it is He who originates and repeats' (13); 'He is the All-Forgiving, the Most Loving (al-Wadud)' (14); 'Lord of the glorious Throne' (15); 'Doer of what He intends' (16)."
+ },
+ {
+  "model": "buruj",
+  "idx": 5,
+  "ref": "85:17–18",
+  "lab": "B′",
+  "theme_ar": "B′: «هل أتاك حديث الجنود — فرعون وثمود؟»",
+  "note_ar": "مرآة B: نمط الأخدود (B) يُقرأ من جديد عبر نظامين تاريخيين؛ وسؤال «هل أتاك» هو العلامة البلاغية لهذا المقطع عند كويبرس.",
+  "trans_id": "'Sudahkah sampai kepadamu cerita tentang para tentara — Fir'aun dan Tsamud?' (17–18) — dua contoh historis kekuasaan yang binasa.",
+  "trans_en": "'Has there reached you the story of the soldiers — Pharaoh and Thamud?' (17–18) — two historical examples of perished power."
+ },
+ {
+  "model": "buruj",
+  "idx": 6,
+  "ref": "85:19–22",
+  "lab": "A′",
+  "theme_ar": "A′: الكفار في تكذيب والله محيط — قرآن مجيد في لوح محفوظ",
+  "note_ar": "مرآة A: قسم السماء ذات البروج (A) مختوم باللوح المحفوظ — وحي محفوظ في السماء؛ والتكذيب يختم السورة كما افتتحتها الشهادة.",
+  "trans_id": "'Bahkan orang-orang kafir berada dalam pendustaan' (19); 'padahal Allah mengepung mereka dari belakang' (20); 'bahkan ia adalah Qur'an yang mulia' (21); 'di Lauh Mahfuz' (22).",
+  "trans_en": "'But the disbelievers are in denial' (19); 'while Allah encompasses them from behind' (20); 'rather, it is a glorious Qur'an' (21); 'in a Preserved Tablet' (22)."
+ }
+]

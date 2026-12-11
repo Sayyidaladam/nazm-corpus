@@ -1,0 +1,1042 @@
+[
+ {
+  "model": "masad",
+  "idx": 0,
+  "ref": "111:1",
+  "lab": "A",
+  "theme_ar": "A: «تبّت يدا أبي لهب وتبّ»",
+  "note_ar": "طرف A: يدا أبي لهب — ومرآته A′ ‏(5) عنق امرأته بحبل المسد؛ فاليدان (أداتا الفعل) تقابلان العنق (موضع قيد العقاب). وكنية «أبي لهب» (أبو النار) تتضمن مصيره أصلًا.",
+  "trans_id": "Satu ayat (1): 'Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia!' — tabbat (doa) lalu wa-tabb (kabar telah terjadi); tangan sebagai tempat kuasa manusia.",
+  "trans_en": "A single verse (1): 'May the hands of Abu Lahab be ruined, and ruined is he.' — tabbat (imprecation) then wa-tabb (report that it has happened); the hands as the seat of human power."
+ },
+ {
+  "model": "masad",
+  "idx": 1,
+  "ref": "111:2",
+  "lab": "B",
+  "theme_ar": "B: «ما أغنى عنه ماله وما كسب»",
+  "note_ar": "طرف B: المال والكسب لا يغنيان — ونظيره B′ ‏(4) امرأته حمالة الحطب: وسائل العداوة (المال، والحطب/النميمة) لا تغني شيئًا أمام الحكم.",
+  "trans_id": "Satu ayat (2): 'Tidaklah berguna baginya hartanya dan apa yang dia usahakan.' — mā pertama negatif, mā kedua relatif (apa yang ia usahakan, termasuk anak-anaknya menurut sebagian tafsir).",
+  "trans_en": "A single verse (2): 'His wealth will not avail him or that which he gained.' — the first mā is negative, the second relative (what he earned, including his children per some commentaries)."
+ },
+ {
+  "model": "masad",
+  "idx": 2,
+  "ref": "111:3",
+  "lab": "C",
+  "theme_ar": "المركز C: «سيصلى نارًا ذات لهب»",
+  "note_ar": "محور السورة: «لهب» يعود — فالكلمة نفسها، كنيته في الآية 1، صارت وصف نار عقوبته؛ وإشراق وجهه المتوقد (سبب الكنية) لا يحميه من النار المتوقدة.",
+  "trans_id": "Satu ayat (3): 'Kelak dia akan masuk ke dalam api yang bergejolak (neraka).' — sīn menandai masa depan; yaṣlā aktif, Abu Lahab subjek implisit.",
+  "trans_en": "A single verse (3): 'He will [enter to] burn in a Fire of [blazing] flame.' — the sīn marks the future; yaṣlā is active, Abū Lahab the implicit subject."
+ },
+ {
+  "model": "masad",
+  "idx": 3,
+  "ref": "111:4",
+  "lab": "B′",
+  "theme_ar": "B′: «وامرأته حمّالة الحطب»",
+  "note_ar": "طرف B′: الزوجة (أم جميل) تدخل الحكم بدورها — حمالة الحطب: حرفيًّا (الشوك في طريق النبي) أو كناية (إيقاد العداوة بالكلام)؛ ونظير B ‏(2): المال والحطب وسيلتا عداوة فاشلتان.",
+  "trans_id": "Satu ayat (4): 'Dan (begitu pula) istrinya, pembawa kayu bakar (penyebar fitnah).' — ḥammālata bentuk intensif, mansub sebagai sifat celaan yang terpisah.",
+  "trans_en": "A single verse (4): 'And his wife [as well] — the carrier of firewood.' — ḥammālata an intensive form in the accusative, a detached qualification of blame."
+ },
+ {
+  "model": "masad",
+  "idx": 4,
+  "ref": "111:5",
+  "lab": "A′",
+  "theme_ar": "A′: «في جيدها حبل من مسد»",
+  "note_ar": "مرآة A: اليدان (1) جوابهما العنق (5) — فأداتا القدرة استُبدلتا بقيد العقاب؛ وحبل المسد مادة خشنة تليق بحمالة الحطب. وتصحيح: عنوان HO ‏«in Hell»‏ ليس في هذه الآية ولا يُستعمل.",
+  "trans_id": "Satu ayat (5): 'Di lehernya ada tali dari sabut yang dipintal.' — klausa nominal; jīd (leher) didahulukan sebelum ḥablun; min masad menerangkan tali.",
+  "trans_en": "A single verse (5): 'Around her neck is a rope of [twisted] fiber.' — a nominal clause; jīd (neck) placed before ḥablun; min masad describes the rope."
+ },
+ {
+  "model": "mursalat",
+  "idx": 0,
+  "ref": "77:1–15",
+  "lab": "A",
+  "theme_ar": "A: القسم الكوني (1–7) + يوم الفصل (8–15)",
+  "note_ar": "طرف A: خمسة أقسام افتتاحية (الآيات 1–6) تنتهي إلى الوعد الواقع حتمًا (الآية 7)، ثم علامات يوم الفصل (الآيات 8–14) واللازمة الأولى (الآية 15). ومرآته A′ ‏(41–50): بعد النطق بالقرار يتلقى الفريقان مآليهما.",
+  "trans_id": "Demi (malaikat-malaikat) yang diutus untuk membawa kebaikan, dan (malaikat-malaikat) yang terbang dengan kencangnya, dan (malaikat-malaikat) yang menyebarkan (rahmat Allah) dengan seluas-luasnya, dan (malaikat-malaikat) yang membedakan (antara yang hak dan yang batil) dengan sejelas-jelasnya, dan (malaikat-malaikat) yang menyampaikan wahyu, untuk menolak alasan-alasan atau memberi peringatan, sesungguhnya apa yang dijanjikan kepadamu itu pasti terjadi. Apabila bintang-bintang telah dihapuskan, dan apabila langit telah dibelah, dan apabila gunung-gunung telah dihancurkan menjadi debu, dan apabila rasul-rasul telah ditetapkan waktu (mereka), (niscaya dikatakan kepada mereka,) “Sampai hari apakah ditangguhkan (azab orang-orang kafir itu)?” Sampai hari keputusan. Tahukah kamu apakah hari keputusan itu? Celakalah pada hari itu, bagi orang-orang yang mendustakan (kebenaran). (1–15)",
+  "trans_en": "By those [winds] sent forth in gusts, And the winds that blow violently, And [by] the winds that spread [clouds], And those [angels] who bring criterion, And those [angels] who deliver a message, As justification or warning, Indeed, what you are promised is to occur. So when the stars are obliterated, And when the heaven is opened, And when the mountains are blown away, And when the messengers' time has come… For what Day was it postponed? For the Day of Judgement. And what can make you know what is the Day of Judgement? Woe, that Day, to the deniers. (1–15)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 1,
+  "ref": "77:16–19",
+  "lab": "B",
+  "theme_ar": "B: الأمم السابقة المهلكة",
+  "note_ar": "طرف B: سابقة تاريخية موجزة — إهلاك الأولين ثم إتباع الآخرين؛ ويُختم باللازمة (الآية 19). ومرآته B′ ‏(35–40): يوم الفصل من جديد من جهة المتهمين.",
+  "trans_id": "Bukankah Kami telah membinasakan orang-orang yang dahulu? Lalu Kami susulkan (azab Kami terhadap) mereka dengan (mengazab) orang-orang yang kemudian. Demikianlah Kami perlakukan orang-orang yang berdosa. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (16–19)",
+  "trans_en": "Did We not destroy the former peoples? Then We will follow them with the later ones. Thus do We deal with the criminals. Woe, that Day, to the deniers. (16–19)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 2,
+  "ref": "77:20–24",
+  "lab": "C",
+  "theme_ar": "C: خلق الإنسان من ماء مهين",
+  "note_ar": "طرف C: أصل جسد الإنسان — ماء مهين في قرار مكين إلى قدر معلوم (الآيات 20–23)؛ ويُختم باللازمة (الآية 24). ومرآته C′ ‏(29–34): ما سيلقاه الجسد نفسه في النار.",
+  "trans_id": "Bukankah Kami menciptakan kamu dari air yang hina? Kemudian Kami letakkan ia dalam tempat yang kokoh (rahim), sampai waktu yang ditentukan, lalu Kami tentukan (bentuknya), maka (Kamilah) sebaik-baik yang menentukan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (20–24)",
+  "trans_en": "Did We not create you from a liquid disdained? And We placed it in a firm lodging, For a known extent. And We determined [it], and excellent [are We] to determine. Woe, that Day, to the deniers. (20–24)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 3,
+  "ref": "77:25–28",
+  "lab": "D",
+  "theme_ar": "المحور D: الأرض كفاتًا — تضم الأحياء والأموات",
+  "note_ar": "محور الحلقة عند AyahGuide: «ألم نجعل الأرض كفاتًا» — الأرض وعاء يضم الأحياء والأموات (الآيتان 25–26)، مع رواسي شامخات وماء فرات (الآية 27)؛ ويُختم باللازمة (الآية 28). ووعاء الأرض هنا يقابل ماء القرار في C (الآية 21) ويسبق وعاء النار في C′.",
+  "trans_id": "Bukankah Kami jadikan bumi untuk (tempat) berkumpul, bagi orang-orang hidup dan orang-orang mati? Dan Kami jadikan padanya gunung-gunung yang tinggi lagi kokoh dan Kami beri minum kamu dengan air tawar? Celakalah pada hari itu, bagi orang-orang yang mendustakan. (25–28)",
+  "trans_en": "Have We not made the earth a container, For the living and the dead? And We placed therein lofty, firmly set mountains and have given you to drink sweet water. Woe, that Day, to the deniers. (25–28)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 4,
+  "ref": "77:29–34",
+  "lab": "C′",
+  "theme_ar": "C′: النار — ما سيلقاه الجسد المخلوق",
+  "note_ar": "مرآة C: الأمر «انطلقوا» نحو ظل دخان ذي ثلاث شعب لا ظليل، وشرر كالقصر، وجمالات صفر (الآيات 29–33)؛ ويُختم باللازمة (الآية 34). وظلال هنا (الآيتان 30–31) نقيض ظلال المتقين (الآية 41).",
+  "trans_id": "(Dikatakan kepada mereka,) “Pergilah kamu mendapatkan apa (azab) yang dahulu kamu dustakan. Pergilah kamu mendapatkan naungan (asap api neraka) yang bercabang tiga, yang tidak melindungi dan tidak pula menolak (panasnya) nyala api neraka.” Sesungguhnya (neraka itu) melontarkan bunga api sebesar dan setinggi istana, seakan-akan iring-iringan unta yang kuning. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (29–34)",
+  "trans_en": "[They will be told], “Proceed to that which you used to deny. Proceed to a shadow of three columns, [But having] no cool shade and availing not against the flame.” Indeed, it throws sparks [as huge] as a fortress, As if they were yellowish [black] camels. Woe, that Day, to the deniers. (29–34)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 5,
+  "ref": "77:35–40",
+  "lab": "B′",
+  "theme_ar": "B′: يوم الفصل من جديد — صمت المتهمين",
+  "note_ar": "مرآة B: في ذلك اليوم لا ينطق المكذبون ولا يُؤذن لهم فيعتذرون (الآيتان 35–36)؛ ولازمة داخلية في الآية 37؛ ويوم الفصل يُسمّى من جديد ويُجمع الأولون والآخرون (الآية 38)، والتحدي «فإن كان لكم كيد فكيدون» (الآية 39)، ولازمة ختامية في الآية 40. وAyahGuide يسمي الآية 35 «The Turning Point» — انظر التوتر المسجل في modelNote.",
+  "trans_id": "Ini adalah hari, saat mereka tidak dapat berbicara (pada hari itu), dan tidak diizinkan kepada mereka mengemukakan alasan agar mereka dimaafkan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Ini adalah hari keputusan; (pada hari ini) Kami kumpulkan kamu dan orang-orang yang terdahulu. Jika kamu mempunyai tipu daya, maka lakukanlah (tipu dayamu) terhadap-Ku. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (35–40)",
+  "trans_en": "This is a Day they will not speak, Nor will it be permitted for them to make an excuse. Woe, that Day, to the deniers. This is the Day of Judgement; We will have assembled you and the former peoples. So if you have a plan, then plan against Me. Woe, that Day, to the deniers. (35–40)"
+ },
+ {
+  "model": "mursalat",
+  "idx": 6,
+  "ref": "77:41–50",
+  "lab": "A′",
+  "theme_ar": "A′: المتقون يُجزَون؛ والمكذبون يُواجَهون",
+  "note_ar": "مرآة A: المتقون في ظلال وعيون (الآيات 41–44، لازمة 45)، والمكذبون يُقال لهم كلوا وتمتعوا قليلًا (الآية 46، لازمة 47)، ورفض الركوع (الآية 48، لازمة 49)، وسؤال الختام عن حديث بعد القرآن (الآية 50) — جوابًا عن أقسام A ووعدها الافتتاحي.",
+  "trans_id": "Sesungguhnya orang-orang yang bertakwa berada dalam naungan (pepohonan surga yang teduh) dan (di sekitar) mata-mata air, dan (mendapat) buah-buahan dari (macam-macam) yang mereka inginkan. (Dikatakan kepada mereka,) “Makan dan minumlah dengan rasa nikmat sebagai balasan dari apa yang telah kamu kerjakan.” Sesungguhnya demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (Dikatakan kepada orang-orang kafir,) “Makan dan bersenang-senanglah kamu (di dunia) hanya sebentar; sesungguhnya kamu orang-orang yang berdosa.” Celakalah pada hari itu, bagi orang-orang yang mendustakan. Dan apabila dikatakan kepada mereka, “Rukuklah,” mereka tidak mau rukuk. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Maka kepada ajaran manakah (selain Al-Qur'an) ini mereka akan beriman? (41–50)",
+  "trans_en": "Indeed, the righteous will be among shades and springs, And fruits from whatever they desire. [Being told], “Eat and drink in satisfaction for what you used to do.” Indeed, We thus reward the doers of good. Woe, that Day, to the deniers. [O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals. Woe, that Day, to the deniers. And when it is said to them, “Bow [in prayer],” they do not bow. Woe, that Day, to the deniers. Then in what statement after it [the Qur'an] will they believe? (41–50)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 0,
+  "ref": "77:1–7",
+  "lab": "S1",
+  "theme_ar": "S1 / القسم 1: أقسام الرياح — ما توعدون واقع",
+  "note_ar": "ينتهي القسم 1 قبل اللازمة الأولى (15) — فأقسام الرياح (1–6) تثبت وقوع ما توعدون (7).",
+  "trans_id": "Demi (malaikat-malaikat) yang diutus untuk membawa kebaikan, dan (malaikat-malaikat) yang terbang dengan kencangnya, dan (malaikat-malaikat) yang menyebarkan (rahmat Allah) dengan seluas-luasnya, dan (malaikat-malaikat) yang membedakan (antara yang hak dan yang batil) dengan sejelas-jelasnya, dan (malaikat-malaikat) yang menyampaikan wahyu, untuk menolak alasan-alasan atau memberi peringatan, sesungguhnya apa yang dijanjikan kepadamu itu pasti terjadi. (1–7)",
+  "trans_en": "By those [winds] sent forth in gusts, And the winds that blow violently, And [by] the winds that spread [clouds], And those [angels] who bring criterion, And those [angels] who deliver a message, As justification or warning, Indeed, what you are promised is to occur. (1–7)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 1,
+  "ref": "77:8–15",
+  "lab": "S2",
+  "theme_ar": "S2 / القسم 2: أهوال يوم الفصل — طمس النجوم وانشقاق السماء ونسف الجبال؛ واللازمة الأولى (15)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (15) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Apabila bintang-bintang telah dihapuskan, dan apabila langit telah dibelah, dan apabila gunung-gunung telah dihancurkan menjadi debu, dan apabila rasul-rasul telah ditetapkan waktu (mereka), (niscaya dikatakan kepada mereka,) “Sampai hari apakah ditangguhkan (azab orang-orang kafir itu)?” Sampai hari keputusan. Tahukah kamu apakah hari keputusan itu? Celakalah pada hari itu, bagi orang-orang yang mendustakan (kebenaran). (8–15)",
+  "trans_en": "So when the stars are obliterated, And when the heaven is opened, And when the mountains are blown away, And when the messengers' time has come… For what Day was it postponed? For the Day of Judgement. And what can make you know what is the Day of Judgement? Woe, that Day, to the deniers. (8–15)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 2,
+  "ref": "77:16–19",
+  "lab": "S3",
+  "theme_ar": "S3 / القسم 3: عبرة الأمم المهلكة — الأولون ثم الآخرون؛ واللازمة (19)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (19) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Bukankah Kami telah membinasakan orang-orang yang dahulu? Lalu Kami susulkan (azab Kami terhadap) mereka dengan (mengazab) orang-orang yang kemudian. Demikianlah Kami perlakukan orang-orang yang berdosa. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (16–19)",
+  "trans_en": "Did We not destroy the former peoples? Then We will follow them with the later ones. Thus do We deal with the criminals. Woe, that Day, to the deniers. (16–19)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 3,
+  "ref": "77:20–24",
+  "lab": "S4",
+  "theme_ar": "S4 / القسم 4: خلق الإنسان — ماء مهين ومستقر مكين وتقدير؛ واللازمة (24)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (24) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Bukankah Kami menciptakan kamu dari air yang hina? Kemudian Kami letakkan ia dalam tempat yang kokoh (rahim), sampai waktu yang ditentukan, lalu Kami tentukan (bentuknya), maka (Kamilah) sebaik-baik yang menentukan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (20–24)",
+  "trans_en": "Did We not create you from a liquid disdained? And We placed it in a firm lodging, For a known extent. And We determined [it], and excellent [are We] to determine. Woe, that Day, to the deniers. (20–24)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 4,
+  "ref": "77:25–28",
+  "lab": "S5",
+  "theme_ar": "S5 / القسم 5: الأرض كفاتًا والجبال الرواسي والماء الفرات؛ واللازمة (28)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (28) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Bukankah Kami jadikan bumi untuk (tempat) berkumpul, bagi orang-orang hidup dan orang-orang mati? Dan Kami jadikan padanya gunung-gunung yang tinggi lagi kokoh dan Kami beri minum kamu dengan air tawar? Celakalah pada hari itu, bagi orang-orang yang mendustakan. (25–28)",
+  "trans_en": "Have We not made the earth a container, For the living and the dead? And We placed therein lofty, firmly set mountains and have given you to drink sweet water. Woe, that Day, to the deniers. (25–28)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 5,
+  "ref": "77:29–34",
+  "lab": "S6",
+  "theme_ar": "S6 / القسم 6: عذاب الكافرين — ظل ذي ثلاث شعب وشرر كالقصر؛ واللازمة (34)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (34) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "(Dikatakan kepada mereka,) “Pergilah kamu mendapatkan apa (azab) yang dahulu kamu dustakan. Pergilah kamu mendapatkan naungan (asap api neraka) yang bercabang tiga, yang tidak melindungi dan tidak pula menolak (panasnya) nyala api neraka.” Sesungguhnya (neraka itu) melontarkan bunga api sebesar dan setinggi istana, seakan-akan iring-iringan unta yang kuning. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (29–34)",
+  "trans_en": "[They will be told], “Proceed to that which you used to deny. Proceed to a shadow of three columns, [But having] no cool shade and availing not against the flame.” Indeed, it throws sparks [as huge] as a fortress, As if they were yellowish [black] camels. Woe, that Day, to the deniers. (29–34)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 6,
+  "ref": "77:35–40",
+  "lab": "S7",
+  "theme_ar": "S7 / القسم 7: عجز الكافرين — لا ينطقون ولا يعتذرون؛ ويوم الفصل؛ واللازمة (40)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (40) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Ini adalah hari, saat mereka tidak dapat berbicara (pada hari itu), dan tidak diizinkan kepada mereka mengemukakan alasan agar mereka dimaafkan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Ini adalah hari keputusan; (pada hari ini) Kami kumpulkan kamu dan orang-orang yang terdahulu. Jika kamu mempunyai tipu daya, maka lakukanlah (tipu dayamu) terhadap-Ku. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (35–40)",
+  "trans_en": "This is a Day they will not speak, Nor will it be permitted for them to make an excuse. Woe, that Day, to the deniers. This is the Day of Judgement; We will have assembled you and the former peoples. So if you have a plan, then plan against Me. Woe, that Day, to the deniers. (35–40)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 7,
+  "ref": "77:41–45",
+  "lab": "S8",
+  "theme_ar": "S8 / القسم 8: نعيم المتقين — ظلال وعيون وفواكه؛ واللازمة (45)",
+  "note_ar": "ينتهي هذا القسم تمامًا على آية اللازمة ويل يومئذ للمكذبين (45) — متقاربًا مع تقسيم نموذج AyahGuide القائم على اللازمة.",
+  "trans_id": "Sesungguhnya orang-orang yang bertakwa berada dalam naungan (pepohonan surga yang teduh) dan (di sekitar) mata-mata air, dan (mendapat) buah-buahan dari (macam-macam) yang mereka inginkan. (Dikatakan kepada mereka,) “Makan dan minumlah dengan rasa nikmat sebagai balasan dari apa yang telah kamu kerjakan.” Sesungguhnya demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (41–45)",
+  "trans_en": "Indeed, the righteous will be among shades and springs, And fruits from whatever they desire. [Being told], “Eat and drink in satisfaction for what you used to do.” Indeed, We thus reward the doers of good. Woe, that Day, to the deniers. (41–45)"
+ },
+ {
+  "model": "mursalatIslahi",
+  "idx": 8,
+  "ref": "77:46–50",
+  "lab": "S9",
+  "theme_ar": "S9 / القسم 9: إنذار قريش — الأكل والتمتع قليلًا وإباء الركوع؛ واللازمة الأخيرة (49)",
+  "note_ar": "يحوي القسم الأخير اللازمة الأخيرة (49) قبل سؤال الختام «فبأي حديث بعده يؤمنون؟» (50). ويماثل إصلاحي السورة 77 بالسورة 51 (الموضوع + أقسام الرياح) والسورة 55 (الأسلوب + الآية المتكررة)، ويربطها بالسورة 76 من جهة أساس الحجة.",
+  "trans_id": "(Dikatakan kepada orang-orang kafir,) “Makan dan bersenang-senanglah kamu (di dunia) hanya sebentar; sesungguhnya kamu orang-orang yang berdosa.” Celakalah pada hari itu, bagi orang-orang yang mendustakan. Dan apabila dikatakan kepada mereka, “Rukuklah,” mereka tidak mau rukuk. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Maka kepada ajaran manakah (selain Al-Qur'an) ini mereka akan beriman? (46–50)",
+  "trans_en": "[O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals. Woe, that Day, to the deniers. And when it is said to them, “Bow [in prayer],” they do not bow. Woe, that Day, to the deniers. Then in what statement after it [the Qur'an] will they believe? (46–50)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 0,
+  "ref": "77:1–7",
+  "lab": "A",
+  "theme_ar": "A: سلسلة القسم",
+  "note_ar": "طرف A في مخطط أطروحة UIN: الأقسام الافتتاحية مقطع مستقل (1–7)، يُختم بالوعد الواقع حتمًا (الآية 7). ومرآته A′ ‏(48–50): مفارقة رفض ذلك الوحي نفسه.",
+  "trans_id": "Demi (malaikat-malaikat) yang diutus untuk membawa kebaikan, dan (malaikat-malaikat) yang terbang dengan kencangnya, dan (malaikat-malaikat) yang menyebarkan (rahmat Allah) dengan seluas-luasnya, dan (malaikat-malaikat) yang membedakan (antara yang hak dan yang batil) dengan sejelas-jelasnya, dan (malaikat-malaikat) yang menyampaikan wahyu, untuk menolak alasan-alasan atau memberi peringatan, sesungguhnya apa yang dijanjikan kepadamu itu pasti terjadi. (1–7)",
+  "trans_en": "By those [winds] sent forth in gusts, And the winds that blow violently, And [by] the winds that spread [clouds], And those [angels] who bring criterion, And those [angels] who deliver a message, As justification or warning, Indeed, what you are promised is to occur. (1–7)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 1,
+  "ref": "77:8–15",
+  "lab": "B",
+  "theme_ar": "B: اليوم الآخر",
+  "note_ar": "طرف B: علامات الساعة وتسمية يوم الفصل (الآية 13)، ويُختم باللازمة الأولى (الآية 15). ومرآته B′ ‏(46–47) آيتان فقط — واللاتناسق مسجَّل في modelNote.",
+  "trans_id": "Apabila bintang-bintang telah dihapuskan, dan apabila langit telah dibelah, dan apabila gunung-gunung telah dihancurkan menjadi debu, dan apabila rasul-rasul telah ditetapkan waktu (mereka), (niscaya dikatakan kepada mereka,) “Sampai hari apakah ditangguhkan (azab orang-orang kafir itu)?” Sampai hari keputusan. Tahukah kamu apakah hari keputusan itu? Celakalah pada hari itu, bagi orang-orang yang mendustakan (kebenaran). (8–15)",
+  "trans_en": "So when the stars are obliterated, And when the heaven is opened, And when the mountains are blown away, And when the messengers' time has come… For what Day was it postponed? For the Day of Judgement. And what can make you know what is the Day of Judgement? Woe, that Day, to the deniers. (8–15)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 2,
+  "ref": "77:16–28",
+  "lab": "C",
+  "theme_ar": "C: نعم الله في الدنيا",
+  "note_ar": "طرف C: أوسع مقاطع النصف الأول (13 آية) — إهلاك الأمم السابقة وخلق الإنسان والأرض الكفات مجموعةً في «نعم الله في الدنيا»؛ وحده يعبر لوازم الآيات 19، 24، 28 (انظر modelNote). ومرآته C′ ‏(41–45) خمس آيات فقط.",
+  "trans_id": "Bukankah Kami telah membinasakan orang-orang yang dahulu? Lalu Kami susulkan (azab Kami terhadap) mereka dengan (mengazab) orang-orang yang kemudian. Demikianlah Kami perlakukan orang-orang yang berdosa. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Bukankah Kami menciptakan kamu dari air yang hina? Kemudian Kami letakkan ia dalam tempat yang kokoh (rahim), sampai waktu yang ditentukan, lalu Kami tentukan (bentuknya), maka (Kamilah) sebaik-baik yang menentukan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Bukankah Kami jadikan bumi untuk (tempat) berkumpul, bagi orang-orang hidup dan orang-orang mati? Dan Kami jadikan padanya gunung-gunung yang tinggi lagi kokoh dan Kami beri minum kamu dengan air tawar? Celakalah pada hari itu, bagi orang-orang yang mendustakan. (16–28)",
+  "trans_en": "Did We not destroy the former peoples? Then We will follow them with the later ones. Thus do We deal with the criminals. Woe, that Day, to the deniers. Did We not create you from a liquid disdained? And We placed it in a firm lodging, For a known extent. And We determined [it], and excellent [are We] to determine. Woe, that Day, to the deniers. Have We not made the earth a container, For the living and the dead? And We placed therein lofty, firmly set mountains and have given you to drink sweet water. Woe, that Day, to the deniers. (16–28)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 3,
+  "ref": "77:29–40",
+  "lab": "D",
+  "theme_ar": "المركز D: النقطة المركزية — هول العذاب المستقبلي",
+  "note_ar": "محور مخطط أطروحة UIN (12 آية): انطلقوا نحو النار (29–34)، وصمت المتهمين (35–36)، ويوم الفصل (38)، والتحدي «فإن كان لكم كيد فكيدون» (39). وعرض D وعبوره اللوازم (34، 37، 40) ملاحظتان إلزاميتان — انظر modelNote. وينافس محور D ‏25–28 في نموذج AyahGuide (البند المفتوح D-77-01).",
+  "trans_id": "(Dikatakan kepada mereka,) “Pergilah kamu mendapatkan apa (azab) yang dahulu kamu dustakan. Pergilah kamu mendapatkan naungan (asap api neraka) yang bercabang tiga, yang tidak melindungi dan tidak pula menolak (panasnya) nyala api neraka.” Sesungguhnya (neraka itu) melontarkan bunga api sebesar dan setinggi istana, seakan-akan iring-iringan unta yang kuning. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Ini adalah hari, saat mereka tidak dapat berbicara (pada hari itu), dan tidak diizinkan kepada mereka mengemukakan alasan agar mereka dimaafkan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Ini adalah hari keputusan; (pada hari ini) Kami kumpulkan kamu dan orang-orang yang terdahulu. Jika kamu mempunyai tipu daya, maka lakukanlah (tipu dayamu) terhadap-Ku. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (29–40)",
+  "trans_en": "[They will be told], “Proceed to that which you used to deny. Proceed to a shadow of three columns, [But having] no cool shade and availing not against the flame.” Indeed, it throws sparks [as huge] as a fortress, As if they were yellowish [black] camels. Woe, that Day, to the deniers. This is a Day they will not speak, Nor will it be permitted for them to make an excuse. Woe, that Day, to the deniers. This is the Day of Judgement; We will have assembled you and the former peoples. So if you have a plan, then plan against Me. Woe, that Day, to the deniers. (29–40)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 4,
+  "ref": "77:41–45",
+  "lab": "C′",
+  "theme_ar": "C′: نعم الله في الآخرة",
+  "note_ar": "مرآة C: ظلال وعيون وفواكه للمتقين (41–44)، ويُختم باللازمة (45) — نعم الآخرة جوابًا عن نعم الدنيا في C.",
+  "trans_id": "Sesungguhnya orang-orang yang bertakwa berada dalam naungan (pepohonan surga yang teduh) dan (di sekitar) mata-mata air, dan (mendapat) buah-buahan dari (macam-macam) yang mereka inginkan. (Dikatakan kepada mereka,) “Makan dan minumlah dengan rasa nikmat sebagai balasan dari apa yang telah kamu kerjakan.” Sesungguhnya demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (41–45)",
+  "trans_en": "Indeed, the righteous will be among shades and springs, And fruits from whatever they desire. [Being told], “Eat and drink in satisfaction for what you used to do.” Indeed, We thus reward the doers of good. Woe, that Day, to the deniers. (41–45)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 5,
+  "ref": "77:46–47",
+  "lab": "B′",
+  "theme_ar": "B′: متاع الدنيا قصير",
+  "note_ar": "مرآة B: آيتان فقط — الأمر التهكمي «كلوا وتمتعوا قليلًا» (46) واللازمة (47). وهو أكثر أزواج هذا المخطط لاتناسقًا (B ثماني آيات ↔ B′ آيتان).",
+  "trans_id": "(Dikatakan kepada orang-orang kafir,) “Makan dan bersenang-senanglah kamu (di dunia) hanya sebentar; sesungguhnya kamu orang-orang yang berdosa.” Celakalah pada hari itu, bagi orang-orang yang mendustakan. (46–47)",
+  "trans_en": "[O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals. Woe, that Day, to the deniers. (46–47)"
+ },
+ {
+  "model": "mursalatUIN",
+  "idx": 6,
+  "ref": "77:48–50",
+  "lab": "A′",
+  "theme_ar": "A′: مفارقة رفض الكافرين للوحي",
+  "note_ar": "مرآة A: إذا قيل لهم اركعوا لا يركعون (48)؛ واللازمة (49)؛ وسؤال الختام — فبأي حديث بعد القرآن يؤمنون (50) — مفارقة رفض الوحي المفتتح بالأقسام في A.",
+  "trans_id": "Dan apabila dikatakan kepada mereka, “Rukuklah,” mereka tidak mau rukuk. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Maka kepada ajaran manakah (selain Al-Qur'an) ini mereka akan beriman? (48–50)",
+  "trans_en": "And when it is said to them, “Bow [in prayer],” they do not bow. Woe, that Day, to the deniers. Then in what statement after it [the Qur'an] will they believe? (48–50)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 0,
+  "ref": "77:1–7",
+  "lab": "A",
+  "theme_ar": "A: سيطرة الله في هذه الحياة",
+  "note_ar": "طرف A في مخطط Heavenly Order المتوازي (المدى إعادة بناء مختبرية): الأقسام والوعد — قدرة الله العاملة في هذه الحياة. وقرينه A′ ‏(35–40): السيطرة نفسها في الآخرة.",
+  "trans_id": "Demi (malaikat-malaikat) yang diutus untuk membawa kebaikan, dan (malaikat-malaikat) yang terbang dengan kencangnya, dan (malaikat-malaikat) yang menyebarkan (rahmat Allah) dengan seluas-luasnya, dan (malaikat-malaikat) yang membedakan (antara yang hak dan yang batil) dengan sejelas-jelasnya, dan (malaikat-malaikat) yang menyampaikan wahyu, untuk menolak alasan-alasan atau memberi peringatan, sesungguhnya apa yang dijanjikan kepadamu itu pasti terjadi. (1–7)",
+  "trans_en": "By those [winds] sent forth in gusts, And the winds that blow violently, And [by] the winds that spread [clouds], And those [angels] who bring criterion, And those [angels] who deliver a message, As justification or warning, Indeed, what you are promised is to occur. (1–7)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 1,
+  "ref": "77:8–19",
+  "lab": "B",
+  "theme_ar": "B: الإنذار العام",
+  "note_ar": "طرف B (المدى إعادة بناء مختبرية): علامات يوم الفصل واللازمة الأولى وسابقة الأمم — إنذار موجه للجميع. وقرينه B′ ‏(41–45): المستجيبون لذلك الإنذار.",
+  "trans_id": "Apabila bintang-bintang telah dihapuskan, dan apabila langit telah dibelah, dan apabila gunung-gunung telah dihancurkan menjadi debu, dan apabila rasul-rasul telah ditetapkan waktu (mereka), (niscaya dikatakan kepada mereka,) “Sampai hari apakah ditangguhkan (azab orang-orang kafir itu)?” Sampai hari keputusan. Tahukah kamu apakah hari keputusan itu? Celakalah pada hari itu, bagi orang-orang yang mendustakan (kebenaran). Bukankah Kami telah membinasakan orang-orang yang dahulu? Lalu Kami susulkan (azab Kami terhadap) mereka dengan (mengazab) orang-orang yang kemudian. Demikianlah Kami perlakukan orang-orang yang berdosa. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (8–19)",
+  "trans_en": "So when the stars are obliterated, And when the heaven is opened, And when the mountains are blown away, And when the messengers' time has come… For what Day was it postponed? For the Day of Judgement. And what can make you know what is the Day of Judgement? Woe, that Day, to the deniers. Did We not destroy the former peoples? Then We will follow them with the later ones. Thus do We deal with the criminals. Woe, that Day, to the deniers. (8–19)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 2,
+  "ref": "77:20–34",
+  "lab": "C",
+  "theme_ar": "C: التهديد المباشر",
+  "note_ar": "طرف C (المدى إعادة بناء مختبرية): الخلق والأرض الكفات والنار — تهديد موجه مباشرة إلى المكذبين. وقرينه C′ ‏(46–50): المعرضون عن هذا التهديد.",
+  "trans_id": "Bukankah Kami menciptakan kamu dari air yang hina? Kemudian Kami letakkan ia dalam tempat yang kokoh (rahim), sampai waktu yang ditentukan, lalu Kami tentukan (bentuknya), maka (Kamilah) sebaik-baik yang menentukan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Bukankah Kami jadikan bumi untuk (tempat) berkumpul, bagi orang-orang hidup dan orang-orang mati? Dan Kami jadikan padanya gunung-gunung yang tinggi lagi kokoh dan Kami beri minum kamu dengan air tawar? Celakalah pada hari itu, bagi orang-orang yang mendustakan. (Dikatakan kepada mereka,) “Pergilah kamu mendapatkan apa (azab) yang dahulu kamu dustakan. Pergilah kamu mendapatkan naungan (asap api neraka) yang bercabang tiga, yang tidak melindungi dan tidak pula menolak (panasnya) nyala api neraka.” Sesungguhnya (neraka itu) melontarkan bunga api sebesar dan setinggi istana, seakan-akan iring-iringan unta yang kuning. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (20–34)",
+  "trans_en": "Did We not create you from a liquid disdained? And We placed it in a firm lodging, For a known extent. And We determined [it], and excellent [are We] to determine. Woe, that Day, to the deniers. Have We not made the earth a container, For the living and the dead? And We placed therein lofty, firmly set mountains and have given you to drink sweet water. Woe, that Day, to the deniers. [They will be told], “Proceed to that which you used to deny. Proceed to a shadow of three columns, [But having] no cool shade and availing not against the flame.” Indeed, it throws sparks [as huge] as a fortress, As if they were yellowish [black] camels. Woe, that Day, to the deniers. (20–34)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 3,
+  "ref": "77:35–40",
+  "lab": "A′",
+  "theme_ar": "A′: سيطرة الله في الآخرة",
+  "note_ar": "قرين A في المخطط المتوازي: في الآخرة سيطرة الله مطلقة — المتهمون صامتون، والأجيال كلها مجموعة، وأي كيد متحدًّى (الآية 39). والمدى إعادة بناء مختبرية.",
+  "trans_id": "Ini adalah hari, saat mereka tidak dapat berbicara (pada hari itu), dan tidak diizinkan kepada mereka mengemukakan alasan agar mereka dimaafkan. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Ini adalah hari keputusan; (pada hari ini) Kami kumpulkan kamu dan orang-orang yang terdahulu. Jika kamu mempunyai tipu daya, maka lakukanlah (tipu dayamu) terhadap-Ku. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (35–40)",
+  "trans_en": "This is a Day they will not speak, Nor will it be permitted for them to make an excuse. Woe, that Day, to the deniers. This is the Day of Judgement; We will have assembled you and the former peoples. So if you have a plan, then plan against Me. Woe, that Day, to the deniers. (35–40)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 4,
+  "ref": "77:41–45",
+  "lab": "B′",
+  "theme_ar": "B′: الذين استجابوا للإنذار",
+  "note_ar": "قرين B في المخطط المتوازي: جزاء المستجيبين للإنذار — ظلال وعيون وفواكه (41–44) واللازمة (45). والمدى إعادة بناء مختبرية.",
+  "trans_id": "Sesungguhnya orang-orang yang bertakwa berada dalam naungan (pepohonan surga yang teduh) dan (di sekitar) mata-mata air, dan (mendapat) buah-buahan dari (macam-macam) yang mereka inginkan. (Dikatakan kepada mereka,) “Makan dan minumlah dengan rasa nikmat sebagai balasan dari apa yang telah kamu kerjakan.” Sesungguhnya demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Celakalah pada hari itu, bagi orang-orang yang mendustakan. (41–45)",
+  "trans_en": "Indeed, the righteous will be among shades and springs, And fruits from whatever they desire. [Being told], “Eat and drink in satisfaction for what you used to do.” Indeed, We thus reward the doers of good. Woe, that Day, to the deniers. (41–45)"
+ },
+ {
+  "model": "mursalatHO",
+  "idx": 5,
+  "ref": "77:46–50",
+  "lab": "C′",
+  "theme_ar": "C′: الذين أعرضوا عن التهديد",
+  "note_ar": "قرين C في المخطط المتوازي: المعرضون عن التهديد يُقال لهم تمتعوا قليلًا (46)، ويرفضون الركوع (48)، ويُختم بسؤال الحديث بعد القرآن (50). والمدى إعادة بناء مختبرية.",
+  "trans_id": "(Dikatakan kepada orang-orang kafir,) “Makan dan bersenang-senanglah kamu (di dunia) hanya sebentar; sesungguhnya kamu orang-orang yang berdosa.” Celakalah pada hari itu, bagi orang-orang yang mendustakan. Dan apabila dikatakan kepada mereka, “Rukuklah,” mereka tidak mau rukuk. Celakalah pada hari itu, bagi orang-orang yang mendustakan. Maka kepada ajaran manakah (selain Al-Qur'an) ini mereka akan beriman? (46–50)",
+  "trans_en": "[O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals. Woe, that Day, to the deniers. And when it is said to them, “Bow [in prayer],” they do not bow. Woe, that Day, to the deniers. Then in what statement after it [the Qur'an] will they believe? (46–50)"
+ },
+ {
+  "model": "adiyat",
+  "idx": 0,
+  "ref": "100:1–5",
+  "lab": "A",
+  "theme_ar": "A: القسم بالخيل المغيرة",
+  "note_ar": "الجزء الأول عند كويبرس (§1.2.1): القسم — المقطع 1–3 ثلاثي (جناس الموريات / المغيرات) والمقطع 4–5 ثنائي (فأثرن به نقعًا / فوسطن به جمعًا)؛ وهذا التقسيم يوافق نويرث. ويجيب عن هذا القسم جوابُه في الجزء الثاني (6–11) — علاقة تتابع قسم ← جواب، لا مرآة متحدة المركز.",
+  "trans_id": "'Demi kuda-kuda perang yang berlari kencang terengah-engah, yang memercikkan bunga api (dengan entakan kakinya), yang menyerang (dengan tiba-tiba) pada waktu pagi, sehingga menerbangkan debu, lalu menyerbu ke tengah-tengah kumpulan musuh,' (1–5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'By the racers, panting, and the producers of sparks [when] striking, and the chargers at dawn, stirring up thereby [clouds of] dust, arriving thereby in the center collectively,' (1–5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "adiyat",
+  "idx": 1,
+  "ref": "100:6–11",
+  "lab": "B",
+  "theme_ar": "B: جواب القسم: كفران الإنسان والجزاء",
+  "note_ar": "الجزء الثاني عند كويبرس (§1.2.2): جواب القسم — المقطع 6–8 ثلاثي (الدعوى: كفران الإنسان؛ والآية 7 انتقالية؛ لشهيد / لشديد) والمقطع 9–11 ثلاثي (الجزاء؛ جملة واحدة معقدة). ومقطعا الجزء متقابلان: ذنب الإنسان (6–8) مقابل الجزاء الذي ينتظره (9–11)، مع تقابل الحرف الأخير d / r؛ وورود «الرب» مرتين (الآية 6 كنود / الآية 11 خبير) يؤطر هذا الجزء.",
+  "trans_id": "'sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya. Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya). Sesungguhnya cintanya pada harta benar-benar berlebihan. Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur dan ditampakkan apa yang tersimpan di dalam dada? Sesungguhnya Tuhan mereka pada hari itu benar-benar Mahateliti terhadap (keadaan) mereka.' (6–11). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Indeed mankind, to his Lord, is ungrateful. And indeed, he is to that a witness. And indeed he is, in love of wealth, intense. But does he not know that when the contents of the graves are scattered and that within the breasts is obtained, indeed, their Lord with them, that Day, is [fully] Aware.' (6–11). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "adiyatHO",
+  "idx": 0,
+  "ref": "100:1–5",
+  "lab": "A",
+  "theme_ar": "A: الخيل المغيرة",
+  "note_ar": "طرف A في حلقة HO: القسم بالخيل المغيرة صبحًا؛ ومرآته A′ ‏(9–11) — «الغارة» المقابلة يوم البعث التي تبعثر القبور وما في الصدور (تقابل [C]/[C′] في Substack عند HO).",
+  "trans_id": "'Demi kuda-kuda perang yang berlari kencang terengah-engah, yang memercikkan bunga api (dengan entakan kakinya), yang menyerang (dengan tiba-tiba) pada waktu pagi, sehingga menerbangkan debu, lalu menyerbu ke tengah-tengah kumpulan musuh,' (1–5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'By the racers, panting, and the producers of sparks [when] striking, and the chargers at dawn, stirring up thereby [clouds of] dust, arriving thereby in the center collectively,' (1–5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "adiyatHO",
+  "idx": 1,
+  "ref": "100:6–8",
+  "lab": "B",
+  "theme_ar": "B: الإنسان كنود لربه",
+  "note_ar": "مركز حلقة HO: الدعوى على الإنسان — كنود لربه، وشاهد على كفرانه بنفسه، وشديد في حب المال. وعند كويبرس الآيات 6–8 مجرد المقطع الأول من الجزء 6–11، لا مركز — وهنا يختلف النموذجان.",
+  "trans_id": "'sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya. Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya). Sesungguhnya cintanya pada harta benar-benar berlebihan.' (6–8). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Indeed mankind, to his Lord, is ungrateful. And indeed, he is to that a witness. And indeed he is, in love of wealth, intense.' (6–8). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "adiyatHO",
+  "idx": 2,
+  "ref": "100:9–11",
+  "lab": "A′",
+  "theme_ar": "A′: بعثرة القبور وتحصيل ما في الصدور",
+  "note_ar": "مرآة A عند HO: القبور تُبعثر وما في الصدور يُحصَّل؛ وربهم بهم يومئذ «خبير» — «الغارة» الأخروية تجيب غارة الصبح في A. وعلامة الربع ۞ في أول الآية 9 محذوفة تبعًا لبيانات الملف (علامة مصحف، لا نص آية).",
+  "trans_id": "'Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur dan ditampakkan apa yang tersimpan di dalam dada? Sesungguhnya Tuhan mereka pada hari itu benar-benar Mahateliti terhadap (keadaan) mereka.' (9–11). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'But does he not know that when the contents of the graves are scattered and that within the breasts is obtained, indeed, their Lord with them, that Day, is [fully] Aware.' (9–11). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathur",
+  "idx": 0,
+  "ref": "102:1–2",
+  "lab": "A",
+  "theme_ar": "A: الدعوى: ألهاكم التكاثر",
+  "note_ar": "المقطع 1 (الجزء 1، ثنائي متوازٍ تركيبي): الدعوى — التنافس في تكديس علامات القوة والثروة يلهي الطموحين حتى موتهم. وقافية هذا المقطع ur/ir تختلف بحدة عن كل القوافي التالية (ūn، īn، īm). والتسلسل خطي: دعوى ← وعيد ← بيان الوعيد؛ وليس طرف حلقة.",
+  "trans_id": "'Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu sampai kamu masuk ke dalam kubur.' (1–2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Competition in [worldly] increase diverts you until you visit the graveyards.' (1–2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathur",
+  "idx": 1,
+  "ref": "102:3–5",
+  "lab": "B",
+  "theme_ar": "B: الوعيد: «كلا سوف تعلمون»",
+  "note_ar": "المقطع 2 (الجزء 2، ثلاثي متوازٍ مترادف بصيغة aa′b): احتجاج ووعيد حازم لكنه غير مفصّل — العضوان الأولان متطابقان إلا حرف «ثم» (الآية 4)؛ والعضو الثالث (الآية 5) يختلف قليلًا: نفي مزدوج + توسع «علم اليقين».",
+  "trans_id": "'Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu). Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya). Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).' (3–5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'No! You are going to know. Then, no! You are going to know. No! If you only knew with knowledge of certainty...' (3–5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathur",
+  "idx": 2,
+  "ref": "102:6–8",
+  "lab": "C",
+  "theme_ar": "C: بيان الوعيد: الجحيم والسؤال عن النعيم",
+  "note_ar": "المقطع 3 (ثلاثي بصيغة aba′): بيان الوعيد — ثلاثة أقسام متوازية؛ والعضوان الطرفيان يتقابلان بمصطلحين ختاميين متضادين متناغمين (a-īm): الجحيم (6) / النعيم (8)؛ والعضو المركزي (الآية 7) انتقال. وتقابل مصطلح المقطع 2 الختامي («علم اليقين»، الآية 5) مع مصطلح هذا المقطع المركزي («عين اليقين»، الآية 7) هو قانون لوند الرابع — تقابل بين مقطعين، لا مركز على مستوى السورة.",
+  "trans_id": "'Pasti kamu benar-benar akan melihat (neraka) Jahim. Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin. Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).' (6–8). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'You will surely see the Hellfire. Then you will surely see it with the eye of certainty. Then you will surely be asked that Day about pleasure.' (6–8). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathurHO",
+  "idx": 0,
+  "ref": "102:1–2",
+  "lab": "A",
+  "theme_ar": "A: التكاثر يلهي حتى المقابر",
+  "note_ar": "طرف A في حلقة HO: التكاثر يلهي حتى المقابر؛ ومرآته A′ ‏(الآية 8) — السؤال عن النعيم. وهذا الإطار يسجله كويبرس أيضًا، لكن بوصفه مصطلحين طرفيين فقط: التكاثر (1) / النعيم (8).",
+  "trans_id": "'Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu sampai kamu masuk ke dalam kubur.' (1–2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Competition in [worldly] increase diverts you until you visit the graveyards.' (1–2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathurHO",
+  "idx": 1,
+  "ref": "102:3–4",
+  "lab": "B",
+  "theme_ar": "B: سوف تعلمون",
+  "note_ar": "طرف B: تكرار الوعيد «سوف تعلمون» (الآيتان 3–4)؛ ونظيره B′ ‏(6–7) — من «العلم» إلى «الرؤية». وعند كويبرس الآيات 3–5 ثلاثي واحد كامل؛ وHO يقتطع الآية 5 مركزًا.",
+  "trans_id": "'Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu). Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).' (3–4). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'No! You are going to know. Then, no! You are going to know.' (3–4). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathurHO",
+  "idx": 2,
+  "ref": "102:5",
+  "lab": "C",
+  "theme_ar": "C: لو تعلمون علم اليقين",
+  "note_ar": "مركز حلقة HO: «لو تعلمون علم اليقين» (الآية 5). وعند كويبرس الآية 5 هي العضو الثالث من المقطع 3–5، وتقابلها مع «عين اليقين» (الآية 7) هو قانون لوند الرابع بين المقطعين — لا مركز على مستوى السورة؛ وهنا يختلف النموذجان.",
+  "trans_id": "'Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).' (5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'No! If you only knew with knowledge of certainty...' (5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathurHO",
+  "idx": 3,
+  "ref": "102:6–7",
+  "lab": "B′",
+  "theme_ar": "B′: سترون الجحيم",
+  "note_ar": "مرآة B: «لترون الجحيم... عين اليقين» (الآيتان 6–7) — فالعلم المتوعد به في B صار الآن رؤية يقينية.",
+  "trans_id": "'Pasti kamu benar-benar akan melihat (neraka) Jahim. Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.' (6–7). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'You will surely see the Hellfire. Then you will surely see it with the eye of certainty.' (6–7). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "takathurHO",
+  "idx": 4,
+  "ref": "102:8",
+  "lab": "A′",
+  "theme_ar": "A′: ستُسألون عن النعيم",
+  "note_ar": "مرآة A: «لتسألن يومئذ عن النعيم» (الآية 8) — فالنعيم الذي ألهى في A صار الآن موضع مساءلة.",
+  "trans_id": "'Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).' (8). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Then you will surely be asked that Day about pleasure.' (8). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asr",
+  "idx": 0,
+  "ref": "103:1–2",
+  "lab": "A",
+  "theme_ar": "A: القسم بالعصر: الإنسان في خسر",
+  "note_ar": "الوحدة 1 (§1.5.1): ثنائي بسيط — القسم بالعصر (محفوظ بمعناه العام «الوقت»، مع إيحاء محتمل بزمن دعوة النبي) + جواب الخسران العام. وتضادها الوحدة 2 (الآية 3): الاستثناء من هذا الخسران العام — علاقة تضاد، لا مرآة متحدة المركز.",
+  "trans_id": "'Demi masa, sesungguhnya manusia benar-benar berada dalam kerugian,' (1–2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'By time, indeed, mankind is in loss,' (1–2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asr",
+  "idx": 1,
+  "ref": "103:3",
+  "lab": "B",
+  "theme_ar": "B: الاستثناء: الفضائل الأربع",
+  "note_ar": "الوحدة 2 (§1.5.2): الاستثناء — مقطعان ثنائيان متوازيان: فضائل شخصية (إيمان صادق يثبته العمل الصالح) وفضائل اجتماعية (بناء جماعة المؤمنين وحفظها بالتواصي بالحق والصبر)، مع توازٍ متقاطع: المؤمن يعلّم الحق، والعامل للصالحات يعلّم الصبر. والسورة محدودة بمصطلحين طرفيين متجانسين صوتيًا: عصر / صبر.",
+  "trans_id": "'kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.' (3). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.' (3). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 0,
+  "ref": "103:1",
+  "lab": "A",
+  "theme_ar": "A: بالعصر",
+  "note_ar": "طرف A في حلقة HO الجملية: القسم بالعصر؛ ومرآته A′ ‏(الجملة 3د) — الصبر يجانس العصر صوتيًا، وهو الإطار المتجانس الذي سجله كويبرس أيضًا.",
+  "trans_id": "'Demi masa,' (1). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'By time,' (1). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 1,
+  "ref": "103:2",
+  "lab": "B",
+  "theme_ar": "B: الإنسان في خسر",
+  "note_ar": "طرف B: حكم الخسران العام على الإنسان؛ ونظيره B′ ‏(الجملة 3ج) — فالجماعة المتواصية بالحق هي المخرج من ذلك الخسران.",
+  "trans_id": "'sesungguhnya manusia benar-benar berada dalam kerugian,' (2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'indeed, mankind is in loss,' (2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 2,
+  "ref": "103:3a",
+  "lab": "C",
+  "theme_ar": "C: آمنوا",
+  "note_ar": "المركز المزدوج C (الجملة 3أ): الإيمان — أولى الفضائل الشخصية، وفاتحة الاستثناء. ويقسم كويبرس الآية 3 إلى مقطعين ثنائيين متوازيين (الإيمان+العمل / الحق+الصبر)، لا إلى أربع جمل حلقية — وهنا يختلف النموذجان.",
+  "trans_id": "'kecuali orang-orang yang beriman' (3a). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Except for those who have believed' (3a). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 3,
+  "ref": "103:3b",
+  "lab": "C′",
+  "theme_ar": "C′: وعملوا الصالحات",
+  "note_ar": "المركز المزدوج C′ (الجملة 3ب): العمل الصالح — نظير الإيمان (3أ)؛ ومع C يشكل الزوج المركزي لهذه الحلقة على مستوى الجملة، كما في الزوج المركزي لسورة 101.",
+  "trans_id": "'dan beramal saleh' (3b). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'and done righteous deeds' (3b). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 4,
+  "ref": "103:3c",
+  "lab": "B′",
+  "theme_ar": "B′: وتواصوا بالحق",
+  "note_ar": "مرآة B (الجملة 3ج): التواصي بالحق — أولى الفضائل الاجتماعية؛ ونظير حكم الخسران العام في الآية 2.",
+  "trans_id": "'serta saling menasihati untuk kebenaran' (3c). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'and advised each other to truth' (3c). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "asrHO",
+  "idx": 5,
+  "ref": "103:3d",
+  "lab": "A′",
+  "theme_ar": "A′: وتواصوا بالصبر",
+  "note_ar": "مرآة A (الجملة 3د): التواصي بالصبر — الصبر يختم السورة ويجانس العصر في الآية 1، فيغلق إطار هذه الحلقة الجملية.",
+  "trans_id": "'dan kesabaran.' (3d). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'and advised each other to patience.' (3d). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazah",
+  "idx": 0,
+  "ref": "104:1–4",
+  "lab": "A",
+  "theme_ar": "A: الوعيد: الهماز الجامع للمال",
+  "note_ar": "الجزء الأول (§1.6.1): الوعيد للهماز الجامع للمال — مقطعان ثنائيان (1–2 متوازٍ تركيبي؛ 3–4 تضادي) في خياسما داخلي a/b/b′/a′: الآية 1 (همزة) / الآية 2 (المال) / الآية 3 (المال) / الآية 4 (الحطمة)، و«المال» في مركز الخياسما. وجناس HUMAzA / ḤUṭAMA لاحظه الرازي (والآلوسي): فالذنب والعقاب متقابلان.",
+  "trans_id": "'Celakalah setiap pengumpat lagi pencela yang mengumpulkan harta dan menghitung-hitungnya. Dia (manusia) mengira bahwa hartanya dapat mengekalkannya. Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.' (1–4). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Woe to every scorner and mocker who collects wealth and [continuously] counts it. He thinks that his wealth will make him immortal. No! He will surely be thrown into the Crusher.' (1–4). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazah",
+  "idx": 1,
+  "ref": "104:5",
+  "lab": "x",
+  "theme_ar": "x: السؤال المركزي: ما الحطمة؟",
+  "note_ar": "محور السورة عند كويبرس (§1.6.3): السؤال البلاغي النمطي «وما أدراك ما الحطمة» — العضو الانتقالي بين الجزأين؛ وقد لاحظ علماء الكتاب أن مركز البناء المركّز غالبًا ما يشغله سؤال، وهكذا هنا. وفي جدول المقال تظهر الآية 5 مزاحة في وسط الصفحة بوصفها العضو المركزي.",
+  "trans_id": "'Tahukah kamu apakah (neraka) Hutamah?' (5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'And what can make you know what is the Crusher?' (5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazah",
+  "idx": 2,
+  "ref": "104:6–9",
+  "lab": "A′",
+  "theme_ar": "A′: الحطمة: نار الله الموصودة عليهم",
+  "note_ar": "الجزء الثاني (§1.6.2): وصف الحطمة — مقطعان ثنائيان تركيبيان: النار تنفذ إلى الداخل حتى الأفئدة (6–7)، ثم تنغلق عليهم من الخارج كأعمدة تلتقي فوقهم (8–9): فعل إلى الداخل مقابل فعل إلى الخارج. وتوازٍ مع الجزء الأول (§1.6.4): جملة اسمية 6↔1، وموصول 7↔2 (جمع / تطلع، وينتهيان بعين)، وفي 9↔4، وتضمين خفيف 9↔1؛ وتوازٍ ساخر: جمع المال (2) ↔ تطلع النار (7).",
+  "trans_id": "'(Ia adalah) api (azab) Allah yang dinyalakan yang (membakar) naik sampai ke hati. Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka, (sedangkan mereka) diikat pada tiang-tiang yang panjang.' (6–9). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'It is the fire of Allah, [eternally] fueled, which mounts directed at the hearts. Indeed, it [i.e., Hellfire] will be closed down upon them in extended columns.' (6–9). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazahHO",
+  "idx": 0,
+  "ref": "104:1",
+  "lab": "A",
+  "theme_ar": "A: ويل لكل همزة",
+  "note_ar": "طرف A في نموذج HO: الويل الافتتاحي لكل همزة لمزة (الآية 1)؛ ومرآته A′ ‏(4–9) — العقاب النازل بذلك الهماز.",
+  "trans_id": "'Celakalah setiap pengumpat lagi pencela' (1). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Woe to every scorner and mocker' (1). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazahHO",
+  "idx": 1,
+  "ref": "104:2",
+  "lab": "B",
+  "theme_ar": "B: جمع مالًا وعدده",
+  "note_ar": "طرف B: جمع المال وتعديده (الآية 2)؛ ونظيره B′ ‏(الآية 3) — ظن أن المال سيخلده.",
+  "trans_id": "'yang mengumpulkan harta dan menghitung-hitungnya.' (2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'who collects wealth and [continuously] counts it.' (2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazahHO",
+  "idx": 2,
+  "ref": "104:3",
+  "lab": "B′",
+  "theme_ar": "B′: يحسب ماله أخلده",
+  "note_ar": "مرآة B: ظن الخلود بالمال (الآية 3) — ويدحضه النبذ في الحطمة في A′ ‏(4–9).",
+  "trans_id": "'Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.' (3). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'He thinks that his wealth will make him immortal.' (3). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "humazahHO",
+  "idx": 3,
+  "ref": "104:4–9",
+  "lab": "A′",
+  "theme_ar": "A′: يُنبذ في الحطمة",
+  "note_ar": "مرآة A: النبذ في الحطمة وسؤال الآية 5 وصورة النار الموصودة (4–9) مدمجة في مقطع واحد — فالآية 5، التي هي عند كويبرس مركز السورة الحلقي، مدمجة هنا في A′ بلا دور مركزي.",
+  "trans_id": "'Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah. Tahukah kamu apakah (neraka) Hutamah? (Ia adalah) api (azab) Allah yang dinyalakan yang (membakar) naik sampai ke hati. Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka, (sedangkan mereka) diikat pada tiang-tiang yang panjang.' (4–9). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'No! He will surely be thrown into the Crusher. And what can make you know what is the Crusher? It is the fire of Allah, [eternally] fueled, which mounts directed at the hearts. Indeed, it [i.e., Hellfire] will be closed down upon them in extended columns.' (4–9). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "fil",
+  "idx": 0,
+  "ref": "105:1",
+  "lab": "A",
+  "theme_ar": "A: ألم تر كيف فعل ربك بأصحاب الفيل؟",
+  "note_ar": "طرف A في حلقة HO: السؤال الافتتاحي عن حادثة أصحاب الفيل؛ ومرآته A′ ‏(3–5) — تنفيذ إهلاك ذلك الجيش.",
+  "trans_id": "'Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?' (1). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant?' (1). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "fil",
+  "idx": 1,
+  "ref": "105:2",
+  "lab": "B",
+  "theme_ar": "B: كيدهم في تضليل",
+  "note_ar": "مركز حلقة HO: كيد جيش الفيل جُعل في تضليل (الآية 2) — المفصل بين السؤال الافتتاحي (1) وتنفيذه (3–5).",
+  "trans_id": "'Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?' (2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Did He not make their plan into misguidance?' (2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "fil",
+  "idx": 2,
+  "ref": "105:3–5",
+  "lab": "A′",
+  "theme_ar": "A′: الطير والحجارة والعصف المأكول",
+  "note_ar": "مرآة A: الطير الأبابيل وحجارة السجيل والجيش كعصف مأكول (3–5) — الجواب المنفَّذ عن السؤال الافتتاحي (1). والآية 5 أيضًا طرف إطار ما بين السورتين 105:5 ↔ 106:1 (انظر ملاحظة النموذج).",
+  "trans_id": "'Dia mengirimkan kepada mereka burung yang berbondong-bondong yang melempari mereka dengan batu dari tanah liat yang dibakar, sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).' (3–5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'And He sent against them birds in flocks, striking them with stones of hard clay, and He made them like eaten straw.' (3–5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "zalzalahCuypers",
+  "idx": 0,
+  "ref": "99:1–2",
+  "lab": "A",
+  "theme_ar": "A: زلزلة الأرض وإخراج أثقالها",
+  "note_ar": "طرف A في خياسما كويبرس (§1.1): زلزلة الأرض والأثقال التي تخرجها؛ ومرآته A′ ‏(7–8) — أعمال بمثقال ذرة ستُرى.",
+  "trans_id": "'Apabila bumi diguncangkan dengan guncangan yang dahsyat, bumi mengeluarkan isi perutnya,' (1–2). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'When the earth is shaken with its [final] earthquake and the earth discharges its burdens,' (1–2). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "zalzalahCuypers",
+  "idx": 1,
+  "ref": "99:3–4",
+  "lab": "B",
+  "theme_ar": "B: سؤال الإنسان وتحديث الأرض أخبارها",
+  "note_ar": "طرف B: سؤال الإنسان «ما لها؟» والأرض تحدث أخبارها؛ ونظيره B′ ‏(الآية 6) — صدور الناس أشتاتًا ليروا أعمالهم.",
+  "trans_id": "'dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?” Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)' (3–4). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'And man says, “What is [wrong] with it?” That Day, it will report its news,' (3–4). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "zalzalahCuypers",
+  "idx": 2,
+  "ref": "99:5",
+  "lab": "x",
+  "theme_ar": "x: بأن ربك أوحى لها",
+  "note_ar": "محور السورة عند كويبرس (§1.1.4): «بأن ربك أوحى لها» — الذكر الوحيد لله في هذه السورة يقع في مركز خياسما الجزأين (1–4 و6–8) بالضبط.",
+  "trans_id": "'karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.' (5). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'Because your Lord has inspired [i.e., commanded] it.' (5). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "zalzalahCuypers",
+  "idx": 3,
+  "ref": "99:6",
+  "lab": "B′",
+  "theme_ar": "B′: صدور الناس أشتاتًا",
+  "note_ar": "مرآة B: صدور الناس أشتاتًا ليروا أعمالهم — فالأخبار التي حدثتها الأرض (B) صارت الآن الأعمال نفسها معروضة. وملاحظة: B′ هي الآية 6 فقط (لا 6–8؛ فالآيتان 7–8 هما A′).",
+  "trans_id": "'Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.' (6). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'That Day, the people will depart separated [into categories] to be shown [the result of] their deeds.' (6). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "zalzalahCuypers",
+  "idx": 4,
+  "ref": "99:7–8",
+  "lab": "A′",
+  "theme_ar": "A′: مثقال ذرة خيرًا وشرًا يُرى",
+  "note_ar": "مرآة A: ميزان الذرة — الخير والشر مهما صغرا سيُريان، جوابًا عن الزلزلة وإخراج الأثقال في الافتتاح (A).",
+  "trans_id": "'Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya. Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.' (7–8). [Terjemahan ID DRAF — verifikasi akhir ke PDF Kemenag 2019.]",
+  "trans_en": "'So whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it.' (7–8). [EN translation DRAFT — verify against Saheeh International.]"
+ },
+ {
+  "model": "filQuraysh",
+  "idx": 0,
+  "ref": "105:1–5",
+  "lab": "A",
+  "theme_ar": "A: جيش الفيل — «ألم تر كيف فعل ربك بأصحاب الفيل؟»",
+  "note_ar": "طرف A: سورة 105 كلها — إحباط الهجوم على مكة؛ ومرآته A′ ‏(106:4b) نتيجة تلك الحماية: الأمن من الخوف، حينها وبعدها.",
+  "trans_id": "'Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah? Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia? Dia mengirimkan kepada mereka burung yang berbondong-bondong yang melempari mereka dengan batu dari tanah liat yang dibakar, sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).' (105:1–5).",
+  "trans_en": "'Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant? Did He not make their plan into misguidance? And He sent against them birds in flocks, striking them with stones of hard clay, and He made them like eaten straw.' (105:1–5)."
+ },
+ {
+  "model": "filQuraysh",
+  "idx": 1,
+  "ref": "106:1–2",
+  "lab": "B",
+  "theme_ar": "B: إيلاف قريش — رحلتا الشتاء والصيف",
+  "note_ar": "طرف B: حرية التجارة طوال العام بفضل حماية البيت؛ ونظيره B′ ‏(106:4a) نتيجة تلك التجارة: الشبع رغم سكنى الصحراء.",
+  "trans_id": "'Karena kebiasaan orang-orang Quraisy, (yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas.' (106:1–2).",
+  "trans_en": "'For the accustomed security of the Quraysh — their accustomed security [in] the caravan of winter and summer —' (106:1–2)."
+ },
+ {
+  "model": "filQuraysh",
+  "idx": 2,
+  "ref": "106:3",
+  "lab": "C",
+  "theme_ar": "المركز C: «فليعبدوا رب هذا البيت»",
+  "note_ar": "محور الحلقة بين السورتين: أمر العبادة سببًا للحماية (A) والرزق (B) — وموضوع الشكر الذي يعبّر عن نفسه بزيادة العبادة، كما في السور السابقة (HO).",
+  "trans_id": "Satu ayat (106:3): 'Maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah),' — titik kunci ayat-ayat sekitarnya: perlindungan dan rezeki menuntut syukur berupa ibadah.",
+  "trans_en": "A single verse (106:3): 'Let them worship the Lord of this House,' — the key point of the surrounding verses: protection and provision demand gratitude expressed as worship."
+ },
+ {
+  "model": "filQuraysh",
+  "idx": 3,
+  "ref": "106:4a",
+  "lab": "B′",
+  "theme_ar": "B′: «الذي أطعمهم من جوع» (الشطر الأول من 106:4)",
+  "note_ar": "طرف B′: شطر، لا آية كاملة — تقسيم الآية 106:4 إلى 4a/4b يتبع نثر HO + ملخص المقطع؛ ومخطط PNG لم يُقرأ بصريًّا بعد (انظر modelNote). ونظير B ‏(106:1–2).",
+  "trans_id": "Klausa pertama 106:4: 'yang telah memberi makanan kepada mereka untuk menghilangkan lapar' — hasil perdagangan (B): kekayaan yang cukup untuk kenyang.",
+  "trans_en": "First clause of 106:4: 'Who has fed them, [saving them] from hunger' — the outcome of the trade (B): wealth enough to be well-fed."
+ },
+ {
+  "model": "filQuraysh",
+  "idx": 4,
+  "ref": "106:4b",
+  "lab": "A′",
+  "theme_ar": "A′: «وآمنهم من خوف» (الشطر الثاني من 106:4)",
+  "note_ar": "طرف A′: شطر، لا آية كاملة — انظر ملاحظة B′. ونظير A ‏(105:1–5): هلاك جيش الفيل جوابه أمن دائم.",
+  "trans_id": "Klausa kedua 106:4: 'dan mengamankan mereka dari rasa ketakutan.' — hasil perlindungan (A): aman dari takut serangan itu dan serangan-serangan sesudahnya.",
+  "trans_en": "Second clause of 106:4: 'and made them safe, [saving them] from fear.' — the outcome of the protection (A): safety from the fear of that attack and future attacks."
+ },
+ {
+  "model": "ikhlas",
+  "idx": 0,
+  "ref": "112:1",
+  "lab": "A",
+  "theme_ar": "الافتتاح: الله أحد متفرد",
+  "note_ar": "طرف A — قرينته المرآوية A′ ‏(112:4): وحدانية الله المعلنة في البدء جوابها في الختام نفي كل مماثلة (لا كفؤ له). والمرساة اللفظية: أحد في الطرفين — وهي أيضًا إطار مراصد المطالع للسيوطي.",
+  "trans_id": "'Katakanlah: Dialah Allah, Yang Maha Esa' (112:1) — seruan tauhid yang membuka surah; kata aḥad akan dijawab di A′ (112:4).",
+  "trans_en": "'Say: He is Allah, [who is] One' (112:1) — the call of tawhid opening the surah; the word aḥad will be answered in A′ (112:4)."
+ },
+ {
+  "model": "ikhlas",
+  "idx": 1,
+  "ref": "112:2",
+  "lab": "B",
+  "theme_ar": "الله الصمد الذي يُقصد في الحوائج",
+  "note_ar": "طرف B — قرينته المرآوية B′ ‏(112:3ب): الصمد (الله أزلي إلى المستقبل؛ والكل مفتقر إليه) جوابه ولم يولد (لا بداية له؛ ولا يفتقر إلى أحد). وترجمتا الصمد المستعملتان في الصيغتين («needed by all, needing none» مقابل «the Eternal») صحيحتان كلتاهما عند Heavenly Order.",
+  "trans_id": "'Allah tempat meminta segala sesuatu' (112:2) — Allah dibutuhkan semua makhluk, tanpa membutuhkan siapa pun. [DRAF — dicek ke Kemenag 2019 daring; cek cetakan masih menunggu.]",
+  "trans_en": "'Allah, the Eternal Refuge' (112:2) — Allah is needed by all, needing no one."
+ },
+ {
+  "model": "ikhlas",
+  "idx": 2,
+  "ref": "112:3a",
+  "lab": "C",
+  "theme_ar": "المحور: لم يلد",
+  "note_ar": "المحور الوحيد لهذا النموذج: لم يلد خلاصة الطرفين الخارجيين — الله لا يحتاج خالقًا (B′) ولا يحتاج وارثًا (A′)؛ والولادة رمز انتقال السلطة من سلطة إلى أخرى، فنفيها ينفي كل إله سوى الله (QuranClub). وفي الصيغة 1، 3أ ليست محورًا وحيدًا بل الطرف الأول لزوج المركز C/C′.",
+  "trans_id": "'Dia tidak beranak' (112:3a) — poros cincin: penafian kelahiran menafikan segala sekutu dan pewaris. [DRAF — dicek ke Kemenag 2019 daring; 'tiada' dikoreksi ke 'tidak'; cek cetakan masih menunggu.]",
+  "trans_en": "'He neither begets' (112:3a) — the pivot of the ring: negating birth negates every partner and heir."
+ },
+ {
+  "model": "ikhlas",
+  "idx": 3,
+  "ref": "112:3b",
+  "lab": "B′",
+  "theme_ar": "ولم يولد",
+  "note_ar": "مرآة B: لا بداية لله — جوابًا للصمد بوصفه الأزلي: فإن قُرئ B «the Eternal» (أزلي إلى المستقبل) أجابت B′ بالأزلية إلى الماضي (عمر عابد).",
+  "trans_id": "'dan tidak pula diperanakkan' (112:3b).",
+  "trans_en": "'nor is [He] born' (112:3b)."
+ },
+ {
+  "model": "ikhlas",
+  "idx": 4,
+  "ref": "112:4",
+  "lab": "A′",
+  "theme_ar": "الخاتمة: لا كفؤ له أحد",
+  "note_ar": "مرآة A: كلمة أحد تختم السورة كما تفتتحها — «واحد» البدء هو الله الأحد المتفرد؛ و«واحد» الختام أي مخلوق كان لا يكافئه (Heavenly Order). وقافية أحد↔أحد ختم الحلقة؛ وهي أيضًا إطار مراصد المطالع للسيوطي.",
+  "trans_id": "'Dan tidak ada sesuatu pun yang setara dengan Dia' (112:4). [DRAF — dicek ke Kemenag 2019 daring; 'seorangpun' dikoreksi ke 'sesuatu pun'; cek cetakan masih menunggu.]",
+  "trans_en": "'Nor is there to Him any equivalent' (112:4)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 0,
+  "ref": "112:1",
+  "lab": "A",
+  "theme_ar": "الافتتاح: الله أحد متفرد",
+  "note_ar": "طرف A — قرينته المرآوية A′ ‏(112:4ب): «واحد» الله المتفرد يقابل «واحدًا» من كثير من المخلوقات الأدنى (Heavenly Order).",
+  "trans_id": "'Katakanlah: Dialah Allah, Yang Maha Esa' (112:1).",
+  "trans_en": "'Say: He is Allah, [who is] One' (112:1)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 1,
+  "ref": "112:2",
+  "lab": "B",
+  "theme_ar": "الله الصمد الذي يُقصد في الحوائج",
+  "note_ar": "طرف B — قرينته المرآوية B′ ‏(112:4أ): الله مفتقَر إليه من الكل ولا يفتقر إلى أحد؛ وبخلافه لا يمكن لمخلوق أن يكافئه بنقائصه وحاجاته.",
+  "trans_id": "'Allah tempat meminta segala sesuatu' (112:2). [DRAF — dicek ke Kemenag 2019 daring; cek cetakan masih menunggu.]",
+  "trans_en": "'Allah, the Eternal Refuge' (112:2)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 2,
+  "ref": "112:3a",
+  "lab": "C",
+  "theme_ar": "زوج المركز (1): لم يلد",
+  "note_ar": "الطرف الأول لزوج المركز C/C′: الله لا يلد — وجوابه C′ (لم يولد). وفي النموذج الرئيس 3أ محور وحيد؛ وهنا تقترن بـ3ب عمليةَ ولادة واحدة.",
+  "trans_id": "'Dia tidak beranak' (112:3a). [DRAF — dicek ke Kemenag 2019 daring; 'tiada' dikoreksi ke 'tidak'; cek cetakan masih menunggu.]",
+  "trans_en": "'He neither begets' (112:3a)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 3,
+  "ref": "112:3b",
+  "lab": "C′",
+  "theme_ar": "زوج المركز (2): ولم يولد",
+  "note_ar": "الطرف الثاني لزوج المركز C/C′: الله لم يولد — لا يحتاج والدًا كما لا يحتاج وارثًا (C). ومعًا يؤكدان تفرد الله على كل الأحياء.",
+  "trans_id": "'dan tidak pula diperanakkan' (112:3b).",
+  "trans_en": "'nor is [He] born' (112:3b)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 4,
+  "ref": "112:4a",
+  "lab": "B′",
+  "theme_ar": "لا كفؤ له",
+  "note_ar": "مرآة B: لا مساواة لمخلوق مع الله. وشطر 4أ موثّق من المخطط والتطبيق فقط، لا من نثر المنشور الأصلي.",
+  "trans_id": "'Dan tidak ada sesuatu pun yang setara dengan Dia' — klausa pertama ay. 4 (4a). [DRAF — dicek ke Kemenag 2019 daring; 'seorangpun' dikoreksi ke 'sesuatu pun'; cek cetakan masih menunggu.]",
+  "trans_en": "'Nor is there to Him any equivalent' — first clause of verse 4 (4a)."
+ },
+ {
+  "model": "ikhlasHO",
+  "idx": 5,
+  "ref": "112:4b",
+  "lab": "A′",
+  "theme_ar": "الخاتمة: أحد",
+  "note_ar": "مرآة A: كلمة الختام أحد — «واحد» من كثير من المخلوقات الأدنى. وقافية أحد↔أحد تختم الحلقة؛ وهي أيضًا إطار مراصد المطالع للسيوطي.",
+  "trans_id": "'sesuatu pun' — kata penutup ay. 4 (4b). [DRAF — 'seorangpun' (Redaksi A) dikoreksi mengikuti Kemenag 2019: aḥad ay. 4 dirender 'sesuatu pun'; cek cetakan masih menunggu.]",
+  "trans_en": "'any one' — the closing word of verse 4 (4b)."
+ },
+ {
+  "model": "ikhlasCuypers",
+  "idx": 0,
+  "ref": "112:1",
+  "lab": "A",
+  "theme_ar": "المقطع الأول، العضو 1: الله أحد متفرد",
+  "note_ar": "العضو الطرف الأول؛ يُؤطَّر مع الآية 4 (أحد…أحد؛ هو/له) — «bouclent à merveille l'ensemble des quatre membres» (كويبرس). وداخل المقطع 1–2، هذا العضو متوازٍ ترادفيًا مع الآية 2.",
+  "trans_id": "'Katakanlah: Dialah Allah, Yang Maha Esa' (112:1).",
+  "trans_en": "'Say: He is Allah, [who is] One' (112:1)."
+ },
+ {
+  "model": "ikhlasCuypers",
+  "idx": 1,
+  "ref": "112:2",
+  "lab": "B",
+  "theme_ar": "المقطع الأول، العضو 2: الله الصمد الذي يُقصد في الحوائج",
+  "note_ar": "متوازٍ ترادفيًا مع الآية 1: الله (مكرر في العضوين) أحد والصمد؛ ومعنى الصمد عند كويبرس قريب/مكمّل لـ«أحد» (وأغلب المترجمين: «الأزلي»)؛ واقتراح «الصخرة» أطروحة كويبرس الخاصة ولا يتبناها المختبر.",
+  "trans_id": "'Allah tempat meminta segala sesuatu' (112:2). [DRAF — dicek ke Kemenag 2019 daring; cek cetakan masih menunggu.]",
+  "trans_en": "'Allah, the Eternal Refuge' (112:2)."
+ },
+ {
+  "model": "ikhlasCuypers",
+  "idx": 2,
+  "ref": "112:3",
+  "lab": "A′",
+  "theme_ar": "المقطع الثاني، العضو 1: لم يلد ولم يولد",
+  "note_ar": "المقطع الثاني يقول سلبًا ما ليس الله عليه: لا والد (أب) ولا مولود (ابن). متوازٍ ترادفيًا مع الآية 4 داخل المقطع 3–4؛ ومقترن موضعيًا (تضاديًا) مع الآية 1.",
+  "trans_id": "'Dia tidak beranak dan tidak pula diperanakkan' (112:3). [DRAF — dicek ke Kemenag 2019 daring; 'tiada' draf tim dikoreksi ke 'tidak'; cek cetakan masih menunggu.]",
+  "trans_en": "'He neither begets nor is born' (112:3). [DRAFT — checked against Saheeh; final print check pending.]"
+ },
+ {
+  "model": "ikhlasCuypers",
+  "idx": 3,
+  "ref": "112:4",
+  "lab": "B′",
+  "theme_ar": "المقطع الثاني، العضو 2: لا كفؤ له — أحد",
+  "note_ar": "خاتمة سلبية: لا كفؤ لأحد. العضو الطرف الثاني، يؤطر الكل مع الآية 1 (أحد…أحد؛ هو/له). ومقترن موضعيًا (تضاديًا) مع الآية 2.",
+  "trans_id": "'Dan tidak ada sesuatu pun yang setara dengan Dia' (112:4). [DRAF — dicek ke Kemenag 2019 daring; 'seorang pun' draf tim dikoreksi ke 'sesuatu pun'; cek cetakan masih menunggu.]",
+  "trans_en": "'Nor is there to Him any equivalent' (112:4). [DRAFT — checked against Saheeh; final print check pending.]"
+ },
+ {
+  "model": "falaq",
+  "idx": 0,
+  "ref": "113:1",
+  "lab": "A",
+  "theme_ar": "الافتتاح: الاستعاذة برب الفلق",
+  "note_ar": "طرف A — قرينته المرآوية A′ ‏(113:5): الفجر في البدء جوابه الحاسد في الختام — نور في آخر النفق؛ وسنة قراءتها ثلاثًا تعيد الآية الأخيرة إلى الأولى (QuranClub).",
+  "trans_id": "'Katakanlah: Aku berlindung kepada Tuhan Yang Menguasai subuh' (113:1) — surah dibuka dengan harapan: cahaya fajar.",
+  "trans_en": "'Say: I seek refuge in the Lord of daybreak' (113:1) — the surah opens with hope: the light of dawn."
+ },
+ {
+  "model": "falaq",
+  "idx": 1,
+  "ref": "113:2",
+  "lab": "B",
+  "theme_ar": "شر ما خلق عمومًا",
+  "note_ar": "طرف B — قرينته المرآوية B′ ‏(113:4): شر المخلوقات عمومًا جوابه شر السحر خاصًا — النفاثات من شر الناس، يضحّون بأنفسهم للإضرار، والله خالق السحر لا السحرة (QuranClub). وفي عدّ الرازي (عبر السيوطي، تناسق الدرر ص 180) الآية 2 صيغة عامة؛ والتهديدات الثلاثة الخاصة هي 113:3–5.",
+  "trans_id": "'dari kejahatan makhluk-Nya' (113:2).",
+  "trans_en": "'From the evil of that which He created' (113:2)."
+ },
+ {
+  "model": "falaq",
+  "idx": 2,
+  "ref": "113:3",
+  "lab": "C",
+  "theme_ar": "المحور: ظلمة الليل الغاسق",
+  "note_ar": "محور هذا النموذج: أدنى نقطة في الرحلة — ظلمة فوق ظلمة، لحظة الإحاطة الكاملة — ونقطة التحول أيضًا: ومن هنا تبدأ السورة الصعود بتسمية مصادر الضرر من الأعظم (السحر) إلى الأخف (الحسد). وفي فيديو QuranClub اللاحق: صوت ختام وقب (قلقلة الباء) يرتد كالكرة — فأدنى نقطة تصير نقطة ارتداد.",
+  "trans_id": "'dan dari kejahatan malam apabila telah gelap gulita' (113:3).",
+  "trans_en": "'And from the evil of darkness when it settles' (113:3)."
+ },
+ {
+  "model": "falaq",
+  "idx": 3,
+  "ref": "113:4",
+  "lab": "B′",
+  "theme_ar": "السحر: النفاثات في العقد",
+  "note_ar": "مرآة B: السحر أول شر خاص بعد المحور — انظر ملاحظة B.",
+  "trans_id": "'dan dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul' (113:4).",
+  "trans_en": "'And from the evil of the blowers in knots' (113:4)."
+ },
+ {
+  "model": "falaq",
+  "idx": 4,
+  "ref": "113:5",
+  "lab": "A′",
+  "theme_ar": "الخاتمة: حاسد إذا حسد",
+  "note_ar": "مرآة A: الحسد أخف طبقات الظلمة — رغبة باطنة لا فعل — فتنتهي السورة على عتبة النور وتعود إلى الفجر (QuranClub).",
+  "trans_id": "'dan dari kejahatan pendengki bila ia dengki' (113:5).",
+  "trans_en": "'And from the evil of an envier when he envies' (113:5)."
+ },
+ {
+  "model": "falaqHO",
+  "idx": 0,
+  "ref": "113:1",
+  "lab": "A",
+  "theme_ar": "الافتتاح: رب الفلق",
+  "note_ar": "طرف A — قرينته المرآوية A′ ‏(113:3–5): الاستعاذة المطلوبة في البدء جوابها تفصيل الأخطار في الختام.",
+  "trans_id": "'Katakanlah: Aku berlindung kepada Tuhan Yang Menguasai subuh' (113:1).",
+  "trans_en": "'Say: I seek refuge in the Lord of daybreak' (113:1)."
+ },
+ {
+  "model": "falaqHO",
+  "idx": 1,
+  "ref": "113:2",
+  "lab": "B",
+  "theme_ar": "المركز: شر ما خلق",
+  "note_ar": "مركز هذا النموذج: الصيغة العامة الشاملة للتهديدات الثلاثة الخاصة (الظلمة والسحر والحسد). وفي عدّ الرازي هذه وظيفة 113:2 — عنوان عام لا تهديد رابع.",
+  "trans_id": "'dari kejahatan makhluk-Nya' (113:2).",
+  "trans_en": "'From the evil of that which He created' (113:2)."
+ },
+ {
+  "model": "falaqHO",
+  "idx": 2,
+  "ref": "113:3–5",
+  "lab": "A′",
+  "theme_ar": "التهديدات الثلاثة الخاصة",
+  "note_ar": "مرآة A: التهديدات الثلاثة الخاصة — الظلمة (3) والسحر (4) والحسد (5) — تفصيلًا للصيغة العامة في B.",
+  "trans_id": "'dan dari kejahatan malam apabila telah gelap gulita, dan dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul, dan dari kejahatan pendengki bila ia dengki' (113:3–5).",
+  "trans_en": "'And from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies' (113:3–5)."
+ },
+ {
+  "model": "nas",
+  "idx": 0,
+  "ref": "114:1",
+  "lab": "A",
+  "theme_ar": "رب الناس",
+  "note_ar": "طرف A — قرينه المتوازي A′ ‏(114:4): الملاذ (رب الناس) يقابل الخطر المتقى (الوسواس الخناس). مقابلة موضعية من التطبيق؛ انظر ملاحظة النموذج.",
+  "trans_id": "'Katakanlah: Aku berlindung kepada Tuhan (yang memelihara dan menguasai) manusia' (114:1).",
+  "trans_en": "'Say: I seek refuge in the Lord of mankind' (114:1)."
+ },
+ {
+  "model": "nas",
+  "idx": 1,
+  "ref": "114:2",
+  "lab": "B",
+  "theme_ar": "ملك الناس",
+  "note_ar": "طرف B — قرينه المتوازي B′ ‏(114:5): ملك الناس يقابل الوسوسة في صدور الناس.",
+  "trans_id": "'Raja manusia' (114:2).",
+  "trans_en": "'The Sovereign of mankind' (114:2)."
+ },
+ {
+  "model": "nas",
+  "idx": 2,
+  "ref": "114:3",
+  "lab": "C",
+  "theme_ar": "إله الناس",
+  "note_ar": "طرف C — قرينه المتوازي C′ ‏(114:6): إله الناس يقابل مصدر الوسوسة (الجنة والناس). والصفات الثلاث 1–3 سلسلة واحدة بلا عطف (بلا واو) — «كأنها صفة واحدة» عند البقاعي.",
+  "trans_id": "'Sembahan manusia' (114:3).",
+  "trans_en": "'The God of mankind' (114:3)."
+ },
+ {
+  "model": "nas",
+  "idx": 3,
+  "ref": "114:4",
+  "lab": "A′",
+  "theme_ar": "الوسواس الخناس",
+  "note_ar": "موازي A: تهديد واحد — الوسوسة — يُشرح في الآيتين التاليتين (5–6). وعند الرازي (عبر السيوطي، تناسق الدرر ص 180) هذا هو «التهديد الواحد» مقابل الصفات الثلاث.",
+  "trans_id": "'Dari kejahatan (bisikan) syaitan yang biasa bersembunyi' (114:4).",
+  "trans_en": "'From the evil of the retreating whisperer' (114:4)."
+ },
+ {
+  "model": "nas",
+  "idx": 4,
+  "ref": "114:5",
+  "lab": "B′",
+  "theme_ar": "يوسوس في صدور الناس",
+  "note_ar": "موازي B: موضع الوسوسة — صدور الناس — يقابل ملك الناس (2).",
+  "trans_id": "'yang membisikkan (kejahatan) ke dalam dada manusia' (114:5).",
+  "trans_en": "'Who whispers [evil] into the breasts of mankind' (114:5)."
+ },
+ {
+  "model": "nas",
+  "idx": 5,
+  "ref": "114:6",
+  "lab": "C′",
+  "theme_ar": "من الجنة والناس",
+  "note_ar": "موازي C: مصدر الوسوسة (الجنة والناس) يقابل إله الناس (3). وكلمة الناس الخامسة — خاتمة السورة وخاتمة القرآن؛ وإطار المراصد: تُفتتح وتُختم بكلمة الناس.",
+  "trans_id": "'dari (golongan) jin dan manusia' (114:6).",
+  "trans_en": "'From among the jinn and mankind' (114:6)."
+ }
+]
