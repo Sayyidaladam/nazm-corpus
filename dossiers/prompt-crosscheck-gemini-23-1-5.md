@@ -1,0 +1,16 @@
+# Prompt Crosscheck Gemini — QS 23 Al-Mu'minun 23:1–5
+
+Konteks: Kamu memeriksa dossier korpus Al-Qur'an rentang QS 23 Al-Mu'minun ayat 1–5 (pembuka surah, Juz 18) yang disusun dari teks Arab Tanzil (quran-uthmani-txt2.txt, SHA-256 terverifikasi), QAC Leeds (corpus.quran.com), Quran.com API v4, AlQuranCloud, surahquran.com, dan qurano.com. Transliterasi memakai SKB 1987; terjemahan Kemenag 2019 + Saheeh International; Bimas TIDAK dapat dibaca pada rentang ini (gagal), sehingga terjemahan Kemenag diganti Quran.com resource 33 (R33, redaksi ketiga, DRAF). Periksa 10 klaim berikut satu per satu; untuk tiap klaim beri putusan BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI beserta bukti singkat (kutip angka atau ayat yang relevan). Jangan menambah klaim baru.
+
+## Klaim
+
+1. **NTOK dan karakter.** Token QAC per ayat 23:1–5 adalah 3 / 5 / 5 / 4 / 4 = 21; karakter Arab Tanzil 67 / 41 / 43 / 40 / 41 = 232 (23:1 termasuk basmalah). Baris Tanzil 23:1 diawali 4 kata basmalah yang BUKAN token QAC; QS 23 TANPA muqatta'ah. Baseline QS 23: mentah 1.091 kata − 4 basmalah − 37 waqf = 1.050 token harapan.
+2. **Akar baru: 0; lema baru: 0.** Kesepuluh akar (f-l-ḥ, ʾ-m-n, ṣ-l-w, kh-sh-ʿ, l-gh-w, ʿ-r-ḍ, z-k-w, f-ʿ-l, f-r-j, ḥ-f-ẓ) berpreseden; tanpa preseden QS 3–4: 7 lema (*aflaḥa, farj, fāʿil, khāshiʿ, laghw, muʿriḍ, ḥāfiẓ*).
+3. **Lokus DRAF: 1; saksi ẓarf baru: 0.** 9 TERVALIDASI + 1 DRAF (*ṣalāh* 23:2:4) + 11 fungsi; nama diri 0. Blok saksi 3091–3100 tidak terpakai; penolakan *fī* 23:2:3 dan *ʿani* 23:3:3 P fungsi.
+4. **Waqf: 0** di rentang ini; ۗ (U+06D7), ۜ (U+06DC), ۘ (U+06D8), ۛ (U+06DB), dan sajdah ۩ (U+06E9) 0× di seluruh QS 23. Waqf kumulatif token mandiri s.d. 22:78 = 2.913.
+5. **Batas mushaf.** Kelima ayat: halaman 342, rukuk 295, hizb 35, rubʿ 137, Juz 18 (QC + AQC sepakat 5/5).
+6. **QC v4 dan AQC.** QC kata murni cocok 5/5 (= NTOK); strict 1/5; 5/5 sesudah strip tatweel + tanpa-basmalah 23:1; tatweel QC 3 vs Tanzil 0. AQC == Tanzil strict 5/5; U+06ED/U+06E2/U+0621/U+0654/tatweel semuanya 0 vs 0; residu 0. D-5839/D-6039: HIDUP 0 lokus; DIVERGENSI 0.
+7. **Qurano.** Slug `23-al-muminun`, `23-al-mukminun`, `23-muminun` masing-masing 404 (548 byte); `23-al-mu-minun` 200 untuk kelima ayat (ayat 1: 21.432 byte); rasio Qurano/Wajiz 0,8602 / 0,8602 / 0,9348 / 1,0000 / 0,9746; tidak ada BLEED isi (judul tetangga 0×); Arab Qurano imla'i, kesesuaian via judul+nomor+ringkas=Wajiz.
+8. **D-1503 tidak berubah.** Frasa unik 2-kata 7, 3-kata 7, total 14; 23:5 grup 2 bersama 70:29, 23:1–23:4 grup 1. Paralel: 23:1 ↔ 87:14/91:9 (*qad aflaḥa*), 23:3 ↔ 10:7 (*wa-alladhīna hum ʿani*).
+9. **Rujukan Tahlili 4 + duplikat parsed.** Tahlili 23:1–5 memuat 4 rujukan Qur'an bernomor (47:24, 20:14, 91:9, 24:30), semuanya terverifikasi terhadap Tanzil. **Duplikat tafsir: 1 pasang** — Wajiz 23:1 = 23:2 byte-identik 337 kar; 29/30 blok unik.
+10. **D-1472, asbab, qiraat, E8.** D-1472 terjemahan-saja 5/5 strong; teks utuh mentah 3/5 (23:1 pendahuluan surah menempel — kandidat analog R-QS22-01, BELUM diputuskan; 23:5 spasi catatan kaki). Segmen 23:1 pasca-`]]` (Shihab 157 kar/20 kata, Muntakhab 158 kar/20 kata) diawali "Kemenangan bagi". Asbab: 0 kandidat. Qiraat: 0 lokus ('dibaca' 1× generik). E8 TERBUKA ("malaikat" 0×; "Jibril" 0×).

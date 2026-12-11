@@ -1,0 +1,16 @@
+# Prompt Crosscheck OpenClaw — QS 23 Al-Mu'minun 23:1–5
+
+Konteks: Kamu memeriksa dossier korpus Al-Qur'an rentang QS 23 Al-Mu'minun ayat 1–5 (pembuka surah, Juz 18) yang disusun dari teks Arab Tanzil (quran-uthmani-txt2.txt, SHA-256 terverifikasi), QAC Leeds (corpus.quran.com), Quran.com API v4, AlQuranCloud, surahquran.com, dan qurano.com. Transliterasi memakai SKB 1987; terjemahan Kemenag 2019 + Saheeh International; Bimas TIDAK dapat dibaca pada rentang ini (gagal), sehingga terjemahan Kemenag diganti Quran.com resource 33 (R33, redaksi ketiga, DRAF). Periksa 10 klaim berikut satu per satu; untuk tiap klaim beri putusan BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI beserta bukti singkat (kutip angka atau ayat yang relevan). Jangan menambah klaim baru.
+
+## Klaim
+
+1. **Transliterasi: 4 selisih skrip-vs-QAC** (dipakai bentuk QAC): 23:1 *l-muʾminūna*→*l-mu'minūna*; 23:3 *llaghwi*→*l-laghwi*, *muʿriḍūna*→*muʿ'riḍūna*; 23:4 *lilzzakawāti*→*lilzzakati*.
+2. **Codepoint.** Total rentang: sukun 14, syaddah 9, waslah 9, dagger-alif 5; maddah/fathatan/dammatan/kasratan/U+0621/U+0654/U+06DF/U+06E2/U+06E5/U+06E6/U+06E7/U+06ED/U+06E0/U+06D5/tatweel semuanya 0.
+3. **Keputusan kelas dan lema.** 23:1:1 *qad* CERT fungsi; 23:2:4 *ṣalāh* N DRAF; 23:2:3 *fī* dan 23:3:3 *ʿani* P fungsi bukan saksi; 23:3:1/23:4:1/23:5:1 *wa-alladhīna* CONJ fungsi; akar baru 0, lema baru 0.
+4. **Terjemahan.** Saheeh: 44/46/38/35/38 = 201 kar, `<sup>` 0. R33: mentah = bersih 43/42/81/32/38 = 236 kar, `<sup>` 0. Pra-2019: 51/53/87/38/41 = 270 kar. Rasio R33-bersih vs pra-2019: 0,9149 / 0,8211 / 0,9524 / 0,9143 / 0,8101.
+5. **Bimas dan Bayna.** Bimas web-api 403, 34 byte, md5 `733f2b119fcb5a31e3b9656575ebee4a`; attempt/site 200, 4.999 byte, md5 `1caa43f0912bba57f94bc772dec7c13a` — shell SPA tanpa data ayat. Bayna.co 404, 5.418 byte, md5 `00e08d6da923a334eebe5fe88d523c39`.
+6. **Panjang tafsir.** Tahlili 4.319 kar / 602 kata (Arab 253 kar); Wajiz 1.826 / 255; Jalalayn 526 / 79; Mokhtasar 819 / 110; Shihab 5.107 / 714; Muntakhab 5.123 / 720. Muntakhab +11 kar di 23:1, +1 kar di 23:2–23:4, +2 kar di 23:5; segmen terjemahan 23:1 sama 20 kata. **Duplikat: Wajiz 23:1 = 23:2 (337 kar); 29/30 blok unik.**
+7. **Isi tafsir.** Tahlili 23:1: tujuh sifat mulia diawali iman. Tahlili 23:2: tiga perkara khusyuk (paham bacaan, ingat Allah, munajat) dengan kutipan 47:24 dan 20:14. Wajiz 23:1 = 23:2 mencakup ayat 1–2, rujukan al-Baqarah/2:45–46 tertulis "2: 4546". Pendahuluan surah menyebut Makkiyyah 118 ayat.
+8. **Qurano.** Slug `23-al-muminun`/`23-al-mukminun`/`23-muminun` 404 (548 byte); `23-al-mu-minun` 200 kelima ayat (md5 ayat-1 `7ddfcef63a2ce6a68cd855d02392d0cb`, 21.432 byte); Qurano 337/337/304/118/734 kar vs Wajiz 337/337/302/118/732 kar; tanpa BLEED isi ("Al-Mu'minun Ayat N" ×7 per halaman, tetangga 0×).
+9. **D-1503.** Strip-rub 98/773, keep-rub 97/772 (tidak berubah); 23:5 grup 2 bersama 70:29. Frasa unik 2-kata 7, 3-kata 7, total 14. Paralel: *qad aflaḥa* 23:1/87:14/91:9; ayat utuh 23:5 = 70:29.
+10. **Morfologi.** 21/21 lokus; berkonten 10 (9 TERVALIDASI / 1 DRAF / 0 nama diri) + 11 fungsi. Kelas berkonten N 9, V 1; fungsi PRON 4, CONJ 3, P 2, CERT 1, REL 1. Akar berbeda 10, lema 10, berlema ganda 0. Hamka dan Mishbah TIDAK ADA untuk QS 23; F-334 tetap 95, TIDAK TERUKUR.
