@@ -1,0 +1,16 @@
+# Prompt Cross-Check Gemini — QS 21 Al-Anbiya' 21:61–65
+
+**Konteks:** Dossier rentang QS 21 Al-Anbiya' 21:61–65 (5 ayat, Juz 17). QS 21 terdiri dari 112 ayat; basmalah ada di 21:1 dan QS 21 tanpa muqatta'ah pembuka (di luar rentang ini). Teks Arab HANYA dari Tanzil (quran-uthmani-txt2.txt). Terjemahan Kemenag 2019 tidak dapat dibaca dari Bimas (gagal); §3.5 memakai Quran.com resource 33 (R33) dengan label DRAF. Hamka dan Mishbah TIDAK ADA untuk QS 21 di sumber lokal. **JANGAN KIRIM prompt ini — hanya ditulis untuk koordinator.**
+
+Periksa 10 klaim berikut dari dossier `dossier-anbiya-21-61-65.md` dan jawab untuk tiap klaim: BENAR / SALAH / TIDAK DAPAT DIPERIKSA, beserta bukti singkat (kutip sumber primer yang kamu baca, bukan dossier itu sendiri).
+
+1. **NTOK 39.** 21:61 = 8 kata, 21:62 = 6, 21:63 = 9, 21:64 = 7, 21:65 = 9 (token waqf bukan kata; tidak ada basmalah di rentang ini). Periksa dengan menghitung kata pada teks Uthmani standar per ayat.
+2. **Waqf 0.** Kelima ayat 21:61–65 tanpa tanda waqf mandiri. Periksa pada mushaf Uthmani.
+3. **Akar baru 2; lema baru 2.** Akar n-ṭ-q lokus pertama 63:9 *yanṭiqūna* (lema *naṭaqa*) dan n-k-s lokus pertama 65:2 *nukisū* (lema *nakasa*) — keduanya belum muncul di QS 1–20 maupun 21:1–60. Periksa: apakah ada lokus akar n-ṭ-q atau n-k-s yang lebih awal?
+4. **Lokus DRAF 2; nama diri 1.** 61:6 *l-nāsi* N lema *nās* (DRAF, preseden kata-sama mayoritas DRAF); 62:5 *biālihatinā* N lema *ilāh* (DRAF); 62:6 *yāib'rāhīmu* PN tanpa akar QAC, status nama diri. Periksa kewajaran alasan ini pada Corpus.Quran.com.
+5. **Saksi ẓarf baru 0.** Tidak ada lokus LOC/T berkonten; *ʿalā* P fungsi (61:4, 65:3) bukan saksi. Periksa: apakah ada lokus ẓarf berakar lain yang terlewat di 21:61–65?
+6. **D-1472 lokal 5/5 strong** (terjemahan-saja maupun teks utuh). Kolom Shihab/Muntakhab surahquran: kelima ayat tanpa catatan kaki "( 1 )". Muntakhab +2 karakter di kelima ayat; Shihab 61–65 tidak menutup kalimatnya sendiri. Periksa dengan membandingkan teks Shihab vs Muntakhab per ayat.
+7. **Bimas gagal; Bayna.co mati.** Bimas web-api 403; attempt/site quran.kemenag.go.id 200 tetapi hanya cangkang SPA Angular 4.999 byte tanpa data ayat. Bayna.co 404. Periksa: apakah quran.kemenag.go.id memang tidak menyajikan data ayat 21:61 tanpa JavaScript?
+8. **Qurano slug `21-al-anbiya` benar (percobaan pertama 200); ringkas=Wajiz.** Qurano 21:61–65 lengkap (ringkas 339/198/379/372/513 karakter). Rasio karakter Qurano/Wajiz: 1,0000 / 1,0102 / 1,0026 / 1,0000 / 0,9734 (65 ekor redaksi berbeda). Duplikat byte-identik 0; BLEED 0. Arab Qurano imla'i, bukan Uthmani. Periksa pada qurano.com dan surahquran.com.
+9. **D-1503 tidak berubah: 98/773 strip, 97/772 keep.** Paralel terkuat: 21:65 ↔ 11:79 dan 17:102 (*laqad ʿalim'ta mā*, 3 kata); 21:62 ↔ 21:59 (*hādhā biālihatinā*); 21:63 *qāla bal* 6 ayat. Periksa: apakah paralel-paralel ini memang ada, dan apakah ada paralel 4+ kata lain yang terlewat?
+10. **Qiraat 1 sub-lokus; asbab 0 kandidat; E8 tetap TERBUKA.** Jalalayn 62: *a-anta* dapat dibaca A'anta dan A-anta. Tidak ada asbab nuzul dan tidak ada penyebutan malaikat/Jibril di keenam kolom tafsir rentang ini. Periksa: apakah ada penyebutan qiraat, sabab nuzul, atau ujaran malaikat lain di tafsir untuk 21:61–65?

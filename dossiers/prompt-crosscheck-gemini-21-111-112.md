@@ -1,0 +1,16 @@
+# Prompt Crosscheck Gemini — QS 21 Al-Anbiya' 21:111–112
+
+Konteks: Kamu memeriksa dossier korpus Al-Qur'an rentang QS 21 Al-Anbiya' ayat 111–112 (Juz 17, dua ayat penutup surah) yang disusun dari teks Arab Tanzil (quran-uthmani-txt2.txt, SHA-256 `4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f`), QAC Leeds (corpus.quran.com), Quran.com API v4, AlQuranCloud, surahquran.com, dan qurano.com. Transliterasi memakai SKB 1987; terjemahan Kemenag 2019 + Saheeh International; Bimas TIDAK dapat dibaca pada rentang ini (gagal), sehingga terjemahan Kemenag diganti Quran.com resource 33 (R33, redaksi ketiga, DRAF). Periksa 10 klaim berikut satu per satu; untuk tiap klaim beri putusan BENAR / SALAH / TIDAK DAPAT DIVERIFIKASI beserta bukti singkat (kutip angka atau ayat yang relevan). Jangan menambah klaim baru.
+
+## Klaim
+
+1. **NTOK dan karakter.** Token QAC per ayat 21:111–112 adalah 8 / 10 = 18; karakter Arab Tanzil 65 / 91 = 156. Waqf mandiri 1 (ۗ sesudah kata 4 di 112); tidak ada basmalah di rentang ini. Baseline QS 21: mentah 1.235 kata − 4 basmalah − 62 waqf = 1.169 token harapan; sajdah 0; ۜ/ۘ 0×.
+2. **Akar baru: 0; lema baru: 0.** Ke-11 akar (d-r-y, f-t-n, m-t-ʿ, ḥ-y-n, q-w-l, r-b-b, ḥ-k-m, ḥ-q-q, r-ḥ-m, ʿ-w-n, w-ṣ-f) semuanya berpreseden di .md pola eksak dan JSON lab; ke-11 lema (*darā*, *fitnah*, *matāʿ*, *ḥīn*, *qāla*, *rabb*, *ḥakama*, *ḥaqq*, *raḥmān*, *mustaʿān*, *waṣafa*) semuanya sudah ada sebelum rentang ini.
+3. **Lokus DRAF: 0; nama diri 0; saksi ẓarf baru: 0.** Ke-12 lokus berkonten TERVALIDASI. Saksi baru 0, penolakan 1 (111:8 *ḥīnin*, N lema *ḥīn* TERVALIDASI, bukan T/LOC QAC); 2921–2930 tidak terpakai.
+4. **Waqf: 1.** ۗ sesudah kata 4 di 112. QS 21 keseluruhan: waqf 62 (ۖ 30, ۚ 20, ۗ 9, ۞ 3), ۜ/ۘ/sajdah ۩ 0×.
+5. **Batas mushaf.** Halaman 331, rukuk 284, hizb 33, rubʿ 132, Juz 17 kedua ayat (QC + AQC sepakat 2/2).
+6. **QC v4 dan AQC.** QC kata cocok 2/2 (= NTOK); strict 0/2; 2/2 sesudah strip tatweel. Tatweel QC 3 vs Tanzil 0 (111:6, 112:1, 112:6). AQC: 112 identik mentah dengan Tanzil; 111 U+06ED +1, U+06E2 +1, U+0621 0 vs 0, U+0654 0 vs 0; strip-06ED+06E2+tatweel 2/2; residu 0. D-5839/D-6039 tidak terpicu: HIDUP 0 lokus, DIVERGENSI 0 lokus.
+7. **Qurano.** Slug kandidat pertama `21-al-anbiya` 200 untuk 21:111 (14.999 byte) dan 21:112 (24.263 byte); kandidat lain tidak dicoba; judul "Al-Anbiya' Ayat 111/112" benar per ayat; rasio kar Qurano/Wajiz 1,0000 / 1,0028; tidak ada BLEED; Arab Qurano imla'i, bukan Uthmani.
+8. **D-1503 tidak berubah.** Frasa unik 2-kata 9, 3-kata 11, total 20; kedua ayat grup 1 dan maksimal unik frasa 4+ kata (seluruh ayat). Paralel antara lain 21:112 ↔ 12:18 (*l-mustaʿānu ʿalā mā taṣifūna*), 21:111 ↔ 2:36/7:24 (*wamatāʿun ilā ḥīnin*), 21:111 ↔ 21:109 (*wa-in adrī*).
+9. **Rujukan Tahlili 1 + duplikat parsed.** Tahlili 112 memuat ( al-A‘rāf/7: 89 ), BENAR vs Tanzil; REF_PAT 0, REF_PAT2 1. Duplikat tafsir: TIDAK ADA — 12/12 sel unik (sha256 berbeda).
+10. **D-1472, asbab, qiraat, E8.** D-1472 terjemahan-saja 2/2 strong dan teks utuh 2/2 (D-7482 maupun D-7237); Muntakhab +2 kar per ayat; "( 1 )" 0×. Asbab nuzul: 0 kandidat (seluruh pola pemicu 0×). Qiraat: 1 sub-lokus varian (112:1 *qāla*/*Qul* menurut Jalalayn, DRAF). E8 tetap TERBUKA ("malaikat" 1× di Wajiz 112, "Jibril" 0×).
