@@ -79,7 +79,7 @@
 | 1 | al-Omari 2024 (Taiz, dibaca penuh, 25 hlm.) | Pembanding akademik BARU | Bukan skema ayat — koherensi/estetika tematik; "structural symmetry" hanya frasa abstrak (lihat §2.2) | TIDAK |
 | 2 | "نظام واژگانی سوره بروج…" (qd.razavi.ac.ir, Persia) | Disaring abstrak saja | Jaringan leksikal/kognitif keteguhan iman; tanpa skema ayat di abstrak | TIDAK |
 | 3 | Fakihi & Zibaei, "سوره مبارکه بروج لایه‌ای سبک‌شناسی" (profdoc.um.ac.ir, Persia) | Disaring abstrak saja | Stilistika berlapis (leksikal, fonetik, saj'), tanpa klaim cincin/pusat di abstrak | TIDAK |
-| 4 | Muhlis 2024, "Analisis Saj'u pada Al-Quran Surah Al-Buruj (Kajian Ilmu Badi')" (CORE, DOI 10.46870/jurnalbsa.v4i1.1057) | Hanya terindeks di CORE; teks penuh TIDAK terbaca, DOI tidak resolve (404) | Kajian saj'/badi' menurut judul — bukan skema cincin | TIDAK |
+| 4 | Muhlis 2024, "Analisis Saj'u pada Al-Quran Surah Al-Buruj (Kajian Ilmu Badi')" (*Al-Muallaqat* 4(1), 44–54; DOI 10.46870/jurnalbsa.v4i1.1057 mati/404) | TERBACA PENUH 2026-12-10 dari OJS STAIN Majene (11 hlm.): katalog saj' semata; pasangan (10,11) hanya resonansi fonetis lemah, bukan dukungan pusat 10–11 [Koreksi 2026-12-10: sebelumnya "teks penuh TIDAK terbaca"] | Kajian saj'/badi' — bukan skema cincin | TIDAK |
 | 5 | TafsirLab QS 85 (tafsirlab.com) | Populer | Blok III = 10–11 sebagai blok sendiri (6 blok: 1–3 / 4–9 / 10–11 / 12–16 / 17–20 / 21–22) — **kompatibel dengan pusat 10–11**, tapi bacaan populer linier, tanpa klaim cincin | TIDAK |
 | 6 | QuranArchitecture QS 85 | Populer (sudah dikenal polanya) | Tahap 3 = 10–11 ("Two ways of acting receive two announcements") — batas cocok dengan pusat 10–11, tanpa klaim cincin | TIDAK |
 
@@ -117,7 +117,7 @@ Kueri EN + AR + FA: nama surah (Al-Ikhlas/Al-Buruj, الإخلاص/البروج,
 
 | # | Basis data | Cara kueri | Hasil |
 |---|---|---|---|
-| 1 | CORE | API v3 `api.core.ac.uk/v3/search/works?q=…&limit=10` (4 kueri: Ikhlas ring, Buruj chiastic, Omer Abid, "al-Buruj") | **Berhasil.** Ikhlas: hasil teratas tesis Indonesia tentang lembaga bernama "Al-Ikhlas" + 1 artikel tafsir Sahl al-Tustari QS 112 (2024, PDF CORE — tafsir sufi, bukan struktur; tidak dibaca penuh, dicatat). Buruj: 1 artikel saj' Muhlis 2024 (DOI 10.46870/jurnalbsa.v4i1.1057 — DOI 404, tidak terbaca) + tesis pesantren "Al-Buruj". Abid: 0 relevan (arsip foto Omer Stewart). Catatan: pencarian CORE OR/fuzzy — totalHits jutaan, relevansi rendah. |
+| 1 | CORE | API v3 `api.core.ac.uk/v3/search/works?q=…&limit=10` (4 kueri: Ikhlas ring, Buruj chiastic, Omer Abid, "al-Buruj") | **Berhasil.** Ikhlas: hasil teratas tesis Indonesia tentang lembaga bernama "Al-Ikhlas" + 1 artikel tafsir Sahl al-Tustari QS 112 (2024, PDF CORE — tafsir sufi, bukan struktur; tidak dibaca penuh, dicatat). Buruj: 1 artikel saj' Muhlis 2024 (*Al-Muallaqat* 4(1), 44–54; DOI 10.46870/jurnalbsa.v4i1.1057 — DOI 404, saat itu belum terbaca; TERBACA PENUH 2026-12-10 dari OJS Majene) + tesis pesantren "Al-Buruj". Abid: 0 relevan (arsip foto Omer Stewart). Catatan: pencarian CORE OR/fuzzy — totalHits jutaan, relevansi rendah. |
 | 2 | BASE | curl `base-search.net/Search/Results?lookfor=…` | **Terhalang bot-wall** ("Making sure you're not a bot!", 7.367 byte). Fallback pencarian web `site:base-search.net` = 0 hasil. |
 | 3 | OpenAlex | API `api.openalex.org/works?search=…` (5 kueri + 1 ulangan) | **Rate limit habis** — *"Insufficient budget… daily budget shared by everyone on your network's IP address… $0 remaining; resets at midnight UTC"*. Ulangan setelah jeda tetap sama. Perlu API key (gratis, via email) untuk kueri ulang. |
 | 4 | Semantic Scholar | API `api.semanticscholar.org/graph/v1/paper/search?query=…` (5 kueri + 1 ulangan) | **429 Too Many Requests** pada semua percobaan, termasuk ulangan. Perlu API key untuk kueri ulang. |
@@ -161,6 +161,6 @@ Catatan: nomor 17 membuat total jalur 17 (16 basis data yang diminta + SID dihit
 1. **Kueri ulang OpenAlex + Semantic Scholar dengan API key gratis** (masing-masing butuh key; OpenAlex: POST api.openalex.org/api-keys dengan email pengguna) — satu-satunya basis data besar yang belum terkueri sama sekali.
 2. **Live browser untuk BASE / JSTOR / Brill / De Gruyter OA / DART-Europe / Magiran** bila lab menilai lubang bot-wall perlu ditutup.
 3. **B8 (pencatatan pembanding):** kandidat pencatatan — al-Omari 2024 (QS 85, pembanding koherensi, dibaca penuh), Arefi & Yazdani 2025 (QS 112, stilistika kata, dibaca penuh), QuranClub QS 112 + TafsirLab QS 85 (populer). Putusan pencatatan ada pada pengguna/lab.
-4. **CORE saj' QS 85 (Muhlis 2024):** DOI tidak resolve (404) — bila lab mau, cari teks penuh lewat judul + jurnal *Jurnal BSA* (Jurnal Bahasa dan Sastra Arab?) — di luar tugas ini.
+4. **CORE saj' QS 85 (Muhlis 2024):** DOI tidak resolve (404) — TERBACA PENUH 2026-12-10 dari OJS STAIN Majene (11 hlm.): katalog saj' semata; pasangan (10,11) hanya resonansi fonetis lemah, bukan dukungan pusat 10–11. Sitasi benar: *Al-Muallaqat* 4(1), 44–54; "Jurnal BSA" hanya slug DOI lama, bukan nama jurnal.
 
 *— Laporan Tim E (basis data), 2026-12-10. Riset saja; tanpa perubahan model, standar, atau prototipe.*
