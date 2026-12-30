@@ -116,7 +116,7 @@ Tidak ada lokus lema *ism* (DRAF s-m-w hanya lema *ism* — 120:3 *l-samāwāti*
 
 **Tidak ada saksi ẓarf baru di rentang ini** — tidak ada satu pun lokus LOC. **Saksi bebas berikutnya tetap 171.**
 
-Bukan saksi: 119:12 *taḥtihā* = N TERVALIDASI (lema *taḥt*, akar t-ḥ-t) — preseden 4:13:12, 5:12:35, 5:66:15, 5:85:8 *taḥtihā* N; asimetri *fawq* LOC vs *taḥt* N (P94) tetap terbuka tanpa perkembangan baru selain lokus ini (P238). 119:4 *yawmu* = T berkonten (lema *yawm*, akar y-w-m TERVALIDASI); 119:16 *abadan* = T berkonten (lema *abad*, akar ʾ-b-d TERVALIDASI; preseden 5:24:6) — ẓarf zaman berakar, tetapi kelasnya T, bukan LOC; BUKAN saksi mengikuti konvensi QS 5 (D-7525). 116:14 *dūni* = N TERVALIDASI (lema *dūn*; preseden 76:4 — berbeda dengan *dūna* LOC; P115). 116:1 *wa-idh* = CONJ fungsi (tag pertama QAC CONJ — sama dengan 111:1, 110:21/27/43/47, P211). 117:19 *falammā* = REM fungsi. Tidak ada lokus *fawq*/*ʿinda*/*bayna* (LOC). (D-8311)
+Bukan saksi: 119:12 *taḥtihā* = N TERVALIDASI (lema *taḥt*, akar t-ḥ-t) — preseden 4:13:12, 5:12:35, 5:66:15, 5:85:8 *taḥtihā* N; asimetri *fawq* LOC vs *taḥt* N (P94) DIPUTUSKAN pengguna 2026-12-30 (R-QS5-12/Q35): asimetri *fawq* LOC vs *taḥt* N dicatat sebagai konvensi per kata, tidak diseragamkan surut; lokus ini tidak mengubahnya (P238). 119:4 *yawmu* = T berkonten (lema *yawm*, akar y-w-m TERVALIDASI); 119:16 *abadan* = T berkonten (lema *abad*, akar ʾ-b-d TERVALIDASI; preseden 5:24:6) — ẓarf zaman berakar, tetapi kelasnya T, bukan LOC; BUKAN saksi mengikuti konvensi QS 5 (D-7525). 116:14 *dūni* = N TERVALIDASI (lema *dūn*; preseden 76:4 — berbeda dengan *dūna* LOC; P115). 116:1 *wa-idh* = CONJ fungsi (tag pertama QAC CONJ — sama dengan 111:1, 110:21/27/43/47, P211). 117:19 *falammā* = REM fungsi. Tidak ada lokus *fawq*/*ʿinda*/*bayna* (LOC). (D-8311)
 
 ### §4.5 Lema
 
@@ -192,11 +192,11 @@ Per ayat: 715/101, 665/89, 389/53, 577/79, 244/38; Arab 0.
 - Kelima ayat **strong di bawah normalizer baru (D-7482) dan di bawah D-7237 lama** (tidak ada divergensi normalizer di rentang ini — tidak ada apostrof awal). **D-1472 menjadi 529/530** (524 + 5) — satu-satunya ayat yang tidak strong tetap 5:2.
 - Panjang teks utuh = bagian terjemahan: Shihab/Muntakhab 637/639, 416/417, 261/263, 331/333, 192/193 kar; bagian terjemahan kata 89/89, 57/57, 34/34, 44/44, 26/26 = 250 tiap-tiap.
 
-Catatan: **tidak ada Shihab terpotong di rentang ini** — kelima teks Shihab berakhir di batas kalimat lengkap; selisih vs Muntakhab hanya tanda penutup — pola D-1472 biasa, bukan pemotongan di tengah kalimat seperti Shihab 5:91 (P163/Q59 tetap terbuka sebagai pertanyaan tentang 5:91 saja). (D-8317)
+Catatan: **tidak ada Shihab terpotong di rentang ini** — kelima teks Shihab berakhir di batas kalimat lengkap; selisih vs Muntakhab hanya tanda penutup — pola D-1472 biasa, bukan pemotongan di tengah kalimat seperti Shihab 5:91 (P163/Q59 — DIPUTUSKAN pengguna 2026-12-30, B4: Shihab 5:91 terpotong dicatat apa adanya, ditutup sebagai "dicatat"; lihat §9.4). (D-8317)
 
-### §5.8 Asbab — TIDAK ADA klaim formal baru; daftar TAHAN DRAF tetap 20 ayat
+### §5.8 Asbab — TIDAK ADA klaim formal baru; daftar TAHAN DRAF 20 ayat di rentang ini, 22 ayat sesudah putusan B2 (DIPUTUSKAN pengguna 2026-12-30)
 
-**Daftar TAHAN DRAF tetap 20 ayat**: 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107 — tidak bertambah di rentang ini.
+**Daftar TAHAN DRAF (keadaan s.d. rentang ini) 20 ayat**: 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107 — tidak bertambah di rentang ini. **DIPUTUSKAN pengguna 2026-12-30 (B2 + R-QS5-05): daftar resmi asbab DRAF QS 5 menjadi 22 ayat** dengan tambahan 5:2 dan 5:3 (dossier 5:1–5 §5.8); semuanya tetap TAHAN DRAF, belum terverifikasi dari sumber primer.
 
 Hit pola asbab diperiksa dan ditolak sebagai non-klaim: hit 'sebab' di Wajiz 5:116 ("Sebab, Engkau mengetahui apa yang ada pada diriku...") adalah alasan umum; hit 'sebab' di Shihab/Muntakhab 5:116 ("Sebab Engkau Maha Mengetahui...") adalah alasan umum; hit 'sebab' di Shihab/Muntakhab 5:118 ("oleh sebab perbuatan yang mereka lakukan") adalah alasan umum; hit 'sebab' ×2 di Jalalayn 5:119 ("sebab hari itu adalah hari pembalasan"; "oleh sebab ketaatan terhadap-Nya") adalah alasan umum. Tidak ada frasa "turunlah ayat"/"turunnya ayat" di rentang ini (0 hit). (D-8318)
 
@@ -224,7 +224,7 @@ Arab Tahlili total **414 kar** (5:116 65 kar; 5:117 269 kar; 5:118 80 kar; 5:119
 - **5:119 — konsensus:** Allah berfirman bahwa hari itu adalah hari orang-orang benar memperoleh manfaat dari kebenaran mereka; bagi mereka surga yang mengalir di bawahnya sungai-sungai, mereka kekal di dalamnya selama-lamanya; Allah rida terhadap mereka dan mereka pun rida terhadap-Nya; itulah kemenangan/keberuntungan yang besar. Hanya Tahlili: dua kenikmatan — surga (kepuasan jasmaniah) dan rida Ilahi (ketenteraman rohani); "puncak kebahagiaan abadi"; kedua nikmat diperoleh sesudah perhitungan amal pada hari Kiamat. Hanya Wajiz: "orang-orang yang benar tauhidnya kepada Allah, tidak mempertuhankan manusia"; "jaminan keselamatan dan terbebas dari azab jahanam"; rida Allah "atas keyakinan mereka yang lurus, ibadah mereka yang istikamah, dan akhlak mereka yang mulia". Hanya Jalalayn: "orang-orang yang benar sewaktu di dunia seperti Nabi Isa"; pendusta tidak bermanfaat kejujuran mereka pada hari itu — orang kafir baru beriman tatkala melihat azab Allah. Hanya Mokhtasar: "orang-orang yang memiliki niat, perbuatan, ucapan tulus"; surga "di bawah istana-istana dan pohon-pohonnya"; "tinggal di sana untuk selama lamanya tanpa pernah mati"; Allah "tidak akan murka kepada mereka untuk selama-lamanya".
 - **5:120 — konsensus:** Milik Allah kerajaan langit dan bumi dan apa yang ada di dalamnya; Dia Mahakuasa atas segala sesuatu. Hanya Tahlili: penutup surah — semua makhluk, berakal maupun tidak, benda mati maupun bernyawa, tunduk di bawah kudrat dan iradat-Nya; peringatan bagi Nasrani bahwa Isa dan ibunya hamba dan milik Allah, bukan sekutu atau tandingan-Nya. Hanya Wajiz: "Allah kembali menegaskan tentang kekuasaan dan kepemilikan-Nya yang serba mencakup dan menyeluruh"; isi langit-bumi termasuk "manusia, jin, setan, dan malaikat"; kekuasaan "yang adil dan bijaksana". Hanya Jalalayn: langit-bumi meliputi "tempat-tempat penyimpanan hujan, semua tumbuhan, semua rezeki dan lain-lainnya"; kata *mā* dipakai karena kebanyakan makhluk tidak berakal; kekuasaan-Nya termasuk "memberi pahala kepada orang yang berbuat benar, dan menyiksa orang yang berbuat dusta". Hanya Mokhtasar: "Hanya Allah saja pemilik langit dan bumi ini. Karena Dia lah penciptanya dan pengatur urusannya"; "Tidak ada sesuatu pun yang dapat melemahkan kuasa-Nya".
 
-**"Nabi" — 23 rujukan** (P236): **ʿĪsā ×20** (Wajiz 5:116 ×4, Tahlili 5:116 ×7, Wajiz 5:117 ×2, Tahlili 5:117 ×4, Wajiz 5:118 ×1, Jalalayn 5:119 ×1, Wajiz 5:119 ×1), **Muḥammad ×3** (Shihab 5:116 "wahai Nabi", Muntakhab 5:116 "wahai Nabi", Wajiz 5:116 "wahai Nabi Muhammad"). Semuanya eksplisit tanpa ambiguitas. P132 tetap terbuka sebagai pertanyaan tentang 5:81 saja. Hitungan "Rasul" (kapital): 1 (Wajiz 5:116 "Rasul-Mu" = ʿĪsā); huruf kecil "rasul" 3× (Tahlili 5:116 "para rasul" generik; Wajiz 5:117 "rasul Allah" dan "nabi dan rasul"). (D-8321)
+**"Nabi" — 23 rujukan** (P236): **ʿĪsā ×20** (Wajiz 5:116 ×4, Tahlili 5:116 ×7, Wajiz 5:117 ×2, Tahlili 5:117 ×4, Wajiz 5:118 ×1, Jalalayn 5:119 ×1, Wajiz 5:119 ×1), **Muḥammad ×3** (Shihab 5:116 "wahai Nabi", Muntakhab 5:116 "wahai Nabi", Wajiz 5:116 "wahai Nabi Muhammad"). Semuanya eksplisit tanpa ambiguitas. P132/Q50 — DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus, ditutup sebagai "dicatat" (dossier 5:81–85). Hitungan "Rasul" (kapital): 1 (Wajiz 5:116 "Rasul-Mu" = ʿĪsā); huruf kecil "rasul" 3× (Tahlili 5:116 "para rasul" generik; Wajiz 5:117 "rasul Allah" dan "nabi dan rasul"). (D-8321)
 
 ## §7 Qurano — TIDAK TERSEDIA
 
@@ -259,17 +259,17 @@ Catatan penomoran: rentang ini memakai nomor P229–P238, semuanya dirujuk di ba
 - **P233 — D-1472: pola selisih 2 kar `.\"` BERULANG — TIGA kali (BARU):** 5:116, 5:118, 5:119 — kedua belas, ketiga belas, dan keempat belas kalinya pola ini muncul di luar ayat-ayat yang memakai aturan potong; keempat belas, kelima belas, dan keenam belas kalinya selisih 2 kar secara keseluruhan. Selisih 1 kar `.` dua kali (5:117, 5:120) dicatat sebagai varian penutup. D-1472 kini **529/530** (satu-satunya gagal tetap 5:2). (Lihat §5.7, D-8317, Q75.)
 - **P234 — rujukan Alūsī V;94 di Tahlili 5:116 (BARU):** Tahlili 5:116 merujuk "(Alūsī V;94)" untuk klaim Nasrani Najran mempertuhankan Isa dan ibunya — dicatat sebagai rujukan, tidak diverifikasi ke sumbernya (pola Q45). (Lihat §5.10, D-8320.)
 - **P235 — tiga kutipan Qur'an dalam Tahlili COCOK isinya vs Tanzil (BARU):** 5:116 mengutip 98:5 (parsial, 65 kar Arab — cocok awalan); 5:117 mengutip 5:72 utuh (269 kar Arab — beda ejaan *اسراءيل* vs Tanzil *اسرءيل*); 5:118 mengutip 4:48 (parsial, 80 kar Arab — Tanzil *بِهِۦ* ber-U+06E6, Tahlili tanpa U+06E6). Ejaan Tahlili non-Utsmani dicatat apa adanya. (Lihat §5.10, D-8320.)
-- **P236 — "Nabi" 23 rujukan, semuanya eksplisit tanpa ambiguitas (BARU):** ʿĪsā ×20, Muḥammad ×3 = 23. P132 tetap terbuka sebagai pertanyaan tentang 5:81 saja. Hitungan "Rasul" (kapital): 1 (Wajiz 5:116 "Rasul-Mu" = ʿĪsā); huruf kecil "rasul" 3×. (Lihat §6, D-8321.)
+- **P236 — "Nabi" 23 rujukan, semuanya eksplisit tanpa ambiguitas (BARU):** ʿĪsā ×20, Muḥammad ×3 = 23. P132/Q50 — DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus, ditutup sebagai "dicatat" (dossier 5:81–85). Hitungan "Rasul" (kapital): 1 (Wajiz 5:116 "Rasul-Mu" = ʿĪsā); huruf kecil "rasul" 3×. (Lihat §6, D-8321.)
 - **P237 — rukuk 101 dibuka oleh 5:116 — batas mushaf terakhir QS 5 (BARU):** halaman 127, rukuk 101, hizb 13, rubʿ 51, Juz 7 — QC + AQC sepakat 5/5. Surah 5 berakhir di halaman 127 / rukuk 101. (Lihat §3.6.)
-- **P238 — lokus *taḥt* baru: 119:12 *taḥtihā* N (BARU):** preseden 4:13:12, 5:12:35, 5:66:15, 5:85:8 — BUKAN saksi. Asimetri *fawq* LOC vs *taḥt* N (P94/Q35) tetap terbuka tanpa perkembangan baru selain lokus ini. (Lihat §4.4.)
+- **P238 — lokus *taḥt* baru: 119:12 *taḥtihā* N (BARU):** preseden 4:13:12, 5:12:35, 5:66:15, 5:85:8 — BUKAN saksi. Asimetri *fawq* LOC vs *taḥt* N (P94/Q35) DIPUTUSKAN pengguna 2026-12-30 (R-QS5-12/Q35): asimetri *fawq* LOC vs *taḥt* N dicatat sebagai konvensi per kata, tidak diseragamkan surut; lokus ini tidak mengubahnya. (Lihat §4.4.)
 
-### §9.2 Pertanyaan terbuka
+### §9.2 Pertanyaan terbuka (status sesudah DIPUTUSKAN pengguna 2026-12-30: Q73–Q75 ditutup tercatat — lihat §9.4)
 
 Catatan penomoran: rentang ini memakai nomor Q73–Q75, semuanya dirujuk di badan dossier (§1–§8) — tidak ada nomor Q yang terlewat.
 
-- Q73: Apakah penutupan P100 oleh lokus 116:12 *ilāhayni* (lema *ilāh*, dual, "dua tuhan") memerlukan putusan koordinator tentang cakupan A1 — apakah DRAF ʾ-l-h mencakup lema *ilāh* secara umum, atau hanya lema *Allāh* dengan *ilāh* mengikuti preseden 5:73:11/13? (P231.)
-- Q74: Apakah AQC-menambah-U+06E2 yang berulang lagi di rentang ini (2 lokus; total QS 5 kini 25 lokus) memerlukan catatan lab-wide tentang pola AQC, atau cukup dicatat per rentang seperti selama ini? (P230.)
-- Q75: Apakah pola selisih 2 kar `.\"` pada D-1472 — kini 16× secara keseluruhan (14× di luar ayat-ayat aturan potong) — perlu dicatat sebagai pola baku (bukan anomali), mengingat ia muncul di 3 dari 5 ayat rentang ini? (P233.)
+- Q73 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-12): cakupan A1 atas lema *ilāh* disahkan mengikuti praktik kemudian (status *ilāh* DRAF seragam); tidak ada lokus yang berubah status. Pertanyaan asal: Apakah penutupan P100 oleh lokus 116:12 *ilāhayni* (lema *ilāh*, dual, "dua tuhan") memerlukan putusan koordinator tentang cakupan A1 — apakah DRAF ʾ-l-h mencakup lema *ilāh* secara umum, atau hanya lema *Allāh* dengan *ilāh* mengikuti preseden 5:73:11/13? (P231.)
+- Q74 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-13): AQC-menambah-U+06E2 total QS 5 = 25 lokus dicatat sebagai pola baku lab-wide. Pertanyaan asal: Apakah AQC-menambah-U+06E2 yang berulang lagi di rentang ini (2 lokus; total QS 5 kini 25 lokus) memerlukan catatan lab-wide tentang pola AQC, atau cukup dicatat per rentang seperti selama ini? (P230.)
+- Q75 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-13): pola selisih 2 kar `.\"` D-1472 (16× keseluruhan) dicatat sebagai pola baku, bukan anomali. Pertanyaan asal: Apakah pola selisih 2 kar `.\"` pada D-1472 — kini 16× secara keseluruhan (14× di luar ayat-ayat aturan potong) — perlu dicatat sebagai pola baku (bukan anomali), mengingat ia muncul di 3 dari 5 ayat rentang ini? (P233.)
 
 ### §9.3 REKAP AKHIR SURAH 5 + serah terima ke prototipe
 
@@ -292,7 +292,7 @@ Catatan penomoran: rentang ini memakai nomor Q73–Q75, semuanya dirujuk di bada
 - Mushaf akhir rentang: halaman **127**, rukuk **101** (baru, dibuka 5:116), hizb **13**, rubʿ **51**, Juz **7**
 - Hamka/Mishbah: tetap TIDAK ADA untuk QS 5
 - E8: TERBUKA; D-48: KONFLIK; §3.5: DRAF
-- Asbab TAHAN DRAF tetap 20 ayat (5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107)
+- Asbab TAHAN DRAF **22 ayat — DIPUTUSKAN pengguna 2026-12-30** (R-QS5-05, 20 ayat: 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107; B2, tambahan 5:2 dan 5:3)
 - Tahlili 5:84: **TIDAK TERSEDIA** (duplikat 5:83); Tahlili 5:99: **TIDAK TERSEDIA** (duplikat 5:98); seri duplikat QS 5 tetap tiga (5:64 = 5:65, 5:84 = 5:83, 5:99 = 5:98)
 
 #### (b) Total Surah 5 (terverifikasi dari `morph-table-5-*.json` + Tanzil)
@@ -319,11 +319,46 @@ Catatan penomoran: rentang ini memakai nomor Q73–Q75, semuanya dirujuk di bada
 - **Waqf total lab: 1.182** (ۛ 8 / ۖ 350 / ۗ 258 / ۚ 494 / ۙ 13 / ۞ 48 / ۘ 11)
 - **Saksi ẓarf bebas berikutnya: 171** (total saksi lab 170)
 - **Bimas gagal ke-99; lubang 481 ayat; Bayna.co MATI; Qurano tidak tersedia 5:6–120**
-- **E8: TERBUKA; D-48: KONFLIK; §3.5 QS 5: DRAF; asbab 20 ayat TAHAN DRAF**
+- **E8: TERBUKA; D-48: KONFLIK; §3.5 QS 5: DRAF; asbab 22 ayat TAHAN DRAF (DIPUTUSKAN pengguna 2026-12-30: R-QS5-05 + B2)**
 
 #### (d) Serah terima ke prototipe Al-Ma'idah
 
 - **QS 5 TUNTAS dan siap dibangun prototipenya:** 120 ayat, 24 dossier rentang (`dossier-al-maidah-5-*.md`), 24 tabel morfologi (`morph-table-5-*.json`, 2.804 baris), 24 berkas `morph-rows-5-*.json`, 24 skrip `tab_5_*.py`, berkas fetch/QAC/QC/AQC/terjemahan/tafsir/paralel per rentang di `hidden_files/`.
-- **Yang harus dibawa koordinator ke prototipe:** hero token 2.804; hero akar 693/703 (10 DRAF); D-1472 529/530; waqf Surah 5 = 210; mushaf akhir halaman 127 / rukuk 101 / hizb 13 / rubʿ 51 / Juz 7; Hamka/Mishbah KOSONG untuk QS 5 (§5.1/§5.2 kosong — jangan diisi dari tafsir lain); §3.5 DRAF (R33 bukan Kemenag 2019 — jangan tampilkan sebagai Kemenag 2019); asbab 20 ayat TAHAN DRAF; Tahlili 5:84 dan 5:99 TIDAK TERSEDIA; E8 TERBUKA; D-48 KONFLIK.
-- **Pertanyaan terbuka yang diteruskan ke koordinator:** Q73 (cakupan A1 untuk lema *ilāh*), Q74 (catatan lab-wide AQC-menambah-U+06E2, total QS 5 = 25 lokus), Q75 (pola selisih 2 kar `.\"` D-1472 sebagai pola baku, 16× keseluruhan); plus pertanyaan terbuka lama yang belum diputus: Q59 (Shihab 5:91 terpotong?), Q70 (residu U+06E6-vs-U+06E7 111:4), Q71 (cakupan A5 untuk lema *awwal*), Q72 (divergensi normalizer D-1472 5:114), Q35 (asimetri *fawq* LOC vs *taḥt* N), Q47 (pembedaan *dūni* N vs *dūna* LOC), P132 (tentang 5:81 saja), P163 (5:91).
+- **Yang harus dibawa koordinator ke prototipe:** hero token 2.804; hero akar 693/703 (10 DRAF); D-1472 529/530; waqf Surah 5 = 210; mushaf akhir halaman 127 / rukuk 101 / hizb 13 / rubʿ 51 / Juz 7; Hamka/Mishbah KOSONG untuk QS 5 (§5.1/§5.2 kosong — jangan diisi dari tafsir lain); §3.5 DRAF (R33 bukan Kemenag 2019 — jangan tampilkan sebagai Kemenag 2019); asbab 22 ayat TAHAN DRAF (termasuk 5:2, 5:3 per B2); Tahlili 5:84 dan 5:99 TIDAK TERSEDIA; E8 TERBUKA; D-48 KONFLIK.
+- **Pertanyaan yang semula diteruskan ke koordinator — DIPUTUSKAN pengguna 2026-12-30** (lihat §9.4): Q73/Q35/Q47/Q71 (R-QS5-12, konvensi tercatat), Q74/Q75/Q70 (R-QS5-13, pola baku/perbedaan menetap tercatat), Q72 (R-QS5-14, normalizer D-1472 baru yang mengikat), P132/Q50 (B3, dua pendapat berlabel, ditutup dicatat), P163/Q59 (B4, Shihab 5:91 terpotong dicatat apa adanya, ditutup dicatat). **Tetap terbuka/TAHAN, tidak ditutup:** E8 TERBUKA dan D-48 KONFLIK (R-QS5-10), P277 TAHAN (R-QS5-15), dan B5 "en 5:112" TAHAN — definisi tidak ditemukan.
 - **Nomor D berikutnya (untuk pekerjaan sesudah QS 5): D-8324.** Nomor P berikutnya: **P239**. Nomor Q berikutnya: **Q76**.
+
+### §9.4 Putusan pengguna 2026-12-30 — R-QS5-01 s.d. R-QS5-15 + B1–B5 (DIPUTUSKAN pengguna 2026-12-30)
+
+Paket `paket-putusan-qs5-qs6-2026-12-30.md` bagian QS 5 disetujui pengguna
+2026-12-30 sesuai rekomendasi dan diterapkan di dossier QS 5 (laporan:
+`penerapan-qs5-2026-12-30.md`). Angka kunci terverifikasi dari rekap ini:
+D-1472 **529/530** (satu-satunya gagal 5:2, §9.3a/c), akar lab **703 =
+693 TERVALIDASI + 10 DRAF** (§9.3b/c), saksi lab **170** (bebas berikutnya
+171, §9.3c), baseline token QS 5 **2.804** (§9.3b), Juz 6 FINAL **2.503**
+(berakhir di 5:81, §9.3b), waqf QS 5 **210** (§9.3b).
+
+- **R-QS5-01 DIPUTUSKAN pengguna 2026-12-30:** D-1472 metode terjemahan-saja (potong D-7540); 5:2 tetap satu-satunya gagal; 529/530, tanpa ayat dikeluarkan dari penyebut.
+- **R-QS5-02 DIPUTUSKAN pengguna 2026-12-30:** akar baru QS 5 diterima; akar lab 703 (693 TERVALIDASI + 10 DRAF), +52 di QS 5, tidak ada akar DRAF baru.
+- **R-QS5-03 DIPUTUSKAN pengguna 2026-12-30:** saksi ẓarf QS 5 diterima (total lab 170, 18 baru di QS 5); penolakan tercatat (antara lain D-7525, P238). Caveat audit ulang garis QS 2: data tidak ditemukan, perlu verifikasi.
+- **R-QS5-04 DIPUTUSKAN pengguna 2026-12-30:** duplikat tafsir QS 5 dicatat (5:64 = 5:65, 5:84 = 5:83, 5:99 = 5:98); salinan tidak ditampilkan sebagai isi ayatnya; Tahlili 5:84/5:99 TIDAK TERSEDIA. Total karakter tafsir murni sesudah pengosongan: data tidak ditemukan, perlu verifikasi.
+- **R-QS5-05 DIPUTUSKAN pengguna 2026-12-30 (tahan):** asbab 20 ayat TAHAN DRAF (daftar §9.3a) tidak naik status; bersama B2 daftar resmi menjadi **22 ayat** (lihat di bawah).
+- **R-QS5-06 DIPUTUSKAN pengguna 2026-12-30 (tahan):** qiraat QS 5 tetap DRAF tanpa nama qari/tanpa tabel varian; klaim nasakh Jalalayn 5:2 dicatat apa adanya. Jumlah total sub-lokus qiraat QS 5: data tidak ditemukan, perlu verifikasi.
+- **R-QS5-07 DIPUTUSKAN pengguna 2026-12-30:** baseline token QS 5 = 2.804 (1.801 berkonten + 955 fungsi + 48 nama diri); total lab 16.148 + 29 Fatihah.
+- **R-QS5-08 DIPUTUSKAN pengguna 2026-12-30:** Juz 6 FINAL 2.503 (berakhir di 5:81); Juz 7 s.d. 5:120 = 867, berlanjut ke QS 6; porsi QS 5 dalam Juz 6 = 1.937 token.
+- **R-QS5-09 DIPUTUSKAN pengguna 2026-12-30:** D-1503 tidak berubah di QS 5 (strip-rubʿ 98/773, keep-rubʿ 97/772), angka historis QS 2–6.
+- **R-QS5-10 DIPUTUSKAN pengguna 2026-12-30 (tahan):** E8 tetap TERBUKA, D-48 tetap KONFLIK — tidak ditutup oleh paket ini.
+- **R-QS5-11 DIPUTUSKAN pengguna 2026-12-30:** waqf QS 5 = 210 (ۚ 100 / ۗ 21 / ۘ 4 / ۖ 66 / ۙ 7 / ۞ 8 / ۛ 4); total lab 1.182.
+- **R-QS5-12 DIPUTUSKAN pengguna 2026-12-30:** split class/lema dibiarkan apa adanya; Q35, Q47, Q71, Q73 ditutup sebagai konvensi tercatat; tidak ada lokus berubah status.
+- **R-QS5-13 DIPUTUSKAN pengguna 2026-12-30:** D-5839/D-6039 dan pola AQC dicatat apa adanya; Q70, Q74, Q75 ditutup sebagai pola baku/perbedaan menetap tercatat (AQC-menambah-U+06E2 QS 5 = 25 lokus; pola selisih 2 kar `.\"` 16×); larangan normalisasi global U+0621→U+0654 tetap berlaku.
+- **R-QS5-14 DIPUTUSKAN pengguna 2026-12-30:** Q72 — normalizer D-1472 baru yang mengikat (5:114 dan preseden 5:75 strong); D-1472 terjaga 529/530.
+- **R-QS5-15 DIPUTUSKAN pengguna 2026-12-30 untuk kekosongan, TAHAN untuk P277:** Hamka/Mishbah QS 5 kosong dan tidak diisi dari tafsir lain; F-334 tetap 95 tidak terukur; Bimas gagal ke-99, lubang 481 ayat; §3.5 DRAF berlabel R33 bukan Kemenag 2019. P277 (ukur ulang §7 QS 5) tetap TAHAN/terbuka sebagai pekerjaan pengambilan tersendiri.
+- **B1 DIPUTUSKAN pengguna 2026-12-30:** glos *dakhalū* 5:61:6 "mereka telah masuk" terkonfirmasi (dossier 5:61–65; `prototipe-al-maidah-data/part-3.json` diselaraskan).
+- **B2 DIPUTUSKAN pengguna 2026-12-30:** asbab 5:2 dan 5:3 dicatat sebagai asbab DRAF sejajar 20 ayat lain; daftar asbab DRAF QS 5 = **22 ayat**, tetap tanpa naik status sebelum verifikasi primer (dossier 5:1–5).
+- **B3 DIPUTUSKAN pengguna 2026-12-30:** P132/Q50 "Nabi" 5:81 — dua pendapat berlabel (Musa: Tahlili, pra-2019; Muhammad: Wajiz, Jalalayn, Shihab/Muntakhab, R33) dicatat tanpa memutus; ditutup sebagai "dicatat" (dossier 5:81–85).
+- **B4 DIPUTUSKAN pengguna 2026-12-30:** P163/Q59 — Shihab 5:91 terpotong di tengah kalimat dicatat apa adanya sebagai cacat sumber, tanpa mengisi kelanjutannya; ditutup sebagai "dicatat" (dossier 5:91–95).
+- **B5 TAHAN (DIPUTUSKAN pengguna 2026-12-30 sesuai rekomendasi):** "en 5:112" tidak diputus — definisi tidak ditemukan, perlu verifikasi (dossier 5:111–115).
+
+Narasi historis di badan dossier (keadaan awal/serah terima per rentang,
+angka sebelum potongan D-7540) dibiarkan apa adanya sebagai catatan waktu
+itu; penanda di atas dan suntingan §5.8/§9.2/§9.3 adalah status berlakunya.

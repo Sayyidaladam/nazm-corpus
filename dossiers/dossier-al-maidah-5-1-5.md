@@ -337,7 +337,7 @@ Shihab total **13.568 kar / 2.000 kata** (3.986 / 1.448 / 6.784 / 595 / 755; kat
 
 ### §5.8 Asbab nuzul — klaim BARU (semua DRAF)
 
-Belum terverifikasi dari sumber primer; TAHAN DRAF.
+Belum terverifikasi dari sumber primer; TAHAN DRAF. **DIPUTUSKAN pengguna 2026-12-30 (B2): asbab 5:2 dan 5:3 dicatat sebagai asbab DRAF sejajar 20 ayat lain, sehingga daftar asbab DRAF QS 5 menjadi 22 ayat** (20 ayat R-QS5-05 + 5:2 + 5:3), tetap tanpa naik status sebelum verifikasi primer.
 
 **Tahlili 5:2 — al-Huṭām al-Bakri (Ibn Juraij, Ikrimah):** datang ke Madinah dengan unta membawa bahan makanan, membaiat masuk Islam; Nabi berkata ia datang "dengan wajah orang yang berdusta" dan berpaling "seperti penipu"; ia murtad di Yamamah; pada Zulkaidah ia berangkat menjual makanan ke Makkah; Muhajirin/Ansar bersiap menghadangnya di tengah jalan, "maka turunlah ayat yang kedua ini".
 
@@ -373,7 +373,7 @@ Hit 'sebab' lain hanya kausal ('sebab itu', 'disebabkan…'). (D-7535)
 
 **T8 — Rujukan Tahlili BENAR.** al-Anʿām 6:143–144 (delapan pasang ternak) dan at-Taubah 9:28 (dikutip penuh) terverifikasi vs Tanzil; Wajiz 5:3 mengutip al-Anʿām 6:145 dengan benar (termasuk kesejajaran ujungnya dengan 5:3:51–61). (D-7539)
 
-**T9 — Asbab BARU 5:2 + 5:3 (DRAF).** al-Huṭām al-Bakri (Tahlili 5:2) dan turun di Arafah 9 Zulhijah 10 H + 81 hari kemudian Nabi wafat (Tahlili 5:3, didukung Jalalayn 5:3 "hari Arafah masa haji wadak"). Belum terverifikasi dari sumber primer — TAHAN DRAF. (D-7535)
+**T9 — Asbab BARU 5:2 + 5:3 (DRAF).** al-Huṭām al-Bakri (Tahlili 5:2) dan turun di Arafah 9 Zulhijah 10 H + 81 hari kemudian Nabi wafat (Tahlili 5:3, didukung Jalalayn 5:3 "hari Arafah masa haji wadak"). Belum terverifikasi dari sumber primer — TAHAN DRAF. (D-7535) **DIPUTUSKAN pengguna 2026-12-30 (B2): keduanya masuk daftar resmi asbab DRAF QS 5 (22 ayat).**
 
 **T10 — Qiraat Jalalayn 5:2 + klaim nasakh Bara'ah.** "dibaca syana-aanu atau syan-aanu" adalah satu-satunya catatan bacaan varian di rentang ini (DRAF, tanpa tabel varian); "Ayat ini dimansukh oleh ayat Bara'ah" dicatat apa adanya. (D-7536)
 
@@ -464,11 +464,11 @@ Rentang pertama QS 5 selesai: 5 ayat, 210 token, 89 akar berbeda, 15 akar baru. 
 
 ### §9.2 Pertanyaan terbuka
 
-1. **D-1472 QS 5:** apakah D-1472 diukur hanya atas bagian terjemahan ayat (potong pendahuluan surah 5:1 dan komentar tafsir 5:3), atau tetap atas teks utuh surahquran (413/415 berdiri)?
-2. **Hamka QS 5 TIDAK ADA** di sumber lokal — cari sumber lain (cetak/PDF Juzu' 7 atau jilid berikutnya) atau §5.1 tetap kosong untuk seluruh QS 5?
-3. **Mishbah QS 5 TIDAK ADA** — cari cetakan/PDF lain Mishbah jilid 3, atau §5.2 tetap kosong untuk seluruh QS 5?
-4. **Asbab 5:2** (al-Huṭām) **dan 5:3** (Arafah, 81 hari) — dicatat DRAF di prototipe? Verifikasi primer = butir manusia?
-5. **Qiraat Jalalayn 5:2** (syana-aanu/syan-aanu) + klaim nasakh Bara'ah — dicatat DRAF? Tabel varian tetap ditolak (satu lokus saja)?
+1. **D-1472 QS 5 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-01): diukur hanya atas bagian terjemahan ayat (potong D-7540); hasil akhir QS 5 529/530, satu-satunya gagal 5:2, tanpa ayat dikeluarkan dari penyebut.** Pertanyaan asal: apakah D-1472 diukur hanya atas bagian terjemahan ayat (potong pendahuluan surah 5:1 dan komentar tafsir 5:3), atau tetap atas teks utuh surahquran (413/415 berdiri)?
+2. **Hamka QS 5 TIDAK ADA** di sumber lokal — **DIPUTUSKAN pengguna 2026-12-30 (R-QS5-15): §5.1 tetap kosong untuk seluruh QS 5 dan tidak diisi dari tafsir lain.**
+3. **Mishbah QS 5 TIDAK ADA** — **DIPUTUSKAN pengguna 2026-12-30 (R-QS5-15): §5.2 tetap kosong untuk seluruh QS 5 dan tidak diisi dari tafsir lain.**
+4. **Asbab 5:2** (al-Huṭām) **dan 5:3** (Arafah, 81 hari) — **DIPUTUSKAN pengguna 2026-12-30 (B2): dicatat sebagai asbab DRAF; daftar asbab DRAF QS 5 20 → 22 ayat, tetap TAHAN DRAF sebelum verifikasi primer** (verifikasi primer tetap butir manusia tersendiri).
+5. **Qiraat Jalalayn 5:2** (syana-aanu/syan-aanu) + klaim nasakh Bara'ah — **DIPUTUSKAN pengguna 2026-12-30 (R-QS5-06): dicatat DRAF tanpa nama qari/tanpa tabel varian; klaim nasakh dicatat apa adanya.**
 6. **§3.5 DRAF** (D-7500): verifikasi akhir terhadap cetak Kemenag 2019 menunggu Bimas hidup kembali.
 7. **Butir lama yang tetap terbuka:** E8 TERBUKA; D-48 KONFLIK; celah Mishbah 4:142–147 TERBUKA; Mishbah 4:154–176 TIDAK ADA; Hamka QS 5 TIDAK ADA; Mishbah QS 5 TIDAK ADA.
 
@@ -527,3 +527,10 @@ Tidak ada koreksi atas dossier 4:171–176. Nilai serah terima dari rentang lalu
 **Hasil ukur ulang (bagian terjemahan saja):** 5:1 **strong** (baru dan D-7237) — tadinya TIDAK strong atas teks utuh karena awalan Muntakhab "[ [5 ~ " + satu spasi + satu apostrof tengah, yang semuanya berada di bagian pendahuluan yang kini dibuang; 5:2 **TETAP TIDAK strong** (baru dan D-7237) — satu apostrof tengah DI DALAM terjemahan itu sendiri (posisi ternormalisasi 132: Shihab "( berhalal’" vs Muntakhab "( 'berhalal'"); 5:3, 5:4, 5:5 **strong**.
 
 **Angka terkoreksi: D-1472 5:1–5 = 414/415 strong (410 + 4), BUKAN 413/415.** Satu-satunya gagal yang tersisa di 5:1–5 adalah 5:2 (apostrof tengah di dalam terjemahan). Nilai 413/415 di §1, §5.7, §9.1 (D-7534) dan §9.3 dossier ini adalah nilai atas teks utuh dan kini DIGANTIKAN oleh 414/415 atas bagian terjemahan saja (D-7540). D-1472 untuk rentang 5:6–10 diukur dengan metode yang sama (bagian terjemahan saja; bila tidak dapat dipisah bersih, DRAF).
+
+## Catatan putusan pengguna 2026-12-30 — R-QS5-01, R-QS5-05/06/15, B2 (DIPUTUSKAN pengguna 2026-12-30)
+
+- **R-QS5-01 DIPUTUSKAN pengguna 2026-12-30:** D-1472 QS 5 metode terjemahan-saja (potong D-7540, catatan koreksi di atas); 5:1 strong, 5:2 tetap satu-satunya gagal; hasil akhir QS 5 **529/530** (rekap dossier 5:116–120 §9.3/§9.4).
+- **B2 DIPUTUSKAN pengguna 2026-12-30:** asbab 5:2 (al-Huṭām al-Bakri) dan 5:3 (Arafah 9 Zulhijah 10 H, 81 hari) dicatat sebagai asbab DRAF; daftar asbab DRAF QS 5 **20 → 22 ayat** bersama R-QS5-05, tetap TAHAN DRAF belum terverifikasi primer (§5.8, T9, §9.2 butir 4).
+- **R-QS5-06 DIPUTUSKAN pengguna 2026-12-30 (tahan):** qiraat Jalalayn 5:2 dan klaim nasakh tetap DRAF tanpa tabel varian (§9.2 butir 5).
+- **R-QS5-15 DIPUTUSKAN pengguna 2026-12-30:** Hamka/Mishbah QS 5 kosong, tidak diisi dari tafsir lain (§9.2 butir 2–3). §3.5 tetap DRAF menunggu Bimas (§9.2 butir 6, bukan putusan paket ini); E8 TERBUKA dan D-48 KONFLIK tetap (§9.2 butir 7, R-QS5-10).

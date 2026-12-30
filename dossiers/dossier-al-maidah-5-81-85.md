@@ -474,12 +474,12 @@ Daftar lengkap yang dapat diverifikasi ada di `paralel-5-81-85.out`.
 - **P129 — Tahlili 5:84 = Tahlili 5:83 identik byte-per-byte (BARU):** teks 1.428 kar / 202 kata yang disajikan surahquran untuk 5:84 identik dengan Tahlili 5:83 (rasio difflib kata 1,0000; terverifikasi di `surahquran-5-81-85-parsed.json`, bukan artefak parser); isinya tentang 5:83 ("pada saat kaum Nasrani mendengar... mencucurkan air mata") dan mencakup pula tema 5:84 ("tidak ada sesuatu pun yang dapat menghalangi mereka untuk beriman... golongan orang-orang saleh"). Tahlili 5:84 yang benar TIDAK TERSEDIA dari surahquran; §5.3/§6 mencatat 5:84 sebagai TIDAK TERSEDIA, bukan mengutip teks 5:83 sebagai 5:84. Angka headline memakai mentah (6.404 kar / 881 kata) dan unik (4.976 kar / 679 kata) berlabel. Apakah Tahlili 5:84 yang benar dapat diperoleh dari sumber lain (eQuran/print)? Bandingkan duplikat Tahlili 5:64 = 5:65 (P83), 5:45 (P27), dan 5:9 (Q1). (Lihat §5.3.)
 - **P130 — batas mushaf baru (BARU):** juz **7** (BARU, dibuka 5:82 — Juz 6 berakhir di 5:81, total Juz 6 = 2.503 token), hizb **13** (BARU, dibuka 5:82), rubʿ **49** (BARU, dibuka 5:82, ditandai ۞ di awal ayat), halaman **122** (BARU, dibuka 5:83); rukuk 96 tetap. (Lihat P14/P17/P120.)
 - **P131 — DUA akar baru d-m-ʿ dan q-s-s (BARU):** *l-damʿi* 83:11 (lema *damʿ*) dan *qissīsīna* 82:22 (lema *qissīs*) — 0-hit pada ketiga lapis verifikasi P98 (pola eksak atas 938 berkas .md, silang JSON, bare-string); total akar lab 694 → 696 (686 TERVALIDASI, 10 DRAF). Calon tertipis yang sudah ada: r-h-b 6 hit bare-string (QS 2: *fa-ir'habūni* 2:40:13 — DRAF sesi-429 di dossier 2:36–40, bukan salah satu dari 10 akar DRAF lab; lokus 82:23 TERVALIDASI), ṭ-m-ʿ 8 hit bare-string (QS 2: dossier 2:71–75). (Lihat §4.1/§4.2.)
-- **P132 — "Nabi" 5:81: Musa vs Muhammad (BARU):** Tahlili menafsirkan "Nabi" 5:81 sebagai **Musa** ("beriman kepada Nabi Musa sebagaimana pengakuan mereka") — Wajiz, Jalalayn, dan Shihab/Muntakhab menafsirkannya sebagai **Muhammad**; pra-2019 "(Musa)" vs R33 "(Muhammad)" mengikuti pembelahan yang sama. Dicatat berlabel, bukan diputus; apakah perlu ditelusuri ke tafsir klasik (siapa "Nabi" yang dimaksud ayat ini — Musa sebagai nabi Bani Israil, atau Muhammad)? (Lihat §3.5/§5.3/§6.)
+- **P132 — "Nabi" 5:81: Musa vs Muhammad (BARU):** Tahlili menafsirkan "Nabi" 5:81 sebagai **Musa** ("beriman kepada Nabi Musa sebagaimana pengakuan mereka") — Wajiz, Jalalayn, dan Shihab/Muntakhab menafsirkannya sebagai **Muhammad**; pra-2019 "(Musa)" vs R33 "(Muhammad)" mengikuti pembelahan yang sama. Dicatat berlabel, bukan diputus. **DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus — Musa (Tahlili, pra-2019) vs Muhammad (Wajiz, Jalalayn, Shihab/Muntakhab, R33); P132/Q50 ditutup sebagai "dicatat", bukan "diputus".** (Lihat §3.5/§5.3/§6.)
 - **P133 — AQC-menambah-U+06E2 BERULANG LAGI — 1 lokus (BARU):** 85:5 *jannātin* (AQC ber-U+06E2, Tanzil tidak); strip-U+06ED saja 4/5 (5:85 gagal), strip-U+06ED+U+06E2 baru 5/5. Total lokus tambahan AQC-U+06E2 di QS 5 kini 14: 5:32 *fasādin*, 5:40 *shayin*, 48:25 *likullin*, 50:9 *liqawmin*, 51:11 *baʿḍin*, 52:19 *amrin*, 54:12 *biqawmin*, 54:28 *lāimin*, 60:4 *bisharrin*, 72:33 *anṣārin*, 73:8 *thalāthatin*, 77:13 *qawmin*, 79:5 *munkarin*, **85:5 *jannātin***. Apakah pola ini perlu dicatat di standar-korpus §6 bersama ilustrasi norm-rusak? Dicatat sebagai usulan, standar-korpus.md TIDAK diubah di sini. (Lihat §3.6.)
 - **P134 — *l-ṣāliḥīna* ADJ (84:16) vs QS 4 N (BARU):** QAC 84:16 menandai ADJ; tabel QS 4 memakai N untuk *ṣāliḥ* (4:122:4, 4:173:5) dan QS 5 memakai N untuk *ṣāliḥan* 69:14. Kelas mengikuti QAC per lokus (pola P56). Dicatat berlabel; dossier QS 4 TIDAK diubah di sini. (Lihat §4.6 — lanjutan P56/P103.)
 - **P135 — Jalalayn 5:82 dan 5:84 berakhir menggantung (BARU):** Jalalayn 5:82 berakhir "Allah swt. berfirman:" dan Jalalayn 5:84 berakhir "Allah melanjutkan firman-Nya:" — keduanya pengantar ke ayat berikut (5:83 dan 5:85). Dicatat berlabel; apakah penutup menggantung semacam ini perlu dicatat sebagai pola Jalalayn di surahquran (lanjutan ayat)? (Lihat §5.5.)
 
-### §9.2 Pertanyaan terbuka
+### §9.2 Pertanyaan terbuka (status sesudah putusan: Q50 ditutup dicatat per B3 DIPUTUSKAN pengguna 2026-12-30)
 
 - Q1: Tahlili 5:9 (duplikat 5:8) — isi asli 5:9 masih belum tersedia (lanjutan P3 rentang lalu).
 - Q2: Ayat perang yang dimaksud Jalalayn 5:13 ("dimansukh oleh ayat perang") — ayat apa? (lanjutan)
@@ -530,7 +530,7 @@ Daftar lengkap yang dapat diverifikasi ada di `paralel-5-81-85.out`.
 - Q47: Apakah pembedaan *dūni* (N, genitif) vs *dūna* (LOC) perlu dicatat sebagai konvensi eksplisit (seperti asimetri *fawq*/*taḥt*, P94)? (P115)
 - Q48: Apakah Tahlili 5:84 yang benar dapat diperoleh dari sumber lain (eQuran/print), mengingat surahquran menyajikan duplikat isi 5:83? (P129)
 - Q49: Apakah klaim asbab 5:82 (Jalalayn — utusan raja Najasyi; Nabi membacakan surah Yasin) dapat diverifikasi dari sumber asbab primer (al-Wahidi, al-Suyuti)? (P128)
-- Q50: Apakah "Nabi" 5:81 yang dimaksud Musa (Tahlili, pra-2019) atau Muhammad (Wajiz, Jalalayn, Shihab/Muntakhab, R33)? (P132)
+- Q50 — DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus; ditutup sebagai "dicatat". Pertanyaan asal: Apakah "Nabi" 5:81 yang dimaksud Musa (Tahlili, pra-2019) atau Muhammad (Wajiz, Jalalayn, Shihab/Muntakhab, R33)? (P132)
 - Q51: Apakah batas mushaf baru (juz 7, hizb 13, rubʿ 49 dibuka 5:82; halaman 122 dibuka 5:83) perlu catatan tambahan — termasuk ۞ di awal 5:82 sebagai penanda rubʿ baru? (P130)
 
 ### §9.3 Serah terima ke rentang 5:86–90
@@ -557,6 +557,18 @@ Daftar lengkap yang dapat diverifikasi ada di `paralel-5-81-85.out`.
 - Tahlili 5:84: **TIDAK TERSEDIA** (duplikat 5:83)
 
 (D-8100)
+
+## Catatan putusan pengguna 2026-12-30 — B3, R-QS5-04/08 (DIPUTUSKAN pengguna 2026-12-30)
+
+- **B3 DIPUTUSKAN pengguna 2026-12-30:** P132/Q50 "Nabi" 5:81 — **dua pendapat berlabel dicatat tanpa
+  memutus**: Musa (Tahlili, pra-2019) vs Muhammad (Wajiz, Jalalayn,
+  Shihab/Muntakhab, R33). P132/Q50 **ditutup dicatat**, bukan diputus
+  (§9.1 P132, §9.2 Q50).
+- **R-QS5-04 DIPUTUSKAN pengguna 2026-12-30:** duplikat 5:84 = 5:83 dicatat; Tahlili 5:84 TIDAK
+  TERSEDIA dan salinannya tidak ditampilkan sebagai isi 5:84 (seri duplikat
+  QS 5: 5:64 = 5:65, 5:84 = 5:83, 5:99 = 5:98).
+- **R-QS5-08 DIPUTUSKAN pengguna 2026-12-30:** Juz 6 FINAL **2.503**, berakhir di 5:81 (rekap dossier
+  5:116–120 §9.3b/§9.4).
 
 ## Berkas kerja (hidden_files/)
 

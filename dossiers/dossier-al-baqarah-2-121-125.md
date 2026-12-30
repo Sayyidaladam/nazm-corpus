@@ -10,8 +10,10 @@
 - **Token: 85** (2:121 = 15; 2:122 = 11; 2:123 = 18; 2:124 = 19; 2:125 = 22).
   QAC = Quran.com API v4 = Tanzil, selisih 0. Bayna.co belum terverifikasi (404 pada kelima ayat).
   **Kumulatif Juz 1 s.d. 2:125 = 2.197 token** (2.112 s.d. 2:120 + 85).
-- **Akar: 44 berbeda, 49 lema; 42 TERVALIDASI, 2 DRAF** (n-w-s *an-nās* 2× dan
-  ṣ-l-w *muṣallan* 1×). Tingkat token berkonten: **48 TERVALIDASI, 6 DRAF**.
+- **Akar: 44 berbeda, 49 lema; 43 TERVALIDASI, 1 DRAF** (n-w-s *an-nās* 2×).
+  Tingkat token berkonten: **49 TERVALIDASI, 5 DRAF**. (Perubahan 2026-12-01,
+  putusan A11: DRAF ṣ-l-w hanya lema *aṣ-ṣalāh*; *muṣallan* 2:125:11 naik ke
+  TERVALIDASI.)
   Komposisi: 54 berkonten + 26 fungsi + 5 nama diri = 85.
   (**KOREKSI VALIDASI:** lema 49, bukan 48 seperti laporan anotasi — lima baris
   berlema ganda, D-136. Token DRAF 6, bukan 8 — tim validasi membuka ulang kelima
@@ -67,9 +69,9 @@
   ʿ-k-f). *ṭ-h-r* **bukan** akar baru — sudah ada 2:25:31 (*muṭahharatun*, TERVALIDASI).
   **Ṣ-ḥ-b tidak muncul di rentang ini** — lokus lama 2:39:6, 2:81:9, 2:82:6 tetap DRAF
   tingkat token, berkas lama tidak diubah.
-- **D-93 (D-109) ṣ-l-w (*muṣallan*) — DIPERTAHANKAN sebagai DRAF** dan disajikan sebagai
-  butir keputusan manusia terbuka: apakah DRAF "aṣ-ṣalāh" mencakup seluruh lema ṣ-l-w
-  atau hanya lema *aṣ-ṣalāh*. *Muṣallan* adalah lema ṣ-l-w pertama di Juz 1 yang bukan
+- **D-93 (D-109) ṣ-l-w (*muṣallan*) — DIPUTUSKAN 2026-12-01 (A11): NAIK ke
+  TERVALIDASI.** DRAF "aṣ-ṣalāh" hanya mencakup lema *aṣ-ṣalāh*; *muṣallan*
+  bukan lema *aṣ-ṣalāh*. *Muṣallan* adalah lema ṣ-l-w pertama di Juz 1 yang bukan
   *aṣ-ṣalāh*.
 - **Waqf Tanzil vs Bimas berbeda pada 3 dari 5 ayat** (2:121, 2:124, 2:125; sama di 2:122
   dan 2:123 — keduanya tanpa tanda waqf di kedua sumber, pertama kalinya sejak 2:81).
@@ -560,7 +562,7 @@ seperti ringkasan anotasi (D-137) — dan 5 lokus nama diri tidak dibuka halaman
 | مِن | min | 2:125:8 | — (P) | dari (ḥarf jarr) | fungsi, tanpa akar |
 | مَّقَامِ | maqāmi | 2:125:9 | q-w-m | tempat berdirinya (majrūr) | TERVALIDASI (sesi ini) |
 | إِبْرَٰهِـۧمَ | ib'rāhīma | 2:125:10 | — (nama diri) | Ibrahim (PN, majrūr) | nama diri, tanpa akar |
-| مُصَلًّى | muṣallan | 2:125:11 | ṣ-l-w | (sebagai) tempat salat (manṣūb nakirah) | **DRAF** (akar diperdebatkan, §4.6; D-109) |
+| مُصَلًّى | muṣallan | 2:125:11 | ṣ-l-w | (sebagai) tempat salat (manṣūb nakirah) | **TERVALIDASI** (putusan pengguna 2026-12-01, A11; D-109 DIPUTUSKAN) |
 | وَعَهِدْنَآ | waʿahid'nā | 2:125:12 | ʿ-h-d | dan Kami berpesan (māḍī bentuk III, 1mp + ḍamīr fāʿil; CONJ + V) | TERVALIDASI (sesi ini) |
 | إِلَىٰٓ | ilā | 2:125:13 | — (P) | kepada (ḥarf jarr) | fungsi, tanpa akar |
 | إِبْرَٰهِـۧمَ | ib'rāhīma | 2:125:14 | — (nama diri) | Ibrahim (PN, majrūr) | nama diri, tanpa akar |
@@ -624,7 +626,7 @@ lima baris berlema ganda: t-l-w, ʾ-m-n, n-ʿ-m, j-ʿ-l, ʿ-h-d; 44 + 5 = 49.)
 | th-w-b | mathābah | 2:125:4 | TERVALIDASI |
 | ʾ-kh-dh | ittakhadha (bentuk VIII) | 2:125:7 | TERVALIDASI |
 | q-w-m | maqām | 2:125:9 | TERVALIDASI |
-| ṣ-l-w | muṣallā | 2:125:11 | **DRAF** |
+| ṣ-l-w | muṣallā | 2:125:11 | **TERVALIDASI** (A11, 2026-12-01) |
 | ṭ-h-r | ṭahhara (bentuk II) | 2:125:17 | TERVALIDASI |
 | ṭ-w-f | ṭāʾif (ism fāʿil) | 2:125:19 | TERVALIDASI |
 | ʿ-k-f | ʿākif (ism fāʿil) | 2:125:20 | TERVALIDASI |
@@ -637,27 +639,25 @@ w-q-y 1, y-w-m 1, j-z-y 1, n-f-s 2, sh-y-ʾ 1, q-b-l 1, ʿ-d-l 1, n-f-ʿ 1,
 sh-f-ʿ 1, n-ṣ-r 1, b-l-w 1, r-b-b 1, k-l-m 1, t-m-m 1, q-w-l 3, j-ʿ-l 2,
 n-w-s 2, ʾ-m-m 1, dh-r-r 1, n-y-l 1, ʿ-h-d 2, ẓ-l-m 1, b-y-t 2, th-w-b 1,
 ʾ-kh-dh 1, q-w-m 1, ṣ-l-w 1, ṭ-h-r 1, ṭ-w-f 1, ʿ-k-f 1, r-k-ʿ 1, s-j-d 1 =
-**54 token berkonten** (48 TERVALIDASI tingkat token + 6 DRAF tingkat
-token, sesudah koreksi validasi).
+**54 token berkonten** (49 TERVALIDASI tingkat token + 5 DRAF tingkat
+token, sesudah koreksi validasi dan putusan A11 2026-12-01).
 
-**DRAF akar (2 akar):**
+**DRAF akar (1 akar):**
 1. **n-w-s — *an-nās* (2 kemunculan): DRAF karena akar diperdebatkan**
    (standar §3, warisan; preseden 2:102:15). Halaman morfologi 2:124:10
    dan 2:125:5 dibuka sesi ini dan menyatakan akar *nūn wāw sīn*,
    tetapi status tetap DRAF mengikuti standar — bukti halaman saja tidak
    menaikkan status tanpa keputusan manusia (D-108).
-2. **ṣ-l-w — *muṣallan* (2:125:11): DRAF karena akar diperdebatkan**
-   (ṣ-l-w vs ṣ-l-y — alasan DRAF warisan "aṣ-ṣalāh" di standar §3).
-   Halaman morfologi dibuka sesi ini dan menyatakan akar *ṣād lām wāw*,
-   tetapi status DRAF dipertahankan sampai manusia memutuskan apakah
-   DRAF "aṣ-ṣalāh" hanya mencakup lema *aṣ-ṣalāh* atau seluruh lema
-   berakar ṣ-l-w (D-109). *Muṣallan* adalah lema ṣ-l-w pertama di Juz 1
-   yang bukan *aṣ-ṣalāh* — semua kemunculan ṣ-l-w sebelumnya (2:3, 2:43,
-   2:45, 2:83, 2:110) adalah lema *aṣ-ṣalāh* itu sendiri.
 
-**Token DRAF tingkat token (6, sesudah koreksi validasi):** 2:124:7, 10, 12, 15;
-2:125:5, 11. (Sebelumnya 8: 2:124:4 dan 2:124:9 naik ke TERVALIDASI pada
-buka-ulang validasi, D-107.)
+**DIPUTUSKAN 2026-12-01 (A11): ṣ-l-w — *muṣallan* (2:125:11) NAIK ke TERVALIDASI.**
+DRAF ṣ-l-w hanya mencakup lema *aṣ-ṣalāh*; *muṣallan* bukan lema *aṣ-ṣalāh*.
+Halaman morfologi menyatakan akar *ṣād lām wāw*. *Muṣallan* adalah lema ṣ-l-w
+pertama di Juz 1 yang bukan *aṣ-ṣalāh* — semua kemunculan ṣ-l-w sebelumnya
+(2:3, 2:43, 2:45, 2:83, 2:110) adalah lema *aṣ-ṣalāh* itu sendiri.
+
+**Token DRAF tingkat token (5, sesudah koreksi validasi dan putusan A11 2026-12-01):** 2:124:7, 10, 12, 15;
+2:125:5. (Sebelumnya 8: 2:124:4 dan 2:124:9 naik ke TERVALIDASI pada
+buka-ulang validasi, D-107; 2:125:11 naik ke TERVALIDASI per putusan A11.)
 
 **Token fungsi — tanpa akar (26 token, bukan DRAF):** 2:121 (7):
 *alladhīna, ulāika, bihi, waman, bihi, fa-ulāika, humu*; 2:122 (4):
@@ -740,8 +740,9 @@ morfologi QAC per lokus.
 - **"Kami jadikan Bait itu tempat kembali" (2:125:1–11).** *jaʿalnā*
   (j-ʿ-l) TERVALIDASI; *l-bayta* dan *baytiya* (b-y-t) TERVALIDASI —
   kemunculan pertama akar b-y-t di Juz 1; *mathābatan* (th-w-b)
-  TERVALIDASI — **naik dari DRAF** (D-110); *muṣallan* (ṣ-l-w) **DRAF**
-  (D-109); *wa-ittakhidhū* (ʾ-kh-dh, bentuk VIII) TERVALIDASI.
+  TERVALIDASI — **naik dari DRAF** (D-110); *muṣallan* (ṣ-l-w) **TERVALIDASI
+  — naik dari DRAF** (D-109, putusan pengguna 2026-12-01, A11);
+  *wa-ittakhidhū* (ʾ-kh-dh, bentuk VIII) TERVALIDASI.
 - **"Sucikanlah rumah-Ku" (2:125:12–22).** *waʿahidnā* (ʿ-h-d, bentuk
   III) TERVALIDASI; *ṭahhirā* (ṭ-h-r, bentuk II, dual) TERVALIDASI —
   akar ṭ-h-r sudah ada (2:25:31); *lilṭṭāifīna* (ṭ-w-f) dan
@@ -1469,7 +1470,7 @@ dicatat pada §9 dengan nomor aslinya).
 | D-106 | Lokus untuk tim lain: *ḥaqqa tilāwatihi* (2:121), ujian Ibrahim dengan *kalimāt* dan imamah (2:124), Maqam Ibrahim sebagai muṣallā (2:125) — diserahkan ke tim Tafsir; tim teks tidak memutuskan | T-16 | DRAF |
 | D-107 | Lima lokus 2:124 gagal dibuka pada sesi anotasi dan tidak diulang — **SEBAGIAN TERTUTUP oleh buka-ulang validasi**: 2:124:4 (429) dan 2:124:9 (429) berisi dan naik ke TERVALIDASI tingkat token (akar r-b-b dan j-ʿ-l); 2:124:7, 2:124:12, 2:124:15 tetap gagal (halaman tanpa isi pada buka-ulang) dan tetap DRAF tingkat token | M-01 | SEBAGIAN TERTUTUP |
 | D-108 | *n-w-s* (an-nās) DRAF warisan, 2 kemunculan (2:124:10, 2:125:5). Kedua halaman morfologi dibuka sesi ini dan menyatakan akar n-w-s, tetapi status tetap DRAF mengikuti standar §3 — bukti halaman saja tidak menaikkan status tanpa keputusan manusia. Preseden: 2:102:15 | M-02 | DRAF |
-| D-109 | *ṣ-l-w* (*muṣallan*, 2:125:11) DRAF; perlu keputusan manusia. Halaman morfologi dibuka sesi ini dan menyatakan akar ṣ-l-w, tetapi akar ṣ-l-w diperdebatkan (ṣ-l-w vs ṣ-l-y) — itulah alasan DRAF warisan "aṣ-ṣalāh" di standar §3. Pertanyaan untuk manusia: apakah DRAF "aṣ-ṣalāh" hanya mencakup lema *aṣ-ṣalāh* itu sendiri (seperti preseden DRAF *qablika* yang tidak meluas ke seluruh akar q-b-l) atau mencakup seluruh lema berakar ṣ-l-w, termasuk *muṣallan*? Sampai diputuskan, *muṣallan* tetap DRAF. *Muṣallan* adalah lema ṣ-l-w pertama di Juz 1 yang bukan *aṣ-ṣalāh* | M-03 | DRAF |
+| D-109 | *ṣ-l-w* (*muṣallan*, 2:125:11) — **DIPUTUSKAN 2026-12-01 (A11): NAIK ke TERVALIDASI.** DRAF "aṣ-ṣalāh" hanya mencakup lema *aṣ-ṣalāh* itu sendiri (seperti preseden DRAF *qablika* yang tidak meluas ke seluruh akar q-b-l), bukan seluruh lema berakar ṣ-l-w. Halaman morfologi menyatakan akar ṣ-l-w. *Muṣallan* adalah lema ṣ-l-w pertama di Juz 1 yang bukan *aṣ-ṣalāh* | M-03 | DIPUTUSKAN |
 | D-110 | *th-w-b* naik DRAF → TERVALIDASI. *mathābatan* (2:125:4) halaman morfologinya dibuka sesi ini dan menyatakan akar th-w-b; sebelumnya DRAF di 2:103:5 (*mathūbah*, halaman gagal 429). Lokus 2:103:5 tetap DRAF pada tingkat token — dossier 2:101–105 perlu dicatat naik status akarnya, bukan lokusnya | M-04 | NAIK |
 | D-111 | *ṣ-ḥ-b* tidak muncul di rentang ini. Tidak ada lokus ṣ-ḥ-b pada 2:121–125, sehingga tidak ada pencatatan baru; status akar TERVALIDASI dari 2:119:9 tetap berlaku, dan lokus lama 2:39:6, 2:81:9, 2:82:6 tetap DRAF tingkat token (jangan ubah berkas dossier lama) | M-05 | DRAF |
 | D-112 | Klasifikasi ẓarf per lokus, saksi 11 dan 12. *wa-idhi* (2:124:1, T, tanpa akar) → fungsi (saksi kesebelas); *wa-idh* (2:125:1, T, tanpa akar) → fungsi (saksi kedua belas). Keduanya konsisten dengan *idh* 2:93:1 dan *idhā* 2:76:1, 2:91:1, 2:117:4. Revisi ẓarf D-48 (2:61–65) **tidak diubah** — masih KONFLIK dan menunggu keputusan manusia | M-06 | DRAF |
@@ -1584,8 +1585,8 @@ DRAF (D-91) sampai cek PDF/cetakan resmi.
 - **Sengketa 7 vs 40 hari pada 2:80: MASIH TERBUKA**, tidak disentuh ronde ini.
 - **Revisi dossier 2:26–30** (varian terjemahan 2:28–2:29 menurut bacaan langsung
   Bimas + catatan kaki no. 12) masih tertunda.
-- **D-109 (ṣ-l-w / *muṣallan*): MASIH TERBUKA** — butir keputusan manusia: apakah
-  DRAF "aṣ-ṣalāh" mencakup seluruh lema ṣ-l-w atau hanya lema *aṣ-ṣalāh*.
+- **D-109 (ṣ-l-w / *muṣallan*): DIPUTUSKAN 2026-12-01 (A11)** — DRAF "aṣ-ṣalāh"
+  hanya mencakup lema *aṣ-ṣalāh*; *muṣallan* (2:125:11) naik ke TERVALIDASI.
 - **D-123/D-124: silang-cek niadi 2:122–124 dan Jalalayn sekunder 2:122–125: MASIH
   TERBUKA** (tertunda karena 429).
 - **Dossier 2:101–105** perlu dicatat naik status akar th-w-b (lokus 2:103:5 tetap

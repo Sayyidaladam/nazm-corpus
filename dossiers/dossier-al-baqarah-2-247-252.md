@@ -1529,7 +1529,10 @@ diputuskan sendiri):**
    transliterasi lengkap — di-fetch ulang sesi ini) + halaman kamus
    QAC untuk semua akar baru + saksi dossier lama untuk akar yang
    sudah dikenal. Koordinator perlu menilai apakah ini cukup atau
-   perlu cek *wordmorphology* via live browser.
+   perlu cek *wordmorphology* via live browser. DIPUTUSKAN pengguna
+   2026-12-01 (F4, validasi Ali 'Imran): penilaian koordinator Juz 3
+   DITERIMA — pengganti cukup untuk POS/segmentasi dan akar berkamus;
+   TIDAK cukup untuk lokus tanpa-akar QAC; klausul f-ʾ-y MOOT.
 6. **Diff QC/AQC vs Tanzil atas transkripsi** (bukan payload mentah)
    dengan normalisasi urutan syaddah-vs-harakat (lihat §6).
    Perbedaan yang tersisa (tatweel/U+06ED/U+06E2) terlihat pada

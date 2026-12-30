@@ -24,9 +24,9 @@ Every word and claim is labelled **TERVALIDASI** (validated) or **DRAF** (draft)
 
 ## Status
 
-- Prototype *Prototipe Korpus Al-Fatihah* and *Prototipe Korpus Al-Baqarah* (QS 2:1-30, 450 tokens) in progress.
+- Dossiers for QS 2-25 and cross-check prompts for QS 3-25 are in `dossiers/` (QS 25 Al-Furqan pushed 2026-12-30, commit `b84d19d2`); prototypes cover QS 1-25.
+- QS 5 Al-Ma'idah and QS 6 Al-An'am decisions (R-QS5-01-15, R-QS6-01-15) were decided 2026-12-30 and recorded in `standar-korpus.md` §15-§16.
 - Standards locked in `standar-korpus.md`.
-- Full Qur'an draft target: months 2-3 of the fast schedule; human validation months 4-6.
 
 ## License note
 

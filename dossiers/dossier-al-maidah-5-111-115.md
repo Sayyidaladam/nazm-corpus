@@ -190,9 +190,9 @@ Per ayat: 346/47, 530/71, 394/63, 489/72, 605/87; Arab 0.
 - Kelima ayat **strong di bawah normalizer baru (D-7482)**; empat dari lima strong di bawah D-7237 lama (kecuali 5:114). **D-1472 menjadi 524/525** (519 + 5) — satu-satunya ayat yang tidak strong tetap 5:2.
 - Panjang teks utuh = bagian terjemahan: Shihab/Muntakhab 359/361, 356/358, 286/287, 389/392, 342/344 kar; bagian terjemahan kata 46/46, 47/47, 39/39, 55/55, 48/48 = 235 tiap-tiap.
 
-Catatan: **tidak ada Shihab terpotong di rentang ini** — kelima teks Shihab berakhir di batas kalimat lengkap; selisih vs Muntakhab hanya tanda penutup dan apostrof awal — pola D-1472 biasa, bukan pemotongan di tengah kalimat seperti Shihab 5:91 (P163/Q59 tetap terbuka sebagai pertanyaan tentang 5:91 saja). (D-8286)
+Catatan: **tidak ada Shihab terpotong di rentang ini** — kelima teks Shihab berakhir di batas kalimat lengkap; selisih vs Muntakhab hanya tanda penutup dan apostrof awal — pola D-1472 biasa, bukan pemotongan di tengah kalimat seperti Shihab 5:91 (P163/Q59 — DIPUTUSKAN pengguna 2026-12-30, B4: dicatat apa adanya, ditutup sebagai "dicatat"; dossier 5:91–95). (D-8286)
 
-### §5.8 Asbab — TIDAK ADA klaim formal baru; daftar TAHAN DRAF tetap 20 ayat
+### §5.8 Asbab — TIDAK ADA klaim formal baru; daftar TAHAN DRAF 20 ayat di rentang ini, 22 ayat sesudah putusan B2 (DIPUTUSKAN pengguna 2026-12-30)
 
 **Daftar TAHAN DRAF tetap 20 ayat**: 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107 — tidak bertambah di rentang ini.
 
@@ -221,7 +221,7 @@ Arab Tahlili total **213 kar** (5:112 saja; 5:111, 5:113, 5:114, 5:115 0 kar).
 - **5:114 — konsensus:** Isa putra Maryam berdoa: "Ya Tuhan kami, turunkanlah hidangan dari langit, yang hari turunnya menjadi hari raya bagi kami — yang sekarang bersama kami maupun yang datang setelah kami — dan menjadi tanda kekuasaan-Mu; berilah kami rezeki, Engkaulah sebaik-baik pemberi rezeki." Hanya Tahlili: Isa mengabulkan karena maksud mereka baik; "Allāhumma Rabbanā" mengandung ketuhanan, kekuasaan, hikmah, dan sifat Penguasa/Pendidik/Pemelihara/Pemberi nikmat; Isa mendahulukan faedah rohaniah baru jasmaniah — pelajaran mengutamakan mental rohaniah atas fisik materiil; nama surah al-Mā'idah dari kata *mā'idah*; rujukan Perjanjian Baru (Matius vi.11, Kisah Para Rasul x.9-12). Hanya Wajiz: "yang menguasai semua urusan"; "hidangan yang lezat, nikmat, dan penuh berkah"; yang datang setelah kami = "orang-orang yang beriman kepada Allah dan Nabi Muhammad"; "rezeki yang halal dan berkah ... kepada seluruh makhluk dengan adil dan merata". Hanya Jalalayn: "bagi orang-orang sezaman dengan kami" = badal bagi *lanā* beserta huruf jarnya; tanda itu menunjukkan kekuasaan Allah "dan kenabianku". Hanya Mokhtasar: hari raya "yang kami agungkan sebagai ungkapan rasa syukur"; tanda "atas keesaan-Mu dan kebenaran dari agama yang kubawa"; rezeki "yang dapat membantu kami dalam beribadah kepada-Mu".
 - **5:115 — konsensus:** Allah mengabulkan doa Isa: "Sungguh, Aku akan menurunkan hidangan itu kepadamu, tetapi barang siapa kafir sesudahnya, Aku akan mengazabnya dengan azab yang tidak pernah Aku timpakan kepada seorang pun di antara umat manusia." Hanya Tahlili: syarat itu karena mereka telah diberi bukti nyata yang disaksikan panca indera — kekafiran sesudahnya patut diazab melebihi kafir lain; macam makanan tidak disebutkan Al-Qur'an — bukan masalah penting; yang penting hubungan sebab-akibat dan iktibar kisah itu. Hanya Wajiz: kekafiran itu = "mempertuhankan Nabi Isa dan ibunya, Maryam"; azab khusus di akhirat; Isa dan Maryam manusia, "tidak akan pernah menjadi Tuhan". Hanya Jalalayn: qiraat *munziluhaa* (takhfif) / *munazziluhaa* (tasydid); riwayat Ibnu Abbas — malaikat membawa tujuh roti dan tujuh lauk; mereka berkhianat menyimpan hidangan → dikutuk menjadi kera-kera dan babi-babi. Hanya Mokhtasar: yang kafir "jangan sekali-kali mencela siapa pun selain dirinya sendiri"; jenis kafirnya kafir 'inād (menolak sesuatu yang nyata-nyata benar); Allah "benar-benar mewujudkan janji-Nya".
 
-**"Nabi" — 40 rujukan** (P228): **ʿĪsā ×37** (35 bernama "Nabi Isa" + 2 generik yang konteksnya ʿĪsā: "permintaan Nabi, bila Nabi Isa memintakan" dan "menjadi Nabi dan Rasul-Nya" di Tahlili 5:112), **Muḥammad ×2** (Tahlili 5:112 — gelar ḥawārī untuk Zubair; Wajiz 5:114 — orang beriman kepada Allah dan Nabi Muhammad), **Ibrāhīm ×1** (Tahlili 5:112). Semuanya eksplisit tanpa ambiguitas. P132 tetap terbuka sebagai pertanyaan tentang 5:81 saja. Hitungan "Rasul" (kapital): 12 (5:111 Shihab 1, Muntakhab 1, Wajiz 4; 5:112 Wajiz 2, Tahlili 1; 5:114 Tahlili 1; 5:115 Wajiz 1, Tahlili 1); huruf kecil "rasul" 7×. (D-8290)
+**"Nabi" — 40 rujukan** (P228): **ʿĪsā ×37** (35 bernama "Nabi Isa" + 2 generik yang konteksnya ʿĪsā: "permintaan Nabi, bila Nabi Isa memintakan" dan "menjadi Nabi dan Rasul-Nya" di Tahlili 5:112), **Muḥammad ×2** (Tahlili 5:112 — gelar ḥawārī untuk Zubair; Wajiz 5:114 — orang beriman kepada Allah dan Nabi Muhammad), **Ibrāhīm ×1** (Tahlili 5:112). Semuanya eksplisit tanpa ambiguitas. P132/Q50 — DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus, ditutup sebagai "dicatat" (dossier 5:81–85). Hitungan "Rasul" (kapital): 12 (5:111 Shihab 1, Muntakhab 1, Wajiz 4; 5:112 Wajiz 2, Tahlili 1; 5:114 Tahlili 1; 5:115 Wajiz 1, Tahlili 1); huruf kecil "rasul" 7×. (D-8290)
 
 ## §7 Qurano — TIDAK TERSEDIA
 
@@ -250,23 +250,23 @@ Frasa unik: **2-kata 51** (10 + 7 + 11 + 12 + 11), **3-kata 68** (11 + 14 + 13 +
 Catatan penomoran: rentang ini memakai nomor P219–P228, semuanya dirujuk di badan dossier (§1–§8) — tidak ada nomor P yang terlewat.
 
 - **P219 — ilustrasi norm-rusak HIDUP LAGI — ENAM lokus (BARU):** 111:6 *āminū*, 111:10 *āmannā*, 112:15 *l-samāi*, 114:11 *l-samāi*, 114:16 *waākhirinā*, 114:17 *waāyatan*. AQC dan Tanzil sama-sama ber-U+0621; normalisasi satu-arah AQC-only U+0621→U+0654 MERUSAK kecocokan; hanya normBOTH atau norm per-lokus yang benar. **Rentang kedelapan belas berturut-turut.** Larangan normalisasi global U+0621→U+0654 tetap berlaku lab-wide. (Lihat §3.6.)
-- **P220 — residu jenis BARU: U+06E6 vs U+06E7 — 111:4 *l-ḥawāriyīna* (BARU):** AQC ber-U+06E6 vs Tanzil ber-U+06E7; strip-U+06ED saja, strip-U+06ED+U+06E2, dan normBOTH semuanya 4/5 (5:111 gagal); normalisasi per-lokus sebagaimana didefinisikan (hanya U+0621→U+0654) TIDAK memperbaikinya. Bukan residu arah-balik U+0621/U+0654 (tidak ada residu arah-balik di rentang ini). (Lihat §3.6, Q70.)
+- **P220 — residu jenis BARU: U+06E6 vs U+06E7 — 111:4 *l-ḥawāriyīna* (BARU):** AQC ber-U+06E6 vs Tanzil ber-U+06E7; strip-U+06ED saja, strip-U+06ED+U+06E2, dan normBOTH semuanya 4/5 (5:111 gagal); normalisasi per-lokus sebagaimana didefinisikan (hanya U+0621→U+0654) TIDAK memperbaikinya. Bukan residu arah-balik U+0621/U+0654 (tidak ada residu arah-balik di rentang ini). (Lihat §3.6, Q70 — DIPUTUSKAN pengguna 2026-12-30, R-QS5-13: perbedaan sumber menetap dicatat, normalisasi per-lokus tidak diperluas.)
 - **P221 — AQC-menambah-U+06E2 TIDAK berulang (BARU):** U+06E2 0 = 0 di rentang ini; total di QS 5 tetap **23 lokus**. (Lihat §3.6.)
-- **P222 — DRAF lokus ʾ-w-l lema *awwal* (BARU):** 114:15 *li-awwalinā* N DRAF mengikuti A5 (ʾ-w-l TAHAN DRAF) — lokus *awwal* pertama di QS 5; perluasan P175 (yang menerapkan A5 pada lema *ūlū*, 100:12 *yāulī*). Perdebatan A5 semula menyangkut lema *āl* (D-43). Dicatat berlabel, bukan diputus. (Lihat §4.3, Q71.)
+- **P222 — DRAF lokus ʾ-w-l lema *awwal* (BARU):** 114:15 *li-awwalinā* N DRAF mengikuti A5 (ʾ-w-l TAHAN DRAF) — lokus *awwal* pertama di QS 5; perluasan P175 (yang menerapkan A5 pada lema *ūlū*, 100:12 *yāulī*). Perdebatan A5 semula menyangkut lema *āl* (D-43). Dicatat berlabel. **DIPUTUSKAN pengguna 2026-12-30 (R-QS5-12): cakupan A5 atas lema *awwal* disahkan, status DRAF tetap; Q71 ditutup tercatat.** (Lihat §4.3, Q71.)
 - **P223 — lema *ḥawāriyy* tunggal vs *ḥawāriyyūn* di QS 3 (BARU):** tabel QS 5 memakai lema tunggal *ḥawāriyy* untuk 111:4/112:3 mengikuti konvensi QS 5 (lema tunggal untuk nomina jamak); tabel QS 3 menulis lema *ḥawāriyyūn* untuk 3:52:12. Perbedaan bentuk lema antar-surah dicatat, bukan diseragamkan di sini. (Lihat §4.5.)
 - **P224 — D-1472: pola selisih 2 kar `.\"` BERULANG + varian apostrof awal P105 BERULANG (BARU):** selisih 2 kar `.\"` tiga kali (5:111, 5:112, 5:115) — kesembilan, kesepuluh, kesebelas kalinya di luar ayat-ayat yang memakai aturan potong; ketigabelas kalinya selisih 2 kar secara keseluruhan. 5:114 selisih 3 kar — varian apostrof awal (Muntakhab `'Isâ` vs Shihab `Isâ`) BERULANG kedua kalinya setelah 5:75, kini berkombinasi dengan penutup `.\"`; strong-baru True, strong-D7237 False — divergensi normalizer kedua kalinya. D-1472 kini **524/525** (satu-satunya gagal tetap 5:2). (Lihat §5.7, D-8286, Q72.)
 - **P225 — catatan qiraat BARU: DUA, keduanya Jalalayn (BARU):** 5:112 — "menurut satu qiraat dibaca *tastathii'u* kemudian lafal yang sesudahnya dibaca *nashab/rabbaka*" (112:8 *yastaṭīʿu*, 112:9 *rabbuka*); 5:115 — "boleh dibaca *takhfif/munziluhaa* dan boleh pula dibaca *tasydid/munazziluhaa*" (115:4 *munazziluhā*). DRAF tanpa tabel varian. Pola grep: 'qiraat' 1×, 'dibaca' 4×; 'idgam'/'idgham' 0×; 'membaca' 1× (Wajiz 5:113 "membacakan" = BUKAN catatan qiraat); 'kiraah'/'bacaan' 0×. (Lihat §5.9, D-8288.)
 - **P226 — rujukan Kitab terdahulu di Tahlili 5:114 (BARU):** Matius vi.11, Kisah Para Rasul x.9-12 — dicatat sebagai rujukan, tidak diverifikasi ke sumbernya (pola Q45). (Lihat §5.10, D-8289.)
 - **P227 — pembahasan Dead Sea Scroll / Essene + Muhammad Asad di Tahlili 5:112 (BARU):** Tahlili 5:112 mengaitkan kata *ḥawārī* dengan Penemuan Dead Sea Scroll dan Persaudaraan Essene (pakaian putih, kebersihan moral), serta merujuk Muhammad Asad, *The Message of The Qur'an* — dicatat sebagai isi tafsir, bukan diverifikasi ke sumbernya. (Lihat §5.3/§5.10, D-8285/D-8289.)
-- **P228 — "Nabi" 40 rujukan, semuanya eksplisit tanpa ambiguitas (BARU):** ʿĪsā ×37 (35 bernama + 2 generik yang konteksnya ʿĪsā), Muḥammad ×2, Ibrāhīm ×1 = 40. P132 tetap terbuka sebagai pertanyaan tentang 5:81 saja. Hitungan "Rasul" (kapital): 12; huruf kecil "rasul" 7×. (Lihat §6, D-8290.)
+- **P228 — "Nabi" 40 rujukan, semuanya eksplisit tanpa ambiguitas (BARU):** ʿĪsā ×37 (35 bernama + 2 generik yang konteksnya ʿĪsā), Muḥammad ×2, Ibrāhīm ×1 = 40. P132/Q50 — DIPUTUSKAN pengguna 2026-12-30 (B3): dua pendapat berlabel dicatat tanpa memutus, ditutup sebagai "dicatat" (dossier 5:81–85). Hitungan "Rasul" (kapital): 12; huruf kecil "rasul" 7×. (Lihat §6, D-8290.)
 
-### §9.2 Pertanyaan terbuka
+### §9.2 Pertanyaan terbuka (status sesudah putusan: Q70–Q72 ditutup tercatat DIPUTUSKAN pengguna 2026-12-30; B5 "en 5:112" TAHAN)
 
 Catatan penomoran: rentang ini memakai nomor Q70–Q72, semuanya dirujuk di badan dossier (§1–§8) — tidak ada nomor Q yang terlewat.
 
-- Q70: Apakah residu U+06E6-vs-U+06E7 di 111:4 *l-ḥawāriyīna* (AQC ۦ vs Tanzil ۧ) perlu disamakan lewat perluasan normalisasi per-lokus, atau dicatat sebagai perbedaan sumber yang menetap? (P220.)
-- Q71: Apakah cakupan A5 (ʾ-w-l TAHAN DRAF) mencakup lema *awwal* (114:15 *li-awwalinā*), atau hanya lema *āl*/*ūlū* seperti putusan semula? (P222.)
-- Q72: Apakah divergensi normalizer D-1472 di 5:114 (strong-baru True, strong-D7237 False karena apostrof awal + penutup `.\"`) memerlukan putusan koordinator tentang normalizer mana yang mengikat, mengingat ini kejadian kedua setelah 5:75? (P224.)
+- Q70 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-13): residu U+06E6-vs-U+06E7 di 111:4 dicatat sebagai perbedaan sumber yang menetap, normalisasi per-lokus tidak diperluas; ditutup tercatat. Pertanyaan asal: Apakah residu U+06E6-vs-U+06E7 di 111:4 *l-ḥawāriyīna* (AQC ۦ vs Tanzil ۧ) perlu disamakan lewat perluasan normalisasi per-lokus, atau dicatat sebagai perbedaan sumber yang menetap? (P220.)
+- Q71 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-12): cakupan A5 atas lema *awwal* (114:15 *li-awwalinā* DRAF) disahkan; tidak ada lokus berubah status; ditutup tercatat. Pertanyaan asal: Apakah cakupan A5 (ʾ-w-l TAHAN DRAF) mencakup lema *awwal* (114:15 *li-awwalinā*), atau hanya lema *āl*/*ūlū* seperti putusan semula? (P222.)
+- Q72 — DIPUTUSKAN pengguna 2026-12-30 (R-QS5-14): normalizer D-1472 baru yang mengikat (5:114 strong, preseden 5:75); D-1472 QS 5 terjaga 529/530; ditutup. Pertanyaan asal: Apakah divergensi normalizer D-1472 di 5:114 (strong-baru True, strong-D7237 False karena apostrof awal + penutup `.\"`) memerlukan putusan koordinator tentang normalizer mana yang mengikat, mengingat ini kejadian kedua setelah 5:75? (P224.)
 
 ### §9.3 Serah terima ke rentang 5:116–120
 
@@ -288,6 +288,24 @@ Catatan penomoran: rentang ini memakai nomor Q70–Q72, semuanya dirujuk di bada
 - E8: TERBUKA
 - D-48: KONFLIK
 - §3.5: DRAF
-- Asbab 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107: TAHAN DRAF
+- Asbab 5:11, 5:18, 5:19, 5:39, 5:45, 5:49, 5:50, 5:51, 5:54, 5:57, 5:59, 5:60, 5:61, 5:66, 5:67, 5:82, 5:87, 5:93, 5:94, 5:107: TAHAN DRAF (20 ayat keadaan rentang ini; **DIPUTUSKAN pengguna 2026-12-30 B2 + R-QS5-05: daftar resmi QS 5 menjadi 22 ayat** dengan tambahan 5:2 dan 5:3)
 - Tahlili 5:84: **TIDAK TERSEDIA** (duplikat 5:83)
 - Tahlili 5:99: **TIDAK TERSEDIA** (duplikat 5:98)
+
+## Catatan putusan pengguna 2026-12-30 — B5 TAHAN, R-QS5-12/13/14 (DIPUTUSKAN pengguna 2026-12-30)
+
+- **B5 TAHAN (DIPUTUSKAN pengguna 2026-12-30 sesuai rekomendasi):** butir "en 5:112" **tidak diputus —
+  definisi tidak ditemukan, perlu verifikasi**. Butir itu tidak terdefinisi
+  di dossier ini (§9.1 P219–P228, §9.2 Q70–Q72 tidak memuatnya); jangan
+  dikarang isinya sebelum koordinator/pengguna menegaskan maksudnya.
+- **R-QS5-13 DIPUTUSKAN pengguna 2026-12-30:** Q70 — residu U+06E6-vs-U+06E7 di 111:4 *l-ḥawāriyīna*
+  dicatat sebagai perbedaan sumber yang menetap, normalisasi per-lokus
+  tidak diperluas; ditutup tercatat (§9.1 P220, §9.2 Q70).
+- **R-QS5-12 DIPUTUSKAN pengguna 2026-12-30:** Q71 — cakupan A5 atas lema *awwal* (114:15
+  *li-awwalinā* DRAF) disahkan mengikuti praktik kemudian; tidak ada lokus
+  berubah status; ditutup tercatat (§9.1 P222, §9.2 Q71).
+- **R-QS5-14 DIPUTUSKAN pengguna 2026-12-30:** Q72 — normalizer D-1472 baru yang mengikat; 5:114
+  (strong-baru True, strong-D7237 False) dan preseden 5:75 tetap strong,
+  D-1472 QS 5 = **529/530**; ditutup (§9.1 P224, §9.2 Q72).
+- **R-QS5-06 DIPUTUSKAN pengguna 2026-12-30 (tahan):** catatan qiraat Jalalayn 5:112/5:115 (§9.1 P225)
+  tetap DRAF tanpa nama qari/tanpa tabel varian.

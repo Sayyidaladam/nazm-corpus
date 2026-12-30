@@ -487,6 +487,20 @@ Frasa unik 2-kata rentang ini meliputi *wa-idhā jāūkum, jāūkum qālū, qāl
 
 (D-7966)
 
+## Catatan putusan pengguna 2026-12-30 — B1, R-QS5-05 (DIPUTUSKAN pengguna 2026-12-30)
+
+- **B1 DIPUTUSKAN pengguna 2026-12-30:** glos *dakhalū* 5:61:6 **"mereka telah masuk" terkonfirmasi**
+  (konteksnya masuk dengan kekafiran dan keluar dengannya, bukan hubungan
+  suami-istri). Data gabungan `prototipe-al-maidah-data/al-maidah-data.json`
+  sudah memuat glos itu; salinan per-bagian
+  `prototipe-al-maidah-data/part-3.json` yang masih "mereka telah menggauli"
+  diselaraskan menjadi "mereka telah masuk" hanya pada lokus 5:61:6.
+  Glos "menggauli" di 4:23 tidak diubah (di luar QS 5, memang benar di sana).
+- **R-QS5-05 DIPUTUSKAN pengguna 2026-12-30 (tahan):** asbab 5:61 (Qatadah dan as-Suddi, §5.8/P84)
+  tetap TAHAN DRAF dalam daftar asbab DRAF QS 5 yang kini **22 ayat**
+  (20 ayat + 5:2 + 5:3 per B2; rekap dossier 5:116–120 §9.4), belum
+  terverifikasi dari sumber asbab primer.
+
 ## Berkas kerja (hidden_files/)
 
 - `fetch-5-61-65-web.py`, `fetch-5-61-65-web.log` — fetch QC/AQC/Bayna/Bimas/Qurano
